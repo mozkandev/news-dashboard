@@ -1,13 +1,83 @@
 {
-  "updated_at": "2026-11-28T20:27:42.680706+00:00",
+  "updated_at": "2026-11-29T01:31:11.792222+00:00",
   "categories": {
     "teknoloji": [
+      {
+        "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+        "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+        "description": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 11 # Comments: 0",
+        "source": "HackerNews",
+        "published": "2026-11-29T00:57:07+00:00"
+      },
+      {
+        "title": "Lua as a Query Language",
+        "link": "https://remy.wang/blog/lua-ql.html",
+        "description": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 8 # Comments: 3",
+        "source": "HackerNews",
+        "published": "2026-11-29T00:09:06+00:00"
+      },
       {
         "title": "OpenAI, Apple'ı sabotajla suçladı",
         "link": "https://shiftdelete.net/openai-apple-davasi-tedarikci-baski-iddiasi",
         "description": "OpenAI Apple davası iki yönlü hale geldi. OpenAI, Apple'ın tedarikçilere baskı yaparak yapay zeka donanımı çalışmalarını sabote ettiğini iddia ediyor.",
         "source": "ShiftDelete",
         "published": "2026-11-28T23:10:49+03:00"
+      },
+      {
+        "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+        "link": "https://github.com/Zabaca/peat",
+        "description": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 29 # Comments: 5",
+        "source": "HackerNews",
+        "published": "2026-11-28T22:39:20+00:00"
+      },
+      {
+        "title": "Iran reportedly used Starlink in military operations against U.S.",
+        "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+        "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+        "source": "TechCrunch",
+        "published": "2026-11-28T22:28:01+00:00"
+      },
+      {
+        "title": "PocketBase has moved off GitHub",
+        "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+        "description": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 146 # Comments: 53",
+        "source": "HackerNews",
+        "published": "2026-11-28T22:12:15+00:00"
+      },
+      {
+        "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+        "link": "https://trost.co/venndetta/",
+        "description": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every...",
+        "source": "HackerNews",
+        "published": "2026-11-28T21:47:13+00:00"
+      },
+      {
+        "title": "The importance of understanding what the fuck is going on",
+        "link": "https://blog.jsbarretto.com/post/understanding",
+        "description": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 47 # Comments: 7",
+        "source": "HackerNews",
+        "published": "2026-11-28T21:41:36+00:00"
+      },
+      {
+        "title": "Show HN: Archive95, an independent archive of the early web",
+        "link": "https://archive95.net/",
+        "description": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls,...",
+        "source": "HackerNews",
+        "published": "2026-11-28T21:17:51+00:00"
+      },
+      {
+        "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+        "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+        "description": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html Comments URL: https://news.ycombinator.com/item?id=50681878 Points: 38 # Comments: 19",
+        "source": "HackerNews",
+        "published": "2026-11-28T20:47:38+00:00"
+      },
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "source": "TechCrunch",
+        "published": "2026-11-28T20:45:00+00:00"
       },
       {
         "title": "DJI Mini 6 Pro'nun ilk görüntüleri sızdı",
@@ -17,9 +87,16 @@
         "published": "2026-11-28T20:43:17+03:00"
       },
       {
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "link": "https://tinysfo.com/",
+        "description": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at...",
+        "source": "HackerNews",
+        "published": "2026-11-28T20:19:37+00:00"
+      },
+      {
         "title": "Gmail \"Send as\" ends January 2027",
         "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-        "description": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 11 # Comments: 0",
+        "description": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 267 # Comments: 176",
         "source": "HackerNews",
         "published": "2026-11-28T20:07:37+00:00"
       },
@@ -31,18 +108,18 @@
         "published": "2026-11-28T20:03:47+03:00"
       },
       {
-        "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
-        "link": "https://elliotbonneville.com/a-715-painting/",
-        "description": "Article URL: https://elliotbonneville.com/a-715-painting/ Comments URL: https://news.ycombinator.com/item?id=50681407 Points: 14 # Comments: 4",
-        "source": "HackerNews",
-        "published": "2026-11-28T19:55:00+00:00"
-      },
-      {
         "title": "Realme 17 Ultra fanlı tasarımla gelebilir",
         "link": "https://shiftdelete.net/realme-17-ultra-ozellikleri-sizdi-sogutma-fani-200-mp",
         "description": "Realme 17 Ultra'nın oyun telefonlarındaki gibi dahili soğutma fanı, 200 MP ana kamera ve 100 W şarjlı 9.000 mAh bataryayla geleceği iddia ediliyor.",
         "source": "ShiftDelete",
         "published": "2026-11-28T19:33:00+03:00"
+      },
+      {
+        "title": "Almost every great Black Friday deal is still available",
+        "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+        "description": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you...",
+        "source": "The Verge",
+        "published": "2026-11-28T19:31:07-05:00"
       },
       {
         "title": "Gençlere Ücretsiz Yazılım Eğitimi! Tarihi Şeker Han Yazılım Okulu Oldu, Bakan Kacır ile konuştuk",
@@ -73,27 +150,6 @@
         "published": "2026-11-28T17:58:37+03:00"
       },
       {
-        "title": "5.0 Earthquake West of LA",
-        "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-        "description": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 63 # Comments: 22",
-        "source": "HackerNews",
-        "published": "2026-11-28T17:53:53+00:00"
-      },
-      {
-        "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-        "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-        "description": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 312 # Comments: 58",
-        "source": "HackerNews",
-        "published": "2026-11-28T17:53:02+00:00"
-      },
-      {
-        "title": "Patrick Collison you are wrong about street furniture!",
-        "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-        "description": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 96 # Comments: 78",
-        "source": "HackerNews",
-        "published": "2026-11-28T17:49:13+00:00"
-      },
-      {
         "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
         "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
         "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
@@ -101,32 +157,11 @@
         "published": "2026-11-28T17:46:47+00:00"
       },
       {
-        "title": "The race is not inevitable",
-        "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
-        "description": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 114 # Comments: 81",
-        "source": "HackerNews",
-        "published": "2026-11-28T17:45:23+00:00"
-      },
-      {
         "title": "Linux, 45 yıllık sürücüyü kaldırıyor",
         "link": "https://shiftdelete.net/linux-cekirdegi-vme-surucusu-kaldirildi-yapay-zeka",
         "description": "Linux çekirdeği, kimsenin kullanmadığı ama yapay zeka araçlarının sürekli güvenlik açığı aradığı 45 yıllık VME sürücüsünü kaldırıyor.",
         "source": "ShiftDelete",
         "published": "2026-11-28T17:29:12+03:00"
-      },
-      {
-        "title": "Computer Disease",
-        "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-        "description": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 131 # Comments: 44",
-        "source": "HackerNews",
-        "published": "2026-11-28T17:12:25+00:00"
-      },
-      {
-        "title": "1984 Hosting services are currently being brought back online",
-        "link": "https://1984.hosting/",
-        "description": "Article URL: https://1984.hosting/ Comments URL: https://news.ycombinator.com/item?id=50679698 Points: 17 # Comments: 4",
-        "source": "HackerNews",
-        "published": "2026-11-28T17:11:34+00:00"
       },
       {
         "title": "X'e Android'de gönderi zamanlama geldi",
@@ -143,11 +178,18 @@
         "published": "2026-11-28T16:43:39+00:00"
       },
       {
-        "title": "Silently degrading the model's capabilities IS sabotage",
-        "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-        "description": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 340 # Comments: 124",
-        "source": "HackerNews",
-        "published": "2026-11-28T15:55:54+00:00"
+        "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+        "link": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+        "description": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount...",
+        "source": "The Verge",
+        "published": "2026-11-28T15:47:20-05:00"
+      },
+      {
+        "title": "A tech girlie’s Black Friday guide to fabulous nails",
+        "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+        "description": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping...",
+        "source": "The Verge",
+        "published": "2026-11-28T15:31:53-05:00"
       },
       {
         "title": "People are pissed about Shrek 5’s new look",
@@ -157,13 +199,6 @@
         "published": "2026-11-28T15:04:57-05:00"
       },
       {
-        "title": "Physics Breakthrough Simulator",
-        "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-        "description": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 126 # Comments: 40",
-        "source": "HackerNews",
-        "published": "2026-11-28T14:52:45+00:00"
-      },
-      {
         "title": "Here’s what other Verge readers bought during Black Friday",
         "link": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
         "description": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else....",
@@ -171,11 +206,11 @@
         "published": "2026-11-28T14:25:03-05:00"
       },
       {
-        "title": "Almost every great Black Friday deal is still happening this weekend",
-        "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-        "description": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you...",
+        "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+        "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+        "description": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the...",
         "source": "The Verge",
-        "published": "2026-11-28T14:02:24-05:00"
+        "published": "2026-11-28T14:15:37-05:00"
       },
       {
         "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -192,13 +227,6 @@
         "published": "2026-11-28T13:54:58-05:00"
       },
       {
-        "title": "A tech girlie’s Black Friday guide to fabulous nails",
-        "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-        "description": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented in posts, asking where I get these nails. The answer: I buy them in bulk on various shopping...",
-        "source": "The Verge",
-        "published": "2026-11-28T13:51:44-05:00"
-      },
-      {
         "title": "Casper Excalibur 27'' 300Hz Curved Gaming Monitör: Özellikler, Fiyat ve Kimlere Uygun?",
         "link": "\n                    https://www.webtekno.com/oyun-tutkunlari-icin-excalibur-27-300hz-curved-gaming-monitor-h229516.html\n                    ",
         "description": "Casper Excalibur 27'' 300Hz Curved Gaming Monitör, 7.999 TL'ye 27 inç 1500R kavisli Fast VA panel, 300 Hz (DP) yenileme hızı, MPRT 0.5 ms tepki süresi, HDR10 ve G-SYNC/FreeSync desteği sunuyor.",
@@ -211,20 +239,6 @@
         "description": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few...",
         "source": "The Verge",
         "published": "2026-11-28T11:51:20-05:00"
-      },
-      {
-        "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-        "link": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-        "description": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount...",
-        "source": "The Verge",
-        "published": "2026-11-28T11:24:18-05:00"
-      },
-      {
-        "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
-        "link": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-        "description": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that...",
-        "source": "The Verge",
-        "published": "2026-11-28T11:16:25-05:00"
       },
       {
         "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
@@ -337,29 +351,78 @@
         "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
         "source": "TechCrunch",
         "published": "2026-11-26T16:00:00+00:00"
-      },
-      {
-        "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-        "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-        "description": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-        "source": "TechCrunch",
-        "published": "2026-11-25T22:44:32+00:00"
-      },
-      {
-        "title": "FCC approves SpaceX plan to put AI data centers in space",
-        "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-        "description": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-        "source": "TechCrunch",
-        "published": "2026-11-25T20:56:44+00:00"
       }
     ],
     "dunya": [
       {
-        "title": "DWP confirms confirms cyber attack forced it to take pension and benefits systems offline",
+        "title": "The backlash over 'fake' assistance dogs",
+        "link": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
+        "description": "More people are using medical assistance dogs - but it's creating tensions",
+        "source": "BBC News",
+        "published": "2026-11-29T00:42:38+00:00"
+      },
+      {
+        "title": "The Christmas menu 2026 makeover: From picky bits to pistachio tiramisu",
+        "link": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
+        "description": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year",
+        "source": "BBC News",
+        "published": "2026-11-29T00:33:05+00:00"
+      },
+      {
+        "title": "Pupils to learn financial literacy and how to spot misinformation",
+        "link": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
+        "description": "The national curriculum overhaul will also see compulsory citizenship lessons for primary school pupils.",
+        "source": "BBC News",
+        "published": "2026-11-29T00:28:45+00:00"
+      },
+      {
+        "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+        "link": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+        "description": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+        "source": "BBC News",
+        "published": "2026-11-29T00:06:11+00:00"
+      },
+      {
+        "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+        "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+        "description": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+        "source": "BBC News",
+        "published": "2026-11-29T00:00:53+00:00"
+      },
+      {
+        "title": "Ministers consider new funding to support terror victims",
+        "link": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss",
+        "description": "The PM has promised to improve financial support offered to victims, with a new compensation scheme as one option.",
+        "source": "BBC News",
+        "published": "2026-11-29T00:00:29+00:00"
+      },
+      {
+        "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+        "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+        "description": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
+        "source": "BBC News",
+        "published": "2026-11-28T22:03:14+00:00"
+      },
+      {
+        "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+        "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+        "description": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as...",
+        "source": "The Guardian",
+        "published": "2026-11-28T21:47:53+00:00"
+      },
+      {
+        "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
         "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
         "description": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
         "source": "BBC News",
-        "published": "2026-11-28T19:51:04+00:00"
+        "published": "2026-11-28T21:22:56+00:00"
+      },
+      {
+        "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+        "description": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+        "source": "BBC News",
+        "published": "2026-11-28T19:36:59+00:00"
       },
       {
         "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
@@ -369,32 +432,11 @@
         "published": "2026-11-28T18:44:41+00:00"
       },
       {
-        "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
-        "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
-        "description": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
-        "source": "BBC News",
-        "published": "2026-11-28T18:02:35+00:00"
-      },
-      {
-        "title": "Argentina's bid to stop Falklands oil drilling rejected",
-        "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-        "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-        "source": "BBC News",
-        "published": "2026-11-28T18:01:05+00:00"
-      },
-      {
-        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-        "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-        "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-        "source": "BBC News",
-        "published": "2026-11-28T16:53:20+00:00"
-      },
-      {
-        "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-        "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-        "description": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-        "source": "BBC News",
-        "published": "2026-11-28T16:18:58+00:00"
+        "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+        "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+        "description": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
+        "source": "NPR",
+        "published": "2026-11-28T17:30:32-05:00"
       },
       {
         "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
@@ -425,13 +467,6 @@
         "published": "2026-11-28T12:32:26-05:00"
       },
       {
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-        "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-        "source": "BBC News",
-        "published": "2026-11-28T10:34:58+00:00"
-      },
-      {
         "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
         "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
         "description": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
@@ -460,27 +495,6 @@
         "published": "2026-11-28T05:00:00-05:00"
       },
       {
-        "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
-        "link": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
-        "description": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
-        "source": "BBC News",
-        "published": "2026-11-28T03:03:36+00:00"
-      },
-      {
-        "title": "The AI-powered race to get GTA 6 onto PC before Rockstar",
-        "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-        "description": "With an official PC version potentially still months away, fans are getting impatient.",
-        "source": "BBC News",
-        "published": "2026-11-28T01:30:50+00:00"
-      },
-      {
-        "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
-        "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-        "description": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-        "source": "BBC News",
-        "published": "2026-11-28T01:12:28+00:00"
-      },
-      {
         "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
         "link": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
         "description": "Hundreds of thousands of Canadians call for Pete Hoekstra to be declared ‘persona non grata’ A petition signed by nearly 290,000 Canadians calling on Mark Carney’s government to oust Pete Hoekstra as US ambassador to Canada was formally presented to...",
@@ -493,13 +507,6 @@
         "description": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
         "source": "NPR",
         "published": "2026-11-27T17:54:53-05:00"
-      },
-      {
-        "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-        "link": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
-        "description": "Closely watched decision exposes tensions between minority rights and the power of government to override those rights Canada’s top court has largely upheld a controversial secularism law in the province of Quebec barring public sector workers from...",
-        "source": "The Guardian",
-        "published": "2026-11-27T16:13:07+00:00"
       },
       {
         "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
@@ -528,13 +535,6 @@
         "description": "A storm battered much of the country on Thursday, knocking out power to thousands of homes and disrupting travel. Today, Black Friday shopping deals kick off, and on Saturday New York City will hold the postponed Macy's Thanksgiving Day Parade.",
         "source": "NPR",
         "published": "2026-11-27T05:59:36-05:00"
-      },
-      {
-        "title": "Can luxury save Macy's?",
-        "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-        "description": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination.",
-        "source": "NPR",
-        "published": "2026-11-27T05:01:00-05:00"
       },
       {
         "title": "‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record",
@@ -567,11 +567,88 @@
     ],
     "turkiye": [
       {
+        "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 29 Kasım 2026",
+        "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-29-kasim-2026-1753048",
+        "description": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 29 Kasım 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?...",
+        "source": "NTV",
+        "published": "2026-11-29T04:30:00+03:00"
+      },
+      {
+        "title": "Galatasaray'ın efsaneleri arasındaydı! Gözyaşlarıyla futbolu bıraktı",
+        "link": "https://www.sozcu.com.tr/galatasaray-in-efsaneleri-arasindaydi-gozyaslariyla-futbolu-birakti-p385203",
+        "description": "Galatasaray'ın efsaneleri arasındaydı! Gözyaşlarıyla futbolu bıraktı",
+        "source": "Sözcü",
+        "published": "2026-11-29T04:00:05+03:00"
+      },
+      {
+        "title": "Mahallede aynı anda çıkan 6 yangın polisleri harekete geçirdi",
+        "link": "https://www.sozcu.com.tr/mahallede-ayni-anda-cikan-6-yangin-polisleri-harekete-gecirdi-p385202",
+        "description": "Mahallede aynı anda çıkan 6 yangın polisleri harekete geçirdi",
+        "source": "Sözcü",
+        "published": "2026-11-29T03:36:16+03:00"
+      },
+      {
+        "title": "Kışlıkları çıkartın, İstanbul'da hava buz kesecek. Tüm ilçelere sarı kodlu uyarı yapıldı",
+        "link": "https://www.ntv.com.tr/turkiye/galeri-kisliklari-cikartin-istanbulda-hava-buz-kesecek-tum-ilcelere-sari-kodlu-uyari-yapildi-1753058",
+        "description": "Türkiye'de önümüzdeki hafta soğuk hava dalgası etkili oluyor. İstanbul'da bugün şiddetlenen rüzgar, çarşamba gününe kadar hissedilen sıcaklıkları düşerecek.",
+        "source": "NTV",
+        "published": "2026-11-29T03:18:13+03:00"
+      },
+      {
+        "title": "Karadeniz'de nadir görülüyor. Balıkçılar yakalayıp denize bıraktı",
+        "link": "https://www.ntv.com.tr/turkiye/karadenizde-nadir-goruluyor-balikcilar-yakalayip-denize-birakti-1753053",
+        "description": "Zonguldak'ta zıpkınla balık avlamak için denize açılan iki dalgıç, Karadeniz'de nadir görülen mavi yengeci kayıt altına aldı.",
+        "source": "NTV",
+        "published": "2026-11-29T00:43:54+03:00"
+      },
+      {
+        "title": "Uşak'ta otomobil duvara çarptı. 3 kişi hayatını kaybetti, 2 kişi yaralandı",
+        "link": "https://www.ntv.com.tr/turkiye/usakta-otomobil-duvara-carpti-3-kisi-hayatini-kaybetti-2-kisi-yaralandi-1753051",
+        "description": "Uşak'ta otomobilin iş yerinin duvarına çarpması sonucu sürücü, eşi ve kayınvalidesi öldü, biri çocuk 2 kişi yaralandı.",
+        "source": "NTV",
+        "published": "2026-11-29T00:27:38+03:00"
+      },
+      {
+        "title": "Atatürk büstünü çalıp hurdacıya satmaya çalıştılar: 2 şüpheli tutuklandı",
+        "link": "https://www.sozcu.com.tr/ataturk-bustunu-calip-hurdaciya-satmaya-calistilar-2-supheli-tutuklandi-p385197",
+        "description": "Atatürk büstünü çalıp hurdacıya satmaya çalıştılar: 2 şüpheli tutuklandı",
+        "source": "Sözcü",
+        "published": "2026-11-29T00:25:42+03:00"
+      },
+      {
+        "title": "13 yaşındaki kıza cinsel istismar iddiası. 6 çocuktan 4'ü tutuklandı",
+        "link": "https://www.ntv.com.tr/turkiye/13-yasindaki-kiza-cinsel-istismar-iddiasi-6-cocuktan-4u-tutuklandi-1753050",
+        "description": "Aydın'ın Efeler ilçesinde cinsel istismarda bulundukları iddiasıyla adli süreçteki 6 çocuktan 4'ü tutuklandı.",
+        "source": "NTV",
+        "published": "2026-11-29T00:21:57+03:00"
+      },
+      {
+        "title": "Ankara’da iki boz ayının vurulmasıyla ilgili soruşturma başlatıldı",
+        "link": "https://www.ntv.com.tr/turkiye/ankarada-iki-boz-ayinin-vurulmasiyla-ilgili-sorusturma-baslatildi-1753049",
+        "description": "Ankara Cumhuriyet Başsavcılığınca, Ankara’nın Kızılcahamam ilçesindeki Soğuksu Milli Parkında iki boz ayının vurulmasına ilişkin soruşturma başlatıldığı açıklandı.",
+        "source": "NTV",
+        "published": "2026-11-29T00:14:42+03:00"
+      },
+      {
+        "title": "Bir maçta 5 gol attı, 12 yıl sonra ilki başardı",
+        "link": "https://www.sozcu.com.tr/bir-macta-5-gol-atti-12-yil-sonra-ilki-basardi-p385194",
+        "description": "Bir maçta 5 gol attı, 12 yıl sonra ilki başardı",
+        "source": "Sözcü",
+        "published": "2026-11-29T00:06:01+03:00"
+      },
+      {
+        "title": "Arnavutluk’ta tansiyon yükseldi: Başbakan diyalog çağrısı yaptı",
+        "link": "https://www.sozcu.com.tr/arnavutluk-ta-tansiyon-yukseldi-basbakan-diyalog-cagrisi-yapti-p385193",
+        "description": "Arnavutluk’ta tansiyon yükseldi: Başbakan diyalog çağrısı yaptı",
+        "source": "Sözcü",
+        "published": "2026-11-29T00:00:23+03:00"
+      },
+      {
         "title": "Futbol dünyasında görülmemiş olay: Scooter ile sahaya girip ortalığı birbirine kattı",
         "link": "https://www.sozcu.com.tr/futbol-dunyasinda-gorulmemis-olay-scooter-ile-sahaya-girip-ortaligi-birbirine-katti-p385190",
         "description": "Futbol dünyasında görülmemiş olay: Scooter ile sahaya girip ortalığı birbirine kattı",
         "source": "Sözcü",
-        "published": "2026-11-28T23:27:32+03:00"
+        "published": "2026-11-28T23:35:58+03:00"
       },
       {
         "title": "Efsane Cuma'da ABD'liler internetten 13,1 milyar dolar harcadı",
@@ -616,13 +693,6 @@
         "published": "2026-11-28T22:26:38+03:00"
       },
       {
-        "title": "Volkan Demirel de Gaziantep FK'ye ilaç olamadı: 'Skor üretemiyoruz'",
-        "link": "https://www.sozcu.com.tr/volkan-demirel-de-gaziantep-fkye-ilac-olamadi-skor-uretemiyoruz-p385181",
-        "description": "Volkan Demirel de Gaziantep FK'ye ilaç olamadı: 'Skor üretemiyoruz'",
-        "source": "Sözcü",
-        "published": "2026-11-28T22:26:03+03:00"
-      },
-      {
         "title": "Besnik Hasi: 'Topu çok fazla rakibe bıraktık'",
         "link": "https://www.sozcu.com.tr/besnik-hasi-topu-cok-fazla-rakibe-biraktik-p385183",
         "description": "Besnik Hasi: 'Topu çok fazla rakibe bıraktık'",
@@ -637,62 +707,6 @@
         "published": "2026-11-28T22:04:16+03:00"
       },
       {
-        "title": "MSB: 5 adet F-16 savaş uçağımız Blok-73 görevi için Romanya’da",
-        "link": "https://www.sozcu.com.tr/5-turk-f-16-si-romanya-da-goreve-basladi-p385177",
-        "description": "MSB: 5 adet F-16 savaş uçağımız Blok-73 görevi için Romanya’da",
-        "source": "Sözcü",
-        "published": "2026-11-28T21:50:55+03:00"
-      },
-      {
-        "title": "Potada derbiyi Galatasaray kazandı: Muhteşem seriyi uzattı",
-        "link": "https://www.sozcu.com.tr/potada-derbiyi-galatasaray-kazandi-yenilmezlik-serisini-uzatti-p385172",
-        "description": "Potada derbiyi Galatasaray kazandı: Muhteşem seriyi uzattı",
-        "source": "Sözcü",
-        "published": "2026-11-28T21:15:50+03:00"
-      },
-      {
-        "title": "Amedspor, Orban'la kâbustan uyandı",
-        "link": "https://www.sozcu.com.tr/amedspor-orbanla-k%C3%A2bustan-uyandi-p385171",
-        "description": "Amedspor, Orban'la kâbustan uyandı",
-        "source": "Sözcü",
-        "published": "2026-11-28T21:09:13+03:00"
-      },
-      {
-        "title": "İsrail Sınır Tanımayan Doktorları hedef aldı: DSÖ’den saldırıya tepki",
-        "link": "https://www.sozcu.com.tr/israil-sinir-tanimayan-doktorlari-hedef-aldi-dso-den-saldiriya-tepki-p385170",
-        "description": "İsrail Sınır Tanımayan Doktorları hedef aldı: DSÖ’den saldırıya tepki",
-        "source": "Sözcü",
-        "published": "2026-11-28T20:50:36+03:00"
-      },
-      {
-        "title": "İçişleri Bakanı Çiftçi: 841 kişinin 45 ülkeden iadesi sağlandı",
-        "link": "https://www.ntv.com.tr/turkiye/icisleri-bakani-ciftci-841-kisinin-45-ulkeden-iadesi-saglandi-1753037",
-        "description": "İçişleri Bakanı Mustafa Çiftçi, bu sene 45 ülkeden toplam 841 kişinin iadesinin sağlandığını açıkladı. Çiftçi ayrıca, 301 bin kimlik ve sürücü belgesinin yenilenme vaktinin geldiğini hatırlattı.",
-        "source": "NTV",
-        "published": "2026-11-28T20:31:42+03:00"
-      },
-      {
-        "title": "Bolu'da 10 kız çocuğu bulundu. Bakan Göktaş: Teftiş başlatıldı",
-        "link": "https://www.ntv.com.tr/turkiye/boluda-10-kiz-cocugu-bulundu-bakan-goktas-teftis-baslatildi-1753033",
-        "description": "Bolu'da kaybolan 10 kız çocuğu ile 3 görevlinin bulunmasına ilişkin, Aile ve Sosyal Hizmetler Bakanlığı tarafından teftiş başlatıldı. Sosyal medya paylaşımlarına ilişkin de soruşturma başlatıldı.",
-        "source": "NTV",
-        "published": "2026-11-28T19:28:04+03:00"
-      },
-      {
-        "title": "Hesaplarında 6 milyar liralık hareketlilik tespit edildi. Yasa dışı bahis ağına 81 tutuklama",
-        "link": "https://www.ntv.com.tr/turkiye/hesaplarinda-6-milyar-liralik-hareketlilik-tespit-edildi-yasa-disi-bahis-agina-81-tutuklama-1753034",
-        "description": "Sakarya merkezli 14 ilde yasa dışı bahis ve suç örgütüne yönelik düzenlenen operasyonda, banka hesaplarında 6 milyar 105 milyon liralık işlem hacmi tespit edilen 96 şüpheliden, 81'i tutuklandı.",
-        "source": "NTV",
-        "published": "2026-11-28T19:03:53+03:00"
-      },
-      {
-        "title": "Denizlerde fırtına alarmı. Marmara ve Ege'de bazı feribot seferleri iptal edildi",
-        "link": "https://www.ntv.com.tr/turkiye/denizlerde-firtina-alarmi-marmara-ve-egede-bazi-feribot-seferleri-iptal-edildi-1753032",
-        "description": "Marmara ve Ege'de beklenen olumsuz hava koşulları nedeniyle bazı feribot seferleri iptal edildi.",
-        "source": "NTV",
-        "published": "2026-11-28T17:53:27+03:00"
-      },
-      {
         "title": "Bolu'da çocukların kaybolmasıyla ilgili sosyal medya paylaşımlarına soruşturma",
         "link": "https://www.bbc.com/turkce/articles/cmx289847rl5o?at_medium=RSS&at_campaign=rss",
         "description": "Bolu'da devlet korumasındaki çocuklardan haber alınamamasıyla ilgili sosyal medyada yapılan paylaşımlar hakkında İstanbul Cumhuriyet Başsavcılığı tarafından soruşturma başlatıldı.",
@@ -705,20 +719,6 @@
         "description": "Yeni Parti Genel Başkanı Özgür Özel'in cumhurbaşkanı adaylığı konusunda yakında bir açıklama yapacağını söylemesinin ardından Ankara Belediye Başkanı Mansur Yavaş'a aday olma ihtimali soruldu.",
         "source": "BBC Turkish",
         "published": "2026-11-28T16:42:55+00:00"
-      },
-      {
-        "title": "Tel örgülerden atlayıp sahaya girmişti. Çeşme Belediye Başkanı Lal Denizli hakkında işlem başlatıldı",
-        "link": "https://www.ntv.com.tr/turkiye/galeri-tel-orgulerden-atlayip-sahaya-girmisti-cesme-belediye-baskani-lal-denizli-hakkinda-islem-baslatildi-1753011",
-        "description": "İmren Alaçatıspor ile Çeşme Belediyespor arasında oynanan karşılaşmada tel örgülerden atlayarak sahaya giren Çeşme Belediye Başkanı Lal Denizli hakkında işlem başlatıldı.",
-        "source": "NTV",
-        "published": "2026-11-28T16:22:00+03:00"
-      },
-      {
-        "title": "Samsun'da eğitim uçağı kaza kırıma uğradı",
-        "link": "https://www.ntv.com.tr/turkiye/samsunda-egitim-ucagi-kaza-kirima-ugradi-1753017",
-        "description": "Samsun'da bir eğitim uçağı iniş sırasında pist dışına çıkarak kaza kırıma uğradı. Uçuşu gerçekleştiren öğrenci pilotun durumu iyi.",
-        "source": "NTV",
-        "published": "2026-11-28T16:15:29+03:00"
       },
       {
         "title": "Irak'ın sınır kapıları kararına İran'dan yanıt: 'Trump'ın politikalarını uygulamanın aygıtına dönüşmeyin'",
@@ -779,14 +779,14 @@
     ]
   },
   "exchange_rates": {
-    "usd_try": 50.7747,
-    "eur_try": 55.6085,
+    "usd_try": 50.7938,
+    "eur_try": 55.5927,
     "eur_usd": 0.9136
   },
   "weather": {
-    "condition": "Bulutlu",
-    "temp": "+71°F",
-    "wind": "↗2mph",
-    "humidity": "24%"
+    "condition": "Kapalı",
+    "temp": "+44°F",
+    "wind": "↓5mph",
+    "humidity": "90%"
   }
 }
