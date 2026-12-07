@@ -1,13 +1,83 @@
 {
-  "updated_at": "2026-12-06T22:38:36.556868+00:00",
+  "updated_at": "2026-12-07T04:01:07.388017+00:00",
   "categories": {
     "teknoloji": [
+      {
+        "title": "SK Hynix 24 GB telefon RAM'i üretmeyecek",
+        "link": "https://shiftdelete.net/sk-hynix-24-gb-ram-uretimi-samsung-bellek-alt-tabani-zam",
+        "description": "SK Hynix, akıllı telefonlarda kullanılan 24 GB RAM paketini 2027'de üretmeyecek. Samsung ise DDR5 bellek alt tabanlarına bu yıl ikinci kez zam yapmayı kabul etti.",
+        "source": "ShiftDelete",
+        "published": "2026-12-07T06:57:45+03:00"
+      },
+      {
+        "title": "Tripy, Türkiye'de sürücüsüz taksi yetkisini aldı",
+        "link": "https://shiftdelete.net/surucusuz-taksi-turkiye-tripy-calmcar-munhasir-anlasma",
+        "description": "Tripy Mobility, Çinli CalmCar ile münhasırlık sözleşmesi imzaladı. Şirket, L4 sürücüsüz taksi çözümlerinde Türkiye'deki tek yetkili iş ortağı oldu.",
+        "source": "ShiftDelete",
+        "published": "2026-12-07T06:34:07+03:00"
+      },
+      {
+        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+        "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+        "description": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents Comments URL: https://news.ycombinator.com/item?id=50790538 Points: 19 # Comments: 3",
+        "source": "HackerNews",
+        "published": "2026-12-07T03:10:45+00:00"
+      },
+      {
+        "title": "Enough with the Implausible 'Alice Huang Might Not Be a Spy' Spin",
+        "link": "https://www.nationalreview.com/corner/enough-with-the-implausible-alice-huang-might-not-be-a-spy-spin",
+        "description": "Article URL: https://www.nationalreview.com/corner/enough-with-the-implausible-alice-huang-might-not-be-a-spy-spin Comments URL: https://news.ycombinator.com/item?id=50790478 Points: 20 # Comments: 5",
+        "source": "HackerNews",
+        "published": "2026-12-07T02:59:43+00:00"
+      },
+      {
+        "title": "The Proof in the Code",
+        "link": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+        "description": "Article URL: https://www.quantabooks.org/books/the-proof-in-the-code/ Comments URL: https://news.ycombinator.com/item?id=50790124 Points: 4 # Comments: 0",
+        "source": "HackerNews",
+        "published": "2026-12-07T02:03:46+00:00"
+      },
+      {
+        "title": "Anonymous Lean proof of resolution of singularities",
+        "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+        "description": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 132 # Comments: 40",
+        "source": "HackerNews",
+        "published": "2026-12-07T01:58:58+00:00"
+      },
+      {
+        "title": "\"ARR\" Stands for \"Fraud\"",
+        "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+        "description": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 101 # Comments: 49",
+        "source": "HackerNews",
+        "published": "2026-12-06T23:45:32+00:00"
+      },
+      {
+        "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+        "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+        "description": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 49 # Comments: 9",
+        "source": "HackerNews",
+        "published": "2026-12-06T22:59:51+00:00"
+      },
       {
         "title": "Windows 11'e 2026'da 11 büyük yenilik geldi",
         "link": "https://shiftdelete.net/windows-11-2026-yenilikleri",
         "description": "Windows 11 2026 yenilikleri arasında taşınabilen görev çubuğu, yeni arama, Cloud Rebuild ve Xbox modu öne çıktı. Yıl boyunca gelen 11 önemli değişikliği ve dağıtıma çıktıkları ayları derledik.",
         "source": "ShiftDelete",
         "published": "2026-12-06T22:56:37+03:00"
+      },
+      {
+        "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "link": "https://twitter.com/game00dev/status/2129709935953076495",
+        "description": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 211 # Comments: 51",
+        "source": "HackerNews",
+        "published": "2026-12-06T22:53:09+00:00"
+      },
+      {
+        "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+        "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+        "description": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 151 # Comments: 52",
+        "source": "HackerNews",
+        "published": "2026-12-06T22:32:45+00:00"
       },
       {
         "title": "Binance kuantum tehdidine karşı fon ayırdı",
@@ -33,9 +103,16 @@
       {
         "title": "Show HN: German Enigma Machine Walkthrough",
         "link": "https://raemond.com/enigma/",
-        "description": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 20 # Comments: 0",
+        "description": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 90 # Comments: 8",
         "source": "HackerNews",
         "published": "2026-12-06T21:36:50+00:00"
+      },
+      {
+        "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+        "link": "https://github.com/matu6968/open-mt7601u-fw",
+        "description": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 128 # Comments: 35",
+        "source": "HackerNews",
+        "published": "2026-12-06T21:33:36+00:00"
       },
       {
         "title": "YouTube reklamları Google dışına açılabilir",
@@ -52,20 +129,6 @@
         "published": "2026-12-06T21:03:40+00:00"
       },
       {
-        "title": "Bay Area man who took Bliss, one of most-viewed photos on Earth, dies",
-        "link": "https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php",
-        "description": "Article URL: https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php Comments URL: https://news.ycombinator.com/item?id=50787711 Points: 13 # Comments: 1",
-        "source": "HackerNews",
-        "published": "2026-12-06T21:01:17+00:00"
-      },
-      {
-        "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
-        "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-        "description": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 79 # Comments: 17",
-        "source": "HackerNews",
-        "published": "2026-12-06T20:48:15+00:00"
-      },
-      {
         "title": "Japon sanatçı 600 milyon sahte veri sızdırıyor",
         "link": "https://shiftdelete.net/japon-sanatci-600-milyon-sahte-veri-leakrash",
         "description": "Japon medya sanatçısı Sogen Handa, yapay zekayla ürettiği 600 milyon sahte veri kaydını bilerek açık bırakılmış bir sunucuya koydu. Amaç, çalınan kişisel verilerin değerini düşürmek.",
@@ -80,18 +143,11 @@
         "published": "2026-12-06T20:29:22+00:00"
       },
       {
-        "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-        "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-        "description": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 218 # Comments: 111",
-        "source": "HackerNews",
-        "published": "2026-12-06T20:21:36+00:00"
-      },
-      {
-        "title": "Learnings from running an LLM honeypot network",
-        "link": "https://vectoral.com/blog/llm-honeypot-network",
-        "description": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 34 # Comments: 8",
-        "source": "HackerNews",
-        "published": "2026-12-06T20:02:17+00:00"
+        "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+        "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+        "description": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of...",
+        "source": "The Verge",
+        "published": "2026-12-06T20:05:21-05:00"
       },
       {
         "title": "vivo S70 Flagship Edition periskopla geliyor",
@@ -115,60 +171,11 @@
         "published": "2026-12-06T18:56:08+03:00"
       },
       {
-        "title": "Musk: Starlink deniz altı kablolarını geçebilir",
-        "link": "https://shiftdelete.net/musk-starlink-v4-deniz-alti-kablosu",
-        "description": "Elon Musk'a göre Starlink, deniz altı kablolarının kapasitesini V3 ile değil Starlink V4 ile geçebilir. Musk bu yanıtı, Jamie Dimon'ın Reagan Ulusal Savunma Forumu'ndaki sözlerinin ardından verdi.",
-        "source": "ShiftDelete",
-        "published": "2026-12-06T18:31:31+03:00"
-      },
-      {
-        "title": "11.11 indirimleri Apple'a yaradı",
-        "link": "https://shiftdelete.net/apple-cin-11-11-satis-birincisi-counterpoint",
-        "description": "Apple Çin pazarında 11.11 alışveriş döneminin en çok satan markası oldu. Pazar yüzde 17 küçülürken en çok satan beş akıllı telefonun tamamı iPhone oldu.",
-        "source": "ShiftDelete",
-        "published": "2026-12-06T17:59:19+03:00"
-      },
-      {
-        "title": "How fast can you break an elliptic curve?",
-        "link": "https://ecdlp.live/",
-        "description": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 181 # Comments: 52",
-        "source": "HackerNews",
-        "published": "2026-12-06T17:44:04+00:00"
-      },
-      {
-        "title": "Mid-conversation system instructions in the Gemini API",
-        "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-        "description": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 73 # Comments: 24",
-        "source": "HackerNews",
-        "published": "2026-12-06T17:08:35+00:00"
-      },
-      {
         "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
         "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
         "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
         "source": "TechCrunch",
         "published": "2026-12-06T17:05:00+00:00"
-      },
-      {
-        "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-        "link": "https://artie.com/careers",
-        "description": "Article URL: https://artie.com/careers Comments URL: https://news.ycombinator.com/item?id=50785408 Points: 0 # Comments: 0",
-        "source": "HackerNews",
-        "published": "2026-12-06T17:04:06+00:00"
-      },
-      {
-        "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-        "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-        "description": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 75 # Comments: 55",
-        "source": "HackerNews",
-        "published": "2026-12-06T16:38:31+00:00"
-      },
-      {
-        "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-        "link": "https://cactuscompute.com/blog/mirage",
-        "description": "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 52 # Comments: 10",
-        "source": "HackerNews",
-        "published": "2026-12-06T16:35:19+00:00"
       },
       {
         "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -344,16 +351,44 @@
         "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started...",
         "source": "The Verge",
         "published": "2026-12-04T14:13:43-05:00"
-      },
-      {
-        "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-        "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-        "description": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually...",
-        "source": "The Verge",
-        "published": "2026-12-04T13:00:32-05:00"
       }
     ],
     "dunya": [
+      {
+        "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+        "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+        "description": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+        "source": "BBC News",
+        "published": "2026-12-07T03:47:59+00:00"
+      },
+      {
+        "title": "Eisenkot says he's ready to form Israeli government",
+        "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+        "description": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+        "source": "BBC News",
+        "published": "2026-12-07T01:32:32+00:00"
+      },
+      {
+        "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+        "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+        "description": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+        "source": "BBC News",
+        "published": "2026-12-07T01:20:04+00:00"
+      },
+      {
+        "title": "Hospital bosses given one month to draw up plans to end corridor care",
+        "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+        "description": "Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.",
+        "source": "BBC News",
+        "published": "2026-12-07T00:56:27+00:00"
+      },
+      {
+        "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
+        "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+        "description": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+        "source": "BBC News",
+        "published": "2026-12-06T22:51:59+00:00"
+      },
       {
         "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
         "link": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
@@ -376,20 +411,6 @@
         "published": "2026-12-06T18:46:09+00:00"
       },
       {
-        "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-        "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-        "description": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
-        "source": "BBC News",
-        "published": "2026-12-06T17:18:09+00:00"
-      },
-      {
-        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-        "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-        "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-        "source": "BBC News",
-        "published": "2026-12-06T16:45:33+00:00"
-      },
-      {
         "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
         "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
         "description": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
@@ -404,32 +425,11 @@
         "published": "2026-12-06T15:00:43+00:00"
       },
       {
-        "title": "Business secretary warns against laws to slow AI development",
-        "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-        "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-        "source": "BBC News",
-        "published": "2026-12-06T14:43:37+00:00"
-      },
-      {
         "title": "Police probe part of Lucy Letby investigation",
         "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
         "description": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
         "source": "BBC News",
         "published": "2026-12-06T14:06:13+00:00"
-      },
-      {
-        "title": "Two men arrested after girl dies crossing Channel",
-        "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
-        "description": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.",
-        "source": "BBC News",
-        "published": "2026-12-06T13:48:30+00:00"
-      },
-      {
-        "title": "One year on from Bondi Beach shooting, Australia remembers",
-        "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-        "description": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
-        "source": "BBC News",
-        "published": "2026-12-06T13:04:25+00:00"
       },
       {
         "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
@@ -488,8 +488,8 @@
         "published": "2026-12-06T04:20:25-05:00"
       },
       {
-        "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-        "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+        "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+        "link": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
         "description": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
         "source": "NPR",
         "published": "2026-12-06T03:53:14-05:00"
@@ -571,7 +571,84 @@
         "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-07-aralik-2026-1754265",
         "description": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 07 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?...",
         "source": "NTV",
-        "published": "2026-12-07T01:30:00+03:00"
+        "published": "2026-12-07T07:00:00+03:00"
+      },
+      {
+        "title": "Valilikler peşe duyurdu: Birçok ilde eğitime kar tatili",
+        "link": "https://www.sozcu.com.tr/valilikler-pese-duyurdu-bircok-ilde-egitime-kar-tatili-p387323",
+        "description": "Valilikler peşe duyurdu: Birçok ilde eğitime kar tatili",
+        "source": "Sözcü",
+        "published": "2026-12-07T06:55:05+03:00"
+      },
+      {
+        "title": "Altında iki haftalık yükselişe fren: Gözler Fed kararında",
+        "link": "https://www.sozcu.com.tr/altinda-iki-haftalik-yukselise-fren-gozler-fed-kararinda-p387331",
+        "description": "Altında iki haftalık yükselişe fren: Gözler Fed kararında",
+        "source": "Sözcü",
+        "published": "2026-12-07T06:25:41+03:00"
+      },
+      {
+        "title": "İstanbul'a beklenen kar geldi",
+        "link": "https://www.sozcu.com.tr/kar-istanbulun-iki-yakasina-yayildi-p387330",
+        "description": "İstanbul'a beklenen kar geldi",
+        "source": "Sözcü",
+        "published": "2026-12-07T05:35:11+03:00"
+      },
+      {
+        "title": "Sarıyer'de kuru yük gemisi karaya oturdu",
+        "link": "https://www.sozcu.com.tr/sariyerde-kuru-yuk-gemisi-karaya-oturdu-p387329",
+        "description": "Sarıyer'de kuru yük gemisi karaya oturdu",
+        "source": "Sözcü",
+        "published": "2026-12-07T04:54:54+03:00"
+      },
+      {
+        "title": "Son Dakika... Çatalca ve Silivri'de eğitime bir gün ara",
+        "link": "https://www.sozcu.com.tr/catalca-ve-silivride-egitime-bir-gun-ara-p387328",
+        "description": "Son Dakika... Çatalca ve Silivri'de eğitime bir gün ara",
+        "source": "Sözcü",
+        "published": "2026-12-07T04:29:53+03:00"
+      },
+      {
+        "title": "İran’da 44 yıllık hakimlik yasağı için inceleme talimatı",
+        "link": "https://www.sozcu.com.tr/iranda-44-yillik-hakimlik-yasagi-icin-inceleme-talimati-p387326",
+        "description": "İran’da 44 yıllık hakimlik yasağı için inceleme talimatı",
+        "source": "Sözcü",
+        "published": "2026-12-07T04:14:25+03:00"
+      },
+      {
+        "title": "ABD borsalarında 23 saatlik işlem dönemi başladı",
+        "link": "https://www.sozcu.com.tr/nasdaq-ve-nyse-arcada-gunde-23-saat-islem-donemi-basladi-p387327",
+        "description": "ABD borsalarında 23 saatlik işlem dönemi başladı",
+        "source": "Sözcü",
+        "published": "2026-12-07T04:11:57+03:00"
+      },
+      {
+        "title": "Tokat’ta karda mahsur kalan 9 kişi 8 saatte kurtarıldı",
+        "link": "https://www.sozcu.com.tr/tokatta-karda-mahsur-kalan-9-kisi-8-saatte-kurtarildi-p387325",
+        "description": "Tokat’ta karda mahsur kalan 9 kişi 8 saatte kurtarıldı",
+        "source": "Sözcü",
+        "published": "2026-12-07T03:28:57+03:00"
+      },
+      {
+        "title": "D-100 Karayolu’nda seyir halindeki otomobil alev alev yandı",
+        "link": "https://www.sozcu.com.tr/d-100-karayolu-nda-seyir-halindeki-otomobil-alev-alev-yandi-p387324",
+        "description": "D-100 Karayolu’nda seyir halindeki otomobil alev alev yandı",
+        "source": "Sözcü",
+        "published": "2026-12-07T02:07:23+03:00"
+      },
+      {
+        "title": "Adana'da mahsur kalan 36 dağcıya ulaşıldı",
+        "link": "https://www.ntv.com.tr/turkiye/adanada-mahsur-kalan-36-dagciya-ulasildi-1754260",
+        "description": "Adana'da, dağlık alanda yollarını kaybederek mahsur kalan 36 dağcı için çalışma başlatıldı. İçişleri Bakanı Mustafa Çiftçi, ekibin sağ salim bulunduğunu ve durumlarının iyi olduğu aktardı.",
+        "source": "NTV",
+        "published": "2026-12-07T01:45:29+03:00"
+      },
+      {
+        "title": "Kar yağışı: İstanbul'da iki ilçede; 11 ilin tamamında eğitime ara verildi",
+        "link": "https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&at_campaign=rss",
+        "description": "İçişleri Bakanı Mustafa Çiftçi, Türkiye genelinde etkili olan hava koşulları nedeniyle 11 ilin tamamında ve 19 ilin çeşitli ilçelerinde 7 Aralık Pazartesi günü eğitime ara verildiğini açıkladı.",
+        "source": "BBC Turkish",
+        "published": "2026-12-07T01:11:42+00:00"
       },
       {
         "title": "Kazdağları'nda buzlanma nedeniyle yolda kalan araçlar kurtarıldı",
@@ -581,67 +658,11 @@
         "published": "2026-12-07T01:09:12+03:00"
       },
       {
-        "title": "Böyle maç yok! İspanya’da 11 gollü düellonun düğümü 90+9'da çözüldü",
-        "link": "https://www.sozcu.com.tr/boyle-mac-yok-ispanya-da-11-gollu-duellonun-dugumu-90-9-da-cozuldu-p387321",
-        "description": "Böyle maç yok! İspanya’da 11 gollü düellonun düğümü 90+9'da çözüldü",
-        "source": "Sözcü",
-        "published": "2026-12-07T01:07:46+03:00"
-      },
-      {
-        "title": "Toprak kaymasının hiç durmadığı yamaca 145 metrelik çelik köprü inşa ettiler",
-        "link": "https://www.sozcu.com.tr/toprak-kaymasinin-hic-durmadigi-yamaca-145-metrelik-celik-kopru-insa-ettiler-p387320",
-        "description": "Toprak kaymasının hiç durmadığı yamaca 145 metrelik çelik köprü inşa ettiler",
-        "source": "Sözcü",
-        "published": "2026-12-07T01:01:05+03:00"
-      },
-      {
-        "title": "Milan, Parma'yı tek golle geçti: Seri 5 maça çıktı",
-        "link": "https://www.sozcu.com.tr/milan-parmayi-tek-golle-gecti-seri-5-maca-cikti-p387317",
-        "description": "Milan, Parma'yı tek golle geçti: Seri 5 maça çıktı",
-        "source": "Sözcü",
-        "published": "2026-12-07T00:47:06+03:00"
-      },
-      {
         "title": "Yurdun birçok noktasında yoğun kar var. Araçlar mahsur kaldı, ulaşımda aksamalar yaşanıyor",
         "link": "https://www.ntv.com.tr/turkiye/galeri-yurdun-bircok-noktasinda-yogun-kar-var-araclar-mahsur-kaldi-ekipler-kurtardi-1754254",
         "description": "Yurdun hem doğusu hem de batısı kar altında. Yoğun kar birçok noktada ulaşımda aksamalara neden oluyor.",
         "source": "NTV",
         "published": "2026-12-07T00:46:30+03:00"
-      },
-      {
-        "title": "KKTC'de sandıkların yüzde 90'ı açıldı! CTP'den zafer açıklaması",
-        "link": "https://www.sozcu.com.tr/kktc-de-sandiklarin-yuzde-90-i-acildi-ctp-den-zafer-aciklamasi-p387315",
-        "description": "KKTC'de sandıkların yüzde 90'ı açıldı! CTP'den zafer açıklaması",
-        "source": "Sözcü",
-        "published": "2026-12-07T00:28:09+03:00"
-      },
-      {
-        "title": "Turgutluspor maçı sonrası ortalık karıştı! Teknik direktör Zeynep Mestan’dan olay açıklama",
-        "link": "https://www.sozcu.com.tr/turgutluspor-maci-sonrasi-ortalik-karisti-teknik-direktor-zeynep-mestandan-olay-aciklama-p387316",
-        "description": "Turgutluspor maçı sonrası ortalık karıştı! Teknik direktör Zeynep Mestan’dan olay açıklama",
-        "source": "Sözcü",
-        "published": "2026-12-07T00:25:18+03:00"
-      },
-      {
-        "title": "Halı sahada fenalaşan jandarma uzman çavuş hayatını kaybetti",
-        "link": "https://www.sozcu.com.tr/aydin-hali-sahada-fenalasan-jandarma-uzman-cavus-hayatini-kaybetti-p387313",
-        "description": "Halı sahada fenalaşan jandarma uzman çavuş hayatını kaybetti",
-        "source": "Sözcü",
-        "published": "2026-12-07T00:21:03+03:00"
-      },
-      {
-        "title": "Milli Takım’ın rakibinin hocası maçlar başlamadan umudu kesti: ‘Türklere karşı şansımız yok’",
-        "link": "https://www.sozcu.com.tr/milli-takimin-rakibinin-hocasi-maclar-baslamadan-umudu-kesti-turklere-karsi-sansimiz-yok-p387312",
-        "description": "Milli Takım’ın rakibinin hocası maçlar başlamadan umudu kesti: ‘Türklere karşı şansımız yok’",
-        "source": "Sözcü",
-        "published": "2026-12-07T00:02:46+03:00"
-      },
-      {
-        "title": "Adana'da mahsur kalan 36 dağcıya ulaşıldı",
-        "link": "https://www.ntv.com.tr/turkiye/adanada-mahsur-kalan-36-dagciya-ulasildi-1754260",
-        "description": "Adana'da, dağlık alanda yollarını kaybederek mahsur kalan 36 dağcı için çalışma başlatıldı. İçişleri Bakanı Mustafa Çiftçi, ekibin sağ salim bulunduğunu ve durumlarının iyi olduğu aktardı.",
-        "source": "NTV",
-        "published": "2026-12-06T23:54:47+03:00"
       },
       {
         "title": "İstanbul'dan kar manzaraları. Lapa lapa yağıyor",
@@ -651,13 +672,6 @@
         "published": "2026-12-06T23:51:30+03:00"
       },
       {
-        "title": "Arsenal derbide de takıldı: Üst üste dördüncü beraberlik",
-        "link": "https://www.sozcu.com.tr/arsenal-derbide-de-takildi-ust-uste-dorduncu-beraberlik-p387310",
-        "description": "Arsenal derbide de takıldı: Üst üste dördüncü beraberlik",
-        "source": "Sözcü",
-        "published": "2026-12-06T23:37:20+03:00"
-      },
-      {
         "title": "Marmara'da fırtına. Feribot seferlerinde iptaller var",
         "link": "https://www.ntv.com.tr/turkiye/marmarada-firtina-feribot-seferlerinde-iptaller-var-1754248",
         "description": "Bursa Deniz Otobüsleri (BUDO) ve İstanbul Deniz Otobüslerinin (İDO) yarınki bazı seferleri olumsuz hava şartları nedeniyle iptal edildi.",
@@ -665,18 +679,11 @@
         "published": "2026-12-06T23:29:05+03:00"
       },
       {
-        "title": "Nihat Kahveci Beşiktaşlı yıldıza övgüler yağdırdı! Ronaldo, Ronaldinho, Messi ve Neymar’dan örnek verdi",
-        "link": "https://www.sozcu.com.tr/nihat-kahveci-besiktasli-yildiza-ovguler-yagdirdi-ronaldo-ronaldinho-messi-ve-neymar-dan-ornek-verdi-p387307",
-        "description": "Nihat Kahveci Beşiktaşlı yıldıza övgüler yağdırdı! Ronaldo, Ronaldinho, Messi ve Neymar’dan örnek verdi",
-        "source": "Sözcü",
-        "published": "2026-12-06T23:00:13+03:00"
-      },
-      {
         "title": "Kıbrıs'ın kuzeyinde seçim: Muhalefetteki CTP zafer ilan etti",
         "link": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss",
         "description": "Kıbrıs'ın kuzeyinde yapılan seçimlerin ardından muhalefetteki Cumhuriyetçi Türk Partisi'nin (CTP) Genel Başkanı Sıla Usar İncirli, \"Kıbrıs Türk halkı hükümeti kurma ve toplumsal bütünlüğü sağlama görevini CTP'ye verdi\" diyerek zafer ilan etti.",
         "source": "BBC Turkish",
-        "published": "2026-12-06T22:35:48+00:00"
+        "published": "2026-12-06T22:52:27+00:00"
       },
       {
         "title": "Eisenkot, İsrail Cumhurbaşkanı'na hükümeti kurmaya hazır olduğunu söyledi",
@@ -719,13 +726,6 @@
         "description": "Şans Topu (5+1) çekiliş sonuçları açıklandı. Kazandıran şanslı numaraları görmek ve MPİ bilet sorgulama modülü üzerinden ikramiye kontrolü yapmak için tıklayın.",
         "source": "NTV",
         "published": "2026-12-06T21:19:15+03:00"
-      },
-      {
-        "title": "Kar yağışı: İstanbul'da önlemler; bazı illerde eğitime ara verildi",
-        "link": "https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&at_campaign=rss",
-        "description": "Türkiye'nin çeşitli bölgelerinde etkili olan kar yağışı ve buzlanma nedeniyle Erzurum ve Kocaeli dahil bazı illerde 7 Aralık Pazartesi günü eğitime tamamen veya kısmen ara verildi. İstanbul Valiliği kent genelinde kar yağışına karşı gerekli...",
-        "source": "BBC Turkish",
-        "published": "2026-12-06T21:06:09+00:00"
       },
       {
         "title": "Eyüpsultan başkanvekili seçimi neden tartışılıyor, taraflar ne diyor?",
@@ -779,14 +779,14 @@
     ]
   },
   "exchange_rates": {
-    "usd_try": 50.9694,
-    "eur_try": 55.173,
-    "eur_usd": 0.9239
+    "usd_try": 50.9921,
+    "eur_try": 55.1737,
+    "eur_usd": 0.9242
   },
   "weather": {
-    "condition": "Patchy rain nearby",
-    "temp": "+54°F",
-    "wind": "↖6mph",
-    "humidity": "89%"
+    "condition": null,
+    "temp": null,
+    "wind": null,
+    "humidity": null
   }
 }
