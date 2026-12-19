@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:38:34.027273+00:00",
+  "updated_at": "2026-12-19T01:01:16.590358+00:00",
   "categories": {
     "teknoloji": [
       {
@@ -10,11 +10,74 @@
         "published": "2026-12-19T00:03:53+03:00"
       },
       {
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "source": "TechCrunch",
+        "published": "2026-12-18T23:43:27+00:00"
+      },
+      {
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "description": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 160 # Comments: 32",
+        "source": "HackerNews",
+        "published": "2026-12-18T23:17:24+00:00"
+      },
+      {
+        "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+        "link": "https://arxiv.org/abs/2612.14168",
+        "description": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 14 # Comments: 2",
+        "source": "HackerNews",
+        "published": "2026-12-18T23:14:46+00:00"
+      },
+      {
+        "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+        "link": "https://arxiv.org/abs/2612.28930",
+        "description": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 20 # Comments: 0",
+        "source": "HackerNews",
+        "published": "2026-12-18T22:32:29+00:00"
+      },
+      {
+        "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+        "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+        "description": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+        "source": "TechCrunch",
+        "published": "2026-12-18T22:30:13+00:00"
+      },
+      {
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "source": "TechCrunch",
+        "published": "2026-12-18T22:19:44+00:00"
+      },
+      {
         "title": "Avengers: Secret Wars ne zaman çıkacak?",
         "link": "https://shiftdelete.net/avengers-secret-wars-ne-zaman-cikacak",
         "description": "Russo kardeşlerin yönettiği film, Avengers: Doomsday'in hikayesini sürdürecek. Kadroda şimdilik kesinleşen tek isim Doctor Doom rolündeki Robert Downey Jr.",
         "source": "ShiftDelete",
         "published": "2026-12-18T22:08:46+03:00"
+      },
+      {
+        "title": "Immich v4.0",
+        "link": "https://immich.app/blog/v4.0.0-release",
+        "description": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 130 # Comments: 39",
+        "source": "HackerNews",
+        "published": "2026-12-18T21:51:46+00:00"
+      },
+      {
+        "title": "GTA VI Now Playable at 30 FPS on Linux",
+        "link": "https://portwatch-vi.xyz/",
+        "description": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 177 # Comments: 139",
+        "source": "HackerNews",
+        "published": "2026-12-18T21:47:17+00:00"
+      },
+      {
+        "title": "Muse Glimmer 1.5",
+        "link": "https://dev.meta.ai/models/muse-glimmer",
+        "description": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 263 # Comments: 92",
+        "source": "HackerNews",
+        "published": "2026-12-18T21:24:54+00:00"
       },
       {
         "title": "Huawei Ascend sevkiyatını ikiye katlamak istiyor",
@@ -24,16 +87,23 @@
         "published": "2026-12-18T21:01:15+03:00"
       },
       {
-        "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
         "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-        "description": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 16 # Comments: 3",
+        "description": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 156 # Comments: 57",
         "source": "HackerNews",
         "published": "2026-12-18T20:56:56+00:00"
       },
       {
+        "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+        "link": "https://subjective.work/blog/piskuit/en.html",
+        "description": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 29 # Comments: 1",
+        "source": "HackerNews",
+        "published": "2026-12-18T20:51:03+00:00"
+      },
+      {
         "title": "New versions of CockroachDB are going to be closed source",
         "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
-        "description": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 19 # Comments: 7",
+        "description": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 194 # Comments: 122",
         "source": "HackerNews",
         "published": "2026-12-18T20:50:26+00:00"
       },
@@ -59,11 +129,11 @@
         "published": "2026-12-18T20:29:20+03:00"
       },
       {
-        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-        "link": "https://github.com/V3sr/chonk.cpp",
-        "description": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 70 # Comments: 17",
+        "title": "Bongo Cat",
+        "link": "https://bongo.cat/",
+        "description": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 112 # Comments: 11",
         "source": "HackerNews",
-        "published": "2026-12-18T19:57:18+00:00"
+        "published": "2026-12-18T20:06:49+00:00"
       },
       {
         "title": "Galaxy S24 ve S23 Aralık güncellemesi yayınlandı",
@@ -101,11 +171,11 @@
         "published": "2026-12-18T18:52:54+03:00"
       },
       {
-        "title": "M 7.1 – East of Hokkaido, Japan",
-        "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-        "description": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 123 # Comments: 22",
-        "source": "HackerNews",
-        "published": "2026-12-18T18:48:12+00:00"
+        "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+        "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+        "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they...",
+        "source": "The Verge",
+        "published": "2026-12-18T18:47:42-05:00"
       },
       {
         "title": "Bakan Kacır Made in EU için AB'ye seslendi",
@@ -122,32 +192,11 @@
         "published": "2026-12-18T18:31:57+03:00"
       },
       {
-        "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-        "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-        "description": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 225 # Comments: 43",
-        "source": "HackerNews",
-        "published": "2026-12-18T18:20:59+00:00"
-      },
-      {
-        "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-        "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-        "description": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 77 # Comments: 42",
-        "source": "HackerNews",
-        "published": "2026-12-18T18:16:57+00:00"
-      },
-      {
-        "title": "Anna's Archive Torrent Swarm Triage",
-        "link": "https://project-elyx.github.io/ATor/",
-        "description": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 590 # Comments: 194",
-        "source": "HackerNews",
-        "published": "2026-12-18T18:06:01+00:00"
-      },
-      {
-        "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-        "link": "https://github.com/emberian/swarmholler",
-        "description": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which...",
-        "source": "HackerNews",
-        "published": "2026-12-18T18:04:36+00:00"
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable...",
+        "source": "The Verge",
+        "published": "2026-12-18T18:04:08-05:00"
       },
       {
         "title": "1080p mi 1440p mi? 27 İnç Oyun Monitörü İçin Çözünürlük Rehberi",
@@ -169,6 +218,13 @@
         "description": "Galaxy A38 5G'nin sızdırılan kılıf görselleri tasarımın değişmeyeceğini, asıl yeniliklerin ise donanımda olacağını gösteriyor.",
         "source": "Webtekno",
         "published": "2026-12-18T17:43:07+03:00"
+      },
+      {
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a...",
+        "source": "The Verge",
+        "published": "2026-12-18T17:37:33-05:00"
       },
       {
         "title": "En Sağlam Motora Sahip 9 Otomobil",
@@ -213,25 +269,11 @@
         "published": "2026-12-18T17:02:53+03:00"
       },
       {
-        "title": "Ask HN: What is the point of LICENCE in the AI age?",
-        "link": "https://news.ycombinator.com/item?id=50954030",
-        "description": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any...",
-        "source": "HackerNews",
-        "published": "2026-12-18T16:59:32+00:00"
-      },
-      {
         "title": "Subaru Aralık 2026 Sıfır Araç Fiyat Listesi: Güncel Kampanyalar ve Fırsatlar",
         "link": "\n                    https://www.webtekno.com/subaru-aralik-2026-fiyat-indirim-kredi-kampanya-h230873.html\n                    ",
         "description": "Subaru Aralık 2026 döneminde SUV modelleri, Boxer motor teknolojisi ve sürekli dört tekerlekten çekiş sistemiyle öne çıkan Subaru, güncel kampanyalarını paylaştı.",
         "source": "Webtekno",
         "published": "2026-12-18T16:48:39+03:00"
-      },
-      {
-        "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-        "link": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-        "description": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 43 # Comments: 34",
-        "source": "HackerNews",
-        "published": "2026-12-18T16:48:29+00:00"
       },
       {
         "title": "OpenAI adds live video chat to ChatGPT",
@@ -283,13 +325,6 @@
         "published": "2026-12-18T09:18:28-05:00"
       },
       {
-        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-        "description": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in...",
-        "source": "The Verge",
-        "published": "2026-12-18T08:00:03-05:00"
-      },
-      {
         "title": "Thinking Machines launches its real-time AI model in limited preview",
         "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
         "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
@@ -311,49 +346,42 @@
         "published": "2026-12-17T22:55:45+00:00"
       },
       {
-        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-        "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-        "description": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-        "source": "TechCrunch",
-        "published": "2026-12-17T22:16:36+00:00"
-      },
-      {
-        "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-        "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-        "description": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-        "source": "TechCrunch",
-        "published": "2026-12-17T21:03:48+00:00"
-      },
-      {
-        "title": "Mercor acknowledges customers paused projects after security incident",
-        "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-        "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-        "source": "TechCrunch",
-        "published": "2026-12-17T20:58:38+00:00"
-      },
-      {
-        "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-        "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-        "description": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out,...",
-        "source": "The Verge",
-        "published": "2026-12-17T17:07:19-05:00"
-      },
-      {
         "title": "Silksong’s first expansion feels like a grand pirate adventure",
         "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
         "description": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area...",
         "source": "The Verge",
         "published": "2026-12-17T14:30:18-05:00"
-      },
-      {
-        "title": "In 2026, we asked what TVs were really doing with our data",
-        "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-        "description": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around...",
-        "source": "The Verge",
-        "published": "2026-12-15T17:49:54-05:00"
       }
     ],
     "dunya": [
+      {
+        "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+        "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+        "description": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+        "source": "BBC News",
+        "published": "2026-12-19T00:27:37+00:00"
+      },
+      {
+        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+        "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+        "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+        "source": "BBC News",
+        "published": "2026-12-18T23:54:54+00:00"
+      },
+      {
+        "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+        "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
+        "description": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
+        "source": "BBC News",
+        "published": "2026-12-18T22:46:45+00:00"
+      },
+      {
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+        "source": "BBC News",
+        "published": "2026-12-18T21:45:15+00:00"
+      },
       {
         "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
         "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
@@ -390,13 +418,6 @@
         "published": "2026-12-18T19:55:04+00:00"
       },
       {
-        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-        "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-        "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-        "source": "BBC News",
-        "published": "2026-12-18T19:55:02+00:00"
-      },
-      {
         "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
         "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
         "description": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin...",
@@ -404,11 +425,11 @@
         "published": "2026-12-18T19:23:13+00:00"
       },
       {
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-        "source": "BBC News",
-        "published": "2026-12-18T18:22:59+00:00"
+        "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+        "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+        "description": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+        "source": "NPR",
+        "published": "2026-12-18T18:47:40-05:00"
       },
       {
         "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
@@ -430,13 +451,6 @@
         "description": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
         "source": "BBC News",
         "published": "2026-12-18T16:03:19+00:00"
-      },
-      {
-        "title": "Justin Timberlake tells documentary he was abused as a toddler",
-        "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-        "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-        "source": "BBC News",
-        "published": "2026-12-18T12:49:23+00:00"
       },
       {
         "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
@@ -509,20 +523,6 @@
         "published": "2026-12-18T07:00:00-05:00"
       },
       {
-        "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
-        "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-        "description": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
-        "source": "NPR",
-        "published": "2026-12-18T06:00:00-05:00"
-      },
-      {
-        "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
-        "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-        "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-        "source": "BBC News",
-        "published": "2026-12-18T02:38:57+00:00"
-      },
-      {
         "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
         "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
         "description": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian...",
@@ -567,18 +567,53 @@
     ],
     "turkiye": [
       {
+        "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 19 Aralık 2026",
+        "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-19-aralik-2026-1756198",
+        "description": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 19 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?...",
+        "source": "NTV",
+        "published": "2026-12-19T04:00:00+03:00"
+      },
+      {
+        "title": "Sarp Sınır Kapısı'nda ele geçirildi: Değeri 18 milyon lira",
+        "link": "https://www.sozcu.com.tr/sarp-sinir-kapisinda-ele-gecirildi-degeri-18-milyon-lira-p390887",
+        "description": "Sarp Sınır Kapısı'nda ele geçirildi: Değeri 18 milyon lira",
+        "source": "Sözcü",
+        "published": "2026-12-19T02:55:05+03:00"
+      },
+      {
+        "title": "Trump hedefindeki yeni ülkeyi duyurup tarih verdi",
+        "link": "https://www.sozcu.com.tr/trump-hedefindeki-yeni-ulkeyi-duyurup-tarih-verdi-p390882",
+        "description": "Trump hedefindeki yeni ülkeyi duyurup tarih verdi",
+        "source": "Sözcü",
+        "published": "2026-12-19T01:45:11+03:00"
+      },
+      {
+        "title": "Rıdvan Dilmen’den olay itiraf! ‘Fenerbahçe ile ilgili duygularıma yenildim’",
+        "link": "https://www.sozcu.com.tr/ridvan-dilmen-den-olay-itiraf-fenerbahce-ile-ilgili-duygularima-yenildim-p390881",
+        "description": "Rıdvan Dilmen’den olay itiraf! ‘Fenerbahçe ile ilgili duygularıma yenildim’",
+        "source": "Sözcü",
+        "published": "2026-12-19T01:17:04+03:00"
+      },
+      {
+        "title": "Beşiktaş Fuzul, Belgrad'da dağıldı! EuroLeague'de 40 sayılık yenilgi",
+        "link": "https://www.sozcu.com.tr/besiktas-fuzul-belgrad-da-dagildi-euroleague-de-40-sayilik-yenilgi-p390879",
+        "description": "Beşiktaş Fuzul, Belgrad'da dağıldı! EuroLeague'de 40 sayılık yenilgi",
+        "source": "Sözcü",
+        "published": "2026-12-19T00:38:56+03:00"
+      },
+      {
+        "title": "Tartıştığı kadını av tüfeği ile öldürüp, intihar etti",
+        "link": "https://www.ntv.com.tr/turkiye/tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-1756200",
+        "description": "Gaziantep’te tartıştığı Şaziye Yasemin Serengil'i (30) av tüfeği ile öldüren Rıdvan Sayan (36) aynı tüfekle intihar etti.",
+        "source": "NTV",
+        "published": "2026-12-19T00:38:33+03:00"
+      },
+      {
         "title": "Bayraktar TB2 1,5 milyon uçuş saatini aştı",
         "link": "https://www.ntv.com.tr/turkiye/galeri-bayraktar-tb2-15-milyon-ucus-saatini-asti-1756196",
         "description": "Türkiye’nin ilk milli silahlı insansız hava aracı (SİHA) Bayraktar TB2, 2014 yılında envantere girmesinden bu yana geçen 12 yılda toplam 1,5 milyon uçuş saatini aştı.",
         "source": "NTV",
         "published": "2026-12-19T00:34:05+03:00"
-      },
-      {
-        "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 19 Aralık 2026",
-        "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-19-aralik-2026-1756198",
-        "description": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 19 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?...",
-        "source": "NTV",
-        "published": "2026-12-19T00:30:00+03:00"
       },
       {
         "title": "Ekonomist Özel'den altın ve dolar uyarısı: İki kritik senaryoya dikkat çekti",
@@ -593,6 +628,20 @@
         "description": "Anadolu Efes Başantrenörü Pablo Laso: \"Hayal kırıklığı yaşıyoruz\"",
         "source": "Sözcü",
         "published": "2026-12-19T00:13:46+03:00"
+      },
+      {
+        "title": "Türkiye ve 7 ülkeden ortak çağrı",
+        "link": "https://www.sozcu.com.tr/turkiye-ve-7-ulkeden-ortak-cagri-p390877",
+        "description": "Türkiye ve 7 ülkeden ortak çağrı",
+        "source": "Sözcü",
+        "published": "2026-12-19T00:11:26+03:00"
+      },
+      {
+        "title": "'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altında ırkçılık nasıl meşrulaştı?",
+        "link": "https://www.bbc.com/turkce/articles/c9rkgke23xxmo?at_medium=RSS&at_campaign=rss",
+        "description": "Bir yüzyılı aşkın süre boyunca yerli halklar, Afrikalılar, Asyalılar ve sömürgeleştirilmiş diğer toplulukların üyeleri, Avrupa ve Kuzey Amerika'da ücret ödeyerek gelen kalabalıklara canlı sergi nesneleri olarak gösterildi.",
+        "source": "BBC Turkish",
+        "published": "2026-12-19T00:03:25+00:00"
       },
       {
         "title": "Türk bayrağı önünde dua eden vatandaşın görüntüleri ilgi gördü",
@@ -616,13 +665,6 @@
         "published": "2026-12-18T23:48:45+03:00"
       },
       {
-        "title": "‘Emre hocanın yerinde olsam’! Nihat Kahveci’den Fenerbahçeli yıldıza sert eleştiri: ‘Böylesini daha önce görmedim’",
-        "link": "https://www.sozcu.com.tr/emre-hocanin-yerinde-olsam-nihat-kahveci-den-fenerbahceli-yildiza-sert-elestiri-boylesini-daha-once-p390870",
-        "description": "‘Emre hocanın yerinde olsam’! Nihat Kahveci’den Fenerbahçeli yıldıza sert eleştiri: ‘Böylesini daha önce görmedim’",
-        "source": "Sözcü",
-        "published": "2026-12-18T23:46:39+03:00"
-      },
-      {
         "title": "Futbolda bahis depremi TFF'ye sıçradı! Şaibeli maçlar iptal olur mu? 700 milyon TL’lik şüphe",
         "link": "https://www.sozcu.com.tr/futbolda-bahis-depremi-tff-ye-sicradi-saibeli-maclar-iptal-olur-mu-700-milyon-tl-lik-suphe-p390871",
         "description": "Futbolda bahis depremi TFF'ye sıçradı! Şaibeli maçlar iptal olur mu? 700 milyon TL’lik şüphe",
@@ -630,32 +672,11 @@
         "published": "2026-12-18T23:45:29+03:00"
       },
       {
-        "title": "Amedspor mağlubiyeti sonrası Göztepe'de şok istifa",
-        "link": "https://www.sozcu.com.tr/amedspor-maglubiyeti-sonrasi-goztepe-de-sok-istifa-p390869",
-        "description": "Amedspor mağlubiyeti sonrası Göztepe'de şok istifa",
-        "source": "Sözcü",
-        "published": "2026-12-18T23:34:12+03:00"
-      },
-      {
-        "title": "Türkiye'de grip vakaları patladı! Süper-K Varyantı Nedir?",
-        "link": "https://www.sozcu.com.tr/turkiye-de-grip-vakalari-patladi-super-k-varyanti-nedir-p390868",
-        "description": "Türkiye'de grip vakaları patladı! Süper-K Varyantı Nedir?",
-        "source": "Sözcü",
-        "published": "2026-12-18T23:19:45+03:00"
-      },
-      {
-        "title": "Emre Belözoğlu transfer için tarih verdi!",
-        "link": "https://www.sozcu.com.tr/emre-belozoglu-transfer-bugunun-konusu-degil-p390867",
-        "description": "Emre Belözoğlu transfer için tarih verdi!",
-        "source": "Sözcü",
-        "published": "2026-12-18T23:04:55+03:00"
-      },
-      {
-        "title": "Yasa dışı ameliyat çetesinin yazışmaları ortaya çıktı: Türkiye'nin nabzını ben yönetiyorum",
-        "link": "https://www.sozcu.com.tr/yasa-disi-ameliyat-cetesi-savcilik-sevki-p390866",
-        "description": "Yasa dışı ameliyat çetesinin yazışmaları ortaya çıktı: Türkiye'nin nabzını ben yönetiyorum",
-        "source": "Sözcü",
-        "published": "2026-12-18T23:01:21+03:00"
+        "title": "ABD'de sigorta şirketi CEO'su cinayetinin zanlısı Luigi Mangione'ye 35 yıl hapis cezası",
+        "link": "https://www.bbc.com/turkce/articles/cknv4vzry8pmo?at_medium=RSS&at_campaign=rss",
+        "description": "Luigi Mangione, UnitedHealthcare yöneticisi Brian Thompson'ı takip ederek öldürmekten 35 yıldan fazla hapis cezasına çarptırıldı. 28 yaşındaki Mangione, ABD'de artan sağlık hizmetleri maliyetlerine ilişkin tartışmaların odak noktası haline gelen...",
+        "source": "BBC Turkish",
+        "published": "2026-12-18T23:20:02+00:00"
       },
       {
         "title": "Yasa dışı cinsiyet değiştirme soruşturmasında 20 kişi hakkında tutuklama talebi",
@@ -663,6 +684,13 @@
         "description": "Yasa dışı cinsiyet değişikliği soruşturmasında gözaltına alınan 40 kişiden 20'si hakkında tutuklama talep edildi.",
         "source": "NTV",
         "published": "2026-12-18T22:30:24+03:00"
+      },
+      {
+        "title": "Ukrayna'dan Kırım'ı Rusya'ya bağlayan stratejik köprüye yeni saldırı",
+        "link": "https://www.bbc.com/turkce/articles/cvwy0yp2kr0yo?at_medium=RSS&at_campaign=rss",
+        "description": "Rusya'yı işgal ettiği Kırım'a bağlayan stratejik öneme sahip Kerç Köprüsü'ne Ukrayna'nın yeni bir saldırı düzenlediği bildirildi.",
+        "source": "BBC Turkish",
+        "published": "2026-12-18T21:44:35+00:00"
       },
       {
         "title": "11 ilde uyuşturucu operasyonunda 98 gözaltı: 900 milyon liralık mal varlığına el konuldu",
@@ -698,13 +726,6 @@
         "description": "9 ilde yapılan operasyonda, kadın üreme hücrelerini yurt dışındaki tüp bebek merkezlerine sattığı iddiasıyla 44 şüpheli yakalandı.",
         "source": "NTV",
         "published": "2026-12-18T18:44:03+03:00"
-      },
-      {
-        "title": "Cumhurbaşkanı Erdoğan, İzmir Koordinasyon Toplantısı'na katıldı",
-        "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmir-koordinasyon-toplantisina-katildi-1756175",
-        "description": "Cumhurbaşkanı Recep Tayyip Erdoğan, İstanbul'da düzenlenen İzmir Koordinasyon Toplantısı'na katıldı.",
-        "source": "NTV",
-        "published": "2026-12-18T18:04:17+03:00"
       },
       {
         "title": "Justin Timberlake belgeselinde küçükken istismara uğradığını anlattı",
@@ -749,44 +770,23 @@
         "published": "2026-12-18T11:10:32+00:00"
       },
       {
-        "title": "Futbolda bahis soruşturması: TFF yöneticisi Tahir Ediz Kıray gözaltına alındı",
-        "link": "https://www.bbc.com/turkce/articles/cjg4669qw3rqo?at_medium=RSS&at_campaign=rss",
-        "description": "Türkiye Futbol Federasyonu (TFF) A Milli Takım'dan sorumlu yönetim kurulu üyesi Tahir Ediz Kıray, yasadışı bahis soruşturması kapsamında 18 Aralık Cuma günü İstanbul'da gözaltına alındı.",
-        "source": "BBC Turkish",
-        "published": "2026-12-18T08:20:34+00:00"
-      },
-      {
-        "title": "'Siber güvenlikte kaos dönemi başladı': Bir yapay zeka aracı siber saldırıları nasıl hızlandırıyor?",
-        "link": "https://www.bbc.com/turkce/articles/cw4gnnr8r5rvo?at_medium=RSS&at_campaign=rss",
-        "description": "Hacker saldırılarındaki benzeri görülmemiş küresel artışta hiçbir sektör güvende görünmüyor. Büyük markalar, seyahat ve ulaşım şirketleri, finans ve sağlık kuruluşları, hatta siber güvenlik şirketleri de saldırıların hedefi oldu. Bu saldırılar...",
-        "source": "BBC Turkish",
-        "published": "2026-12-18T07:46:41+00:00"
-      },
-      {
         "title": "Gazze'de görev yapacak polislerin eğitimi için Barış Kurulu ve Mısır arasında anlaşma imzalandı",
         "link": "https://www.bbc.com/turkce/articles/cx7v224qydd7o?at_medium=RSS&at_campaign=rss",
         "description": "Mısır, ABD Başkanı Donald Trump'ın kurduğu Barış Kurulu ve ABD destekli Filistin yönetimiyle imzalanan anlaşma kapsamında Gazze'de görev yapacak yeni sivil polis gücünü eğitecek.",
         "source": "BBC Turkish",
         "published": "2026-12-18T07:37:08+00:00"
-      },
-      {
-        "title": "Epstein belgelerinin yayımlanması yasalaştı, Trump 'Saklayacak bir şeyim yok' dedi",
-        "link": "https://www.bbc.com/turkce/articles/cm3wgg13x1vwo?at_medium=RSS&at_campaign=rss",
-        "description": "ABD Kongresi'nin iki kanadı Temsilciler Meclisi ve Senato, ABD Başkanı Donald Trump'ın cinsel suçlardan hüküm giyen ve cezaevinde ölen Jeffrey Epstein ile ilgili belgelerin kamuoyuna açıklanmasını sağlayacak yasa tasarısıyla ilgili verdiği veto...",
-        "source": "BBC Turkish",
-        "published": "2026-12-18T07:20:22+00:00"
       }
     ]
   },
   "exchange_rates": {
-    "usd_try": 51.3874,
-    "eur_try": 55.1037,
-    "eur_usd": 0.9334
+    "usd_try": 51.3974,
+    "eur_try": 54.9231,
+    "eur_usd": 0.9353
   },
   "weather": {
-    "condition": "Güneşli",
-    "temp": "+37°F",
-    "wind": "↖2mph",
-    "humidity": "47%"
+    "condition": "Parçalı bulutlu",
+    "temp": "+28°F",
+    "wind": "↖4mph",
+    "humidity": "66%"
   }
 }
