@@ -1,13 +1,48 @@
 {
-  "updated_at": "2026-12-20T19:28:01.275379+00:00",
+  "updated_at": "2026-12-20T22:41:33.984781+00:00",
   "categories": {
     "teknoloji": [
+      {
+        "title": "Play Store'da zararlı uygulama nasıl anlaşılır?",
+        "link": "https://shiftdelete.net/play-store-zararli-uygulama-nasil-anlasilir",
+        "description": "Google Play'deki uygulamaların çoğunu üçüncü taraf geliştiriciler hazırlıyor. Play Protect uyarısı, izin listesi, geliştirici bilgileri ve yorumlar, indirmeden önce tehlikeli bir uygulamayı ayırt etmenize yardım ediyor.",
+        "source": "ShiftDelete",
+        "published": "2026-12-20T23:41:08+03:00"
+      },
       {
         "title": "Siri ajanları iPhone'un kendisinde çalışabilir",
         "link": "https://shiftdelete.net/apple-siri-yapay-zeka-ajanlari-cihaz-ustu",
         "description": "Apple'ın Siri ekibi için açtığı yeni iş ilanı, ajan davranışları için eğitilecek dil modellerinin bulut yerine doğrudan cihazda çalışmasının hedeflendiğini gösteriyor.",
         "source": "ShiftDelete",
         "published": "2026-12-20T22:06:48+03:00"
+      },
+      {
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "description": "\"If it replaces human creativity, then there's a problem.\"",
+        "source": "TechCrunch",
+        "published": "2026-12-20T21:48:42+00:00"
+      },
+      {
+        "title": "US Senate passes new chip export controls",
+        "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "description": "The House could take up the bill on Monday.",
+        "source": "TechCrunch",
+        "published": "2026-12-20T21:05:06+00:00"
+      },
+      {
+        "title": "An Unneccessary Number of Alphas",
+        "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+        "description": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 11 # Comments: 0",
+        "source": "HackerNews",
+        "published": "2026-12-20T21:04:16+00:00"
+      },
+      {
+        "title": "Iskierka – programming language for synthetic data generation",
+        "link": "https://github.com/wojfil/iskierka",
+        "description": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 25 # Comments: 0",
+        "source": "HackerNews",
+        "published": "2026-12-20T20:53:11+00:00"
       },
       {
         "title": "Lokomotif AI Makinist ile Slack'e ajan getirdi",
@@ -29,6 +64,13 @@
         "description": "Togg'dan sonraki yerli binek otomobil projesinde iki model ve üç güç seçeneği planlanıyor. Tanıtım takvimi, tasarım, yatırım ve fiyat hedefine dair bilinenleri derledik.",
         "source": "ShiftDelete",
         "published": "2026-12-20T19:57:23+03:00"
+      },
+      {
+        "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+        "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "description": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 185 # Comments: 51",
+        "source": "HackerNews",
+        "published": "2026-12-20T19:52:05+00:00"
       },
       {
         "title": "Çin'de 6G testleri fabrikada başladı",
@@ -68,16 +110,23 @@
       {
         "title": "3FS: High Performance Distributed Filesystem",
         "link": "https://github.com/deepseek-ai/3fs",
-        "description": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 78 # Comments: 19",
+        "description": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 215 # Comments: 45",
         "source": "HackerNews",
         "published": "2026-12-20T18:22:56+00:00"
       },
       {
         "title": "A 17 year old macOS bug",
         "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-        "description": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 30 # Comments: 1",
+        "description": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 107 # Comments: 13",
         "source": "HackerNews",
         "published": "2026-12-20T18:11:16+00:00"
+      },
+      {
+        "title": "What models do when humanity disappears",
+        "link": "https://octopus-os.si/experiments/silent-earth/",
+        "description": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 41 # Comments: 15",
+        "source": "HackerNews",
+        "published": "2026-12-20T18:09:31+00:00"
       },
       {
         "title": "Honor X90 Pro Max ön siparişe açıldı",
@@ -89,30 +138,16 @@
       {
         "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
         "link": "https://luxir.org/",
-        "description": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 16 # Comments: 0",
+        "description": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 76 # Comments: 13",
         "source": "HackerNews",
         "published": "2026-12-20T17:54:24+00:00"
       },
       {
-        "title": "Auracast nedir, Android'de nasıl kullanılır?",
-        "link": "https://shiftdelete.net/auracast-nedir-android-bluetooth-ses-paylasimi",
-        "description": "Bluetooth LE Audio ile gelen özellik, aynı müziği arkadaşlarınızla kendi kulaklıklarından dinlemenizi sağlıyor. Pixel, Galaxy ve Xiaomi telefonlarda adımlar farklı.",
-        "source": "ShiftDelete",
-        "published": "2026-12-20T17:44:10+03:00"
-      },
-      {
         "title": "Lode Runner 2099 (now with online vs/coop play)",
         "link": "https://loderunner2099.techpique.com",
-        "description": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 9 # Comments: 1",
+        "description": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 46 # Comments: 14",
         "source": "HackerNews",
         "published": "2026-12-20T17:41:43+00:00"
-      },
-      {
-        "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-        "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-        "description": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 66 # Comments: 41",
-        "source": "HackerNews",
-        "published": "2026-12-20T17:35:58+00:00"
       },
       {
         "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -131,16 +166,9 @@
       {
         "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
         "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-        "description": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 79 # Comments: 36",
+        "description": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 168 # Comments: 64",
         "source": "HackerNews",
         "published": "2026-12-20T16:57:50+00:00"
-      },
-      {
-        "title": "It's already too late",
-        "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-        "description": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 526 # Comments: 489",
-        "source": "HackerNews",
-        "published": "2026-12-20T16:41:00+00:00"
       },
       {
         "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
@@ -152,23 +180,9 @@
       {
         "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
         "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-        "description": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 56 # Comments: 21",
+        "description": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 73 # Comments: 42",
         "source": "HackerNews",
         "published": "2026-12-20T15:23:44+00:00"
-      },
-      {
-        "title": "Ask HN: What are your predictions for 2027?",
-        "link": "https://news.ycombinator.com/item?id=50977627",
-        "description": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023:...",
-        "source": "HackerNews",
-        "published": "2026-12-20T15:06:01+00:00"
-      },
-      {
-        "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-        "link": "https://github.com/hitxueliang/cancel-without-pain",
-        "description": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 90 # Comments: 5",
-        "source": "HackerNews",
-        "published": "2026-12-20T14:40:15+00:00"
       },
       {
         "title": "The Verge’s 2026 holiday gift guide",
@@ -227,13 +241,6 @@
         "published": "2026-12-19T18:00:00+00:00"
       },
       {
-        "title": "The best gadgets to make traveling easier this holiday season",
-        "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-        "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-        "source": "TechCrunch",
-        "published": "2026-12-19T17:23:18+00:00"
-      },
-      {
         "title": "Spor Arabaların Fren Kaliperleri Neden Renkli?",
         "link": "\n                    https://www.webtekno.com/spor-arabalarin-fren-kaliperleri-neden-renkli-h230764.html\n                    ",
         "description": "Spor otomobillerde kırmızı, sarı ve mavi fren kaliperleri neden kullanılıyor? Renkli kaliperler fren performansını artırıyor mu?",
@@ -274,13 +281,6 @@
         "description": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their...",
         "source": "The Verge",
         "published": "2026-12-19T09:48:57-05:00"
-      },
-      {
-        "title": "Cybersecurity leaders are not alright",
-        "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-        "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-        "source": "TechCrunch",
-        "published": "2026-12-19T02:45:00+00:00"
       },
       {
         "title": "TOD Çöktü mü? TOD Yayın Donma Sorunu 18 Aralık 2026",
@@ -355,6 +355,20 @@
     ],
     "dunya": [
       {
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "source": "BBC News",
+        "published": "2026-12-20T22:19:15+00:00"
+      },
+      {
+        "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+        "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+        "source": "BBC News",
+        "published": "2026-12-20T21:06:14+00:00"
+      },
+      {
         "title": "Briefings against King over Lords plan must stop, says No 10",
         "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
         "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
@@ -376,13 +390,6 @@
         "published": "2026-12-20T16:23:27+00:00"
       },
       {
-        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-        "source": "BBC News",
-        "published": "2026-12-20T15:50:30+00:00"
-      },
-      {
         "title": "Safety warning issued two years before Glasgow carnival ride accident",
         "link": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss",
         "description": "A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.",
@@ -395,13 +402,6 @@
         "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
         "source": "BBC News",
         "published": "2026-12-20T15:29:13+00:00"
-      },
-      {
-        "title": "Root leads England to statement win in South Africa",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-        "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "source": "BBC News",
-        "published": "2026-12-20T14:42:37+00:00"
       },
       {
         "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
@@ -567,32 +567,102 @@
     ],
     "turkiye": [
       {
-        "title": "Donmuş göle düşen köpeğin kahramanı polis adayı oldu: O anlar kameraya yansıdı",
-        "link": "https://www.sozcu.com.tr/donmus-gole-dusen-kopegin-kahramani-polis-adayi-oldu-o-anlar-kameraya-yansidi-p392282",
-        "description": "Donmuş göle düşen köpeğin kahramanı polis adayı oldu: O anlar kameraya yansıdı",
-        "source": "Sözcü",
-        "published": "2026-12-20T22:20:16+03:00"
+        "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 21 Aralık 2026",
+        "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-21-aralik-2026-1756479",
+        "description": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 21 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?...",
+        "source": "NTV",
+        "published": "2026-12-21T01:30:00+03:00"
       },
       {
-        "title": "AFAD 5,7'lik Van Depremi'nde son durumu açıkladı",
-        "link": "https://www.sozcu.com.tr/afad-van-daki-depremin-ardindan-yapilan-calismalarin-bilancosunu-acikladi-p392279",
-        "description": "AFAD 5,7'lik Van Depremi'nde son durumu açıkladı",
+        "title": "Ertuğrul Doğan'dan Richarlison açıklaması",
+        "link": "https://www.sozcu.com.tr/ertugrul-dogan-dan-richarlison-aciklamasi-p392304",
+        "description": "Ertuğrul Doğan'dan Richarlison açıklaması",
         "source": "Sözcü",
-        "published": "2026-12-20T22:13:02+03:00"
+        "published": "2026-12-21T01:21:40+03:00"
       },
       {
-        "title": "65 yaşındaki kadının sıra dışı vakası: Kanser sanılan kitlenin altından ilaç kristalleri çıktı",
-        "link": "https://www.sozcu.com.tr/65-yasindaki-kadinin-sira-disi-vakasi-kanser-sanilan-kitlenin-altindan-ilac-kristalleri-cikti-p392280",
-        "description": "65 yaşındaki kadının sıra dışı vakası: Kanser sanılan kitlenin altından ilaç kristalleri çıktı",
+        "title": "Arda Güler yine boş geçmedi, Real Madrid kazandı",
+        "link": "https://www.sozcu.com.tr/arda-guler-yine-bos-gecmedi-real-madrid-kazandi-p392302",
+        "description": "Arda Güler yine boş geçmedi, Real Madrid kazandı",
         "source": "Sözcü",
-        "published": "2026-12-20T22:05:24+03:00"
+        "published": "2026-12-21T01:07:05+03:00"
       },
       {
-        "title": "Vlahovic'ten gol krallığı sözleri",
-        "link": "https://www.sozcu.com.tr/vlahovic-ten-gol-kralligi-sozleri-p392281",
-        "description": "Vlahovic'ten gol krallığı sözleri",
+        "title": "1980'lerden kalma binayı yıkmaktan vazgeçtiler: Dikey ormana dönüştürecekler",
+        "link": "https://www.sozcu.com.tr/1980-lerden-kalma-binayi-yikmaktan-vazgectiler-dikey-ormana-donusturecekler-p392301",
+        "description": "1980'lerden kalma binayı yıkmaktan vazgeçtiler: Dikey ormana dönüştürecekler",
         "source": "Sözcü",
-        "published": "2026-12-20T22:05:05+03:00"
+        "published": "2026-12-21T01:00:53+03:00"
+      },
+      {
+        "title": "Fenerbahçe'nin Şeb-i Yeldâsı",
+        "link": "https://www.sozcu.com.tr/fenerbahce-nin-seb-i-yeldasi-p392295",
+        "description": "Fenerbahçe'nin Şeb-i Yeldâsı",
+        "source": "Sözcü",
+        "published": "2026-12-21T01:00:20+03:00"
+      },
+      {
+        "title": "Al Nassr kupada finale yükseldi",
+        "link": "https://www.sozcu.com.tr/al-nassr-kupada-finale-yukseldi-p392300",
+        "description": "Al Nassr kupada finale yükseldi",
+        "source": "Sözcü",
+        "published": "2026-12-21T00:55:34+03:00"
+      },
+      {
+        "title": "2027 yılı Bütçe Kanunu TBMM Genel Kurulu'nda kabul edildi",
+        "link": "https://www.sozcu.com.tr/2027-yili-butce-kanunu-tbmm-genel-kurulu-nda-kabul-edildi-p392299",
+        "description": "2027 yılı Bütçe Kanunu TBMM Genel Kurulu'nda kabul edildi",
+        "source": "Sözcü",
+        "published": "2026-12-21T00:52:27+03:00"
+      },
+      {
+        "title": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi",
+        "link": "https://www.ntv.com.tr/turkiye/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-1756480",
+        "description": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulunda kabul edildi.",
+        "source": "NTV",
+        "published": "2026-12-21T00:46:03+03:00"
+      },
+      {
+        "title": "Emekli maaşları için son açıklama Cevdet Yılmaz'dan geldi! Zam için kaynağı açıkladı",
+        "link": "https://www.sozcu.com.tr/cevdet-yilmaz-emekli-maasi-aciklamasi-p392293",
+        "description": "Emekli maaşları için son açıklama Cevdet Yılmaz'dan geldi! Zam için kaynağı açıkladı",
+        "source": "Sözcü",
+        "published": "2026-12-21T00:17:59+03:00"
+      },
+      {
+        "title": "Talisca Fenerbahçe'yi pişman etmeye devam ediyor! Attığı golle şampiyonluğu getirdi",
+        "link": "https://www.sozcu.com.tr/talisca-fenerbahce-yi-pisman-etmeye-devam-ediyor-attigi-golle-sampiyonlugu-getirdi-p392297",
+        "description": "Talisca Fenerbahçe'yi pişman etmeye devam ediyor! Attığı golle şampiyonluğu getirdi",
+        "source": "Sözcü",
+        "published": "2026-12-21T00:11:29+03:00"
+      },
+      {
+        "title": "Recep Uçar: Beşiktaş bizden daha çok kazanmayı hak etti",
+        "link": "https://www.sozcu.com.tr/recep-ucar-besiktas-bizden-daha-cok-kazanmayi-hak-etti-p392296",
+        "description": "Recep Uçar: Beşiktaş bizden daha çok kazanmayı hak etti",
+        "source": "Sözcü",
+        "published": "2026-12-20T23:57:58+03:00"
+      },
+      {
+        "title": "Getafe Enes Ünal ile kazandı",
+        "link": "https://www.sozcu.com.tr/getafe-enes-unal-ile-kazandi-p392294",
+        "description": "Getafe Enes Ünal ile kazandı",
+        "source": "Sözcü",
+        "published": "2026-12-20T23:50:25+03:00"
+      },
+      {
+        "title": "Polis memuru, hemşire olan eski eşini silahla vurdu",
+        "link": "https://www.ntv.com.tr/turkiye/polis-memuru-hemsire-olan-eski-esini-silahla-vurdu-1756477",
+        "description": "Zonguldak'ın Kozlu ilçesinde polis memuru, tartıştığı eski eşini tabancayla ateş ederek ağır yaraladı.",
+        "source": "NTV",
+        "published": "2026-12-20T23:26:04+03:00"
+      },
+      {
+        "title": "Burdur'da 3 çocuk dağda mahsur kaldı: Ekipler 4 saatte kurtardı",
+        "link": "https://www.ntv.com.tr/turkiye/burdurda-3-cocuk-dagda-mahsur-kaldi-ekipler-seferber-oldu-1756476",
+        "description": "Burdur'un Bucak ilçesinde Kestel Dağı'na amatör tırmanış yapmak isteyen 3 çocuk, dağda mahsur kaldı. Yardım çağrısı üzerine AFAD ve jandarma ekipleri yaklaşık 4 saatlik çalışmayla kurtardı.",
+        "source": "NTV",
+        "published": "2026-12-20T23:19:46+03:00"
       },
       {
         "title": "Süper Loto çekiliş sonuçları belli oldu: 25 Ağustos 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
@@ -609,32 +679,11 @@
         "published": "2026-12-20T21:39:29+03:00"
       },
       {
-        "title": "Japonya'daki 7,1'lik deprem Türkiye'de kaydedildi",
-        "link": "https://www.sozcu.com.tr/ebyu-japonya-depremi-aciklamasi-p392273",
-        "description": "Japonya'daki 7,1'lik deprem Türkiye'de kaydedildi",
-        "source": "Sözcü",
-        "published": "2026-12-20T21:39:15+03:00"
-      },
-      {
-        "title": "Maduro operasyonunu fırsata çevirip bahis oynamıştı: ABD askerinin kazancı pahalıya patladı",
-        "link": "https://www.sozcu.com.tr/maduro-operasyonunu-firsata-cevirip-bahis-oynamisti-abd-askerinin-kazanci-pahaliya-patladi-p392275",
-        "description": "Maduro operasyonunu fırsata çevirip bahis oynamıştı: ABD askerinin kazancı pahalıya patladı",
-        "source": "Sözcü",
-        "published": "2026-12-20T21:38:37+03:00"
-      },
-      {
-        "title": "Açılışa günler kala işler karıştı: Havayolu şirketleri yeni havalimanına taşınmak istemiyor",
-        "link": "https://www.sozcu.com.tr/acilisa-gunler-kala-isler-karisti-havayolu-sirketleri-yeni-havalimanina-tasinmak-istemiyor-p392274",
-        "description": "Açılışa günler kala işler karıştı: Havayolu şirketleri yeni havalimanına taşınmak istemiyor",
-        "source": "Sözcü",
-        "published": "2026-12-20T21:15:32+03:00"
-      },
-      {
-        "title": "Dusan Vlahovic şov yaptı: Beşiktaş tarihine geçti",
-        "link": "https://www.sozcu.com.tr/dusan-vlahovic-sov-yapti-besiktas-tarihine-gecti-p392272",
-        "description": "Dusan Vlahovic şov yaptı: Beşiktaş tarihine geçti",
-        "source": "Sözcü",
-        "published": "2026-12-20T21:00:44+03:00"
+        "title": "En uzun gece: Kış gün dönümü tarih boyunca neden ve nasıl kutlandı?",
+        "link": "https://www.bbc.com/turkce/articles/cx2vlmpkll5o?at_medium=RSS&at_campaign=rss",
+        "description": "Kuzey Yarım Küre'de kış mevsimi resmen başlıyor. Ekvator'un kuzeyinde yaşayanlar kış gün dönümü ile 24 saat boyunca yılın en kısa gününü yaşayacak. Bu nedenle o gün en kısa gün, en uzun gece ya da en karanlık gün adlarıyla anılıyor.",
+        "source": "BBC Turkish",
+        "published": "2026-12-20T21:35:36+00:00"
       },
       {
         "title": "Şans Topu Sonuçları Sorgulama Ekranı 20 Aralık | MPİ Şans Topu Sonuçları Tıkla Hızlı Bilet Sorgula",
@@ -649,20 +698,6 @@
         "description": "Batman’ın Kozluk ilçesinde yaşayan 28 çocuk ve 250’den fazla torun sahibi Mehmet Reşit Ak, hayatını kaybetti. Resmiyette 1931 doğumlu olan Ak, kendi beyanına göre ise 137 yaşındaydı.",
         "source": "NTV",
         "published": "2026-12-20T20:50:49+03:00"
-      },
-      {
-        "title": "Farelerin istila ettiği adada 4 yıl süren mücadele sona erdi",
-        "link": "https://www.sozcu.com.tr/farelerin-istila-ettigi-adada-4-yil-suren-mucadele-sona-erdi-p392271",
-        "description": "Farelerin istila ettiği adada 4 yıl süren mücadele sona erdi",
-        "source": "Sözcü",
-        "published": "2026-12-20T20:46:53+03:00"
-      },
-      {
-        "title": "Payne şov yaptı, Anadolu Efes kazandı",
-        "link": "https://www.sozcu.com.tr/payne-sov-yapti-anadolu-efes-kazandi-p392269",
-        "description": "Payne şov yaptı, Anadolu Efes kazandı",
-        "source": "Sözcü",
-        "published": "2026-12-20T20:40:58+03:00"
       },
       {
         "title": "Bakan Çiftçi: Yeni nesil suç örgütlerinin finans kaynaklarını kurutacağız",
@@ -693,32 +728,11 @@
         "published": "2026-12-20T17:42:17+00:00"
       },
       {
-        "title": "Yılın son kabine toplantısı yarın. Emekli maaşlarına ve asgari ücrete yapılacak zam masada",
-        "link": "https://www.ntv.com.tr/turkiye/yilin-son-kabine-toplantisi-yarin-emekli-maaslarina-ve-asgari-ucrete-yapilacak-zam-masada-1756440",
-        "description": "Yılın son kabine toplantısı yarın yapılacak. Toplantıda emekliye refah payı düzenlemesi, asgari ücret görüşmelerindeki son durum ile F-35 tedarik ve S-400 satış süreçleri ele alınacak.",
-        "source": "NTV",
-        "published": "2026-12-20T16:55:53+03:00"
-      },
-      {
-        "title": "Van'daki 5.7 büyüklüğünde depremde can kaybı yok",
+        "title": "Van'daki 5,7 büyüklüğünde depremde can kaybı yok",
         "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
         "description": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesindeki 5,7 büyüklüğünde depremde can kaybı olmadığını açıklandı.",
         "source": "BBC Turkish",
         "published": "2026-12-20T16:42:54+00:00"
-      },
-      {
-        "title": "Malatya'da 4,2 büyüklüğünde deprem",
-        "link": "https://www.ntv.com.tr/turkiye/malatyada-42-buyuklugunde-deprem-1756451",
-        "description": "Malatya'nın Doğanşehir ilçesinde saat 16.06'da 4,2 büyüklüğünde deprem meydana geldi.",
-        "source": "NTV",
-        "published": "2026-12-20T16:41:43+03:00"
-      },
-      {
-        "title": "Son dakika Malatya'da deprem mi oldu? Az önce deprem Malatya'da nerede oldu? Malatya deprem Kandilli ve AFAD son depremler listesi 20 Aralık 2026",
-        "link": "https://www.ntv.com.tr/turkiye/son-dakika-malatyada-deprem-mi-oldu-az-once-deprem-malatyada-nerede-oldu-malatya-deprem-kandilli-ve-afad-son-depremler-listesi-20-aralik-2026-1756454",
-        "description": "Son dakika Malatya deprem haberleri.. Malatya'da deprem mi oldu? Az önce deprem Malatya'da nerede oldu? Malatya Kandilli ve AFAD son depremler.. 20 Aralık 2026 Malatya deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu Malatya'da?...",
-        "source": "NTV",
-        "published": "2026-12-20T16:30:00+03:00"
       },
       {
         "title": "Davet'ten La Bola Negra'ya: 2026'nın en iyi 26 filmi",
@@ -726,13 +740,6 @@
         "description": "BBC'nin sinema eleştirmenleri Caryn James ve Nicholas Barber yılın en iyi filmlerini seçti.",
         "source": "BBC Turkish",
         "published": "2026-12-20T15:58:20+00:00"
-      },
-      {
-        "title": "Bu akşam başlıyor, 22 ilçe etkilenecek. İstanbul'un birçok ilçesinde elektrik kesintisi yaşanacak",
-        "link": "https://www.ntv.com.tr/turkiye/galeri-bu-aksam-basliyor-22-ilce-etkilenecek-istanbulun-bircok-ilcesinde-elektrik-kesintisi-yasanacak-1756447",
-        "description": "Boğaziçi Elektrik Dağıtım A.Ş (BEDAŞ) tarafından 21 Aralık tarihli planlı elektrik kesintisi programı duyuruldu. İstanbul Avrupa Yakası'nda altyapı yenileme, trafo merkezi bakımı ve şebeke iyileştirme çalışmaları kapsamında yeni haftanın ilk gününe...",
-        "source": "NTV",
-        "published": "2026-12-20T15:39:03+03:00"
       },
       {
         "title": "'Küba'da muhtemelen bir şeyler olacak' diyen Trump, ABD işgali sinyali mi veriyor?",
@@ -763,13 +770,6 @@
         "published": "2026-12-20T08:02:57+00:00"
       },
       {
-        "title": "Vücudunuzda başka insanların hücrelerini taşıyor olabilirsiniz",
-        "link": "https://www.bbc.com/turkce/articles/ck9q8r5z21w5o?at_medium=RSS&at_campaign=rss",
-        "description": "Pek çoğumuz vücudumuzda annemizin, büyükannemizin, kardeşlerimizin ve \"kayıp ikizlerimizin\" hücrelerini taşıyoruz, ve bu hücreler sağlığımıza ciddi bir biçimde etki ediyor.",
-        "source": "BBC Turkish",
-        "published": "2026-12-20T07:38:39+00:00"
-      },
-      {
         "title": "Son Osmanlı padişahı Vahdettin'in mezarı neden Şam'da?",
         "link": "https://www.bbc.com/turkce/articles/cr9d7zl8p7zxo?at_medium=RSS&at_campaign=rss",
         "description": "Osmanlı İmparatorluğu'nun son padişahı Vahdettin sürgün günlerini nasıl geçirdi? İtalya'da hayatını kaybettikten sonra neden Şam'a gömüldü?",
@@ -784,9 +784,9 @@
     "eur_usd": 0.9356
   },
   "weather": {
-    "condition": "Puslu",
-    "temp": "+38°F",
-    "wind": "↓6mph",
-    "humidity": "94%"
+    "condition": "Güneşli",
+    "temp": "+71°F",
+    "wind": "↖3mph",
+    "humidity": "21%"
   }
 }
