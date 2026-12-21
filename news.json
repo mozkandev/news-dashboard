@@ -1,13 +1,55 @@
 {
-  "updated_at": "2026-12-20T22:41:33.984781+00:00",
+  "updated_at": "2026-12-21T01:50:48.692378+00:00",
   "categories": {
     "teknoloji": [
+      {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T01:00:00+00:00"
+      },
+      {
+        "title": "Anthropic's developer backlash has officially broken a GitHub record",
+        "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+        "description": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 55 # Comments: 19",
+        "source": "HackerNews",
+        "published": "2026-12-21T00:50:08+00:00"
+      },
+      {
+        "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+        "link": "https://news.ycombinator.com/item?id=50983558",
+        "description": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg...",
+        "source": "HackerNews",
+        "published": "2026-12-21T00:30:04+00:00"
+      },
+      {
+        "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+        "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+        "description": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 30 # Comments: 8",
+        "source": "HackerNews",
+        "published": "2026-12-21T00:22:16+00:00"
+      },
       {
         "title": "Play Store'da zararlı uygulama nasıl anlaşılır?",
         "link": "https://shiftdelete.net/play-store-zararli-uygulama-nasil-anlasilir",
         "description": "Google Play'deki uygulamaların çoğunu üçüncü taraf geliştiriciler hazırlıyor. Play Protect uyarısı, izin listesi, geliştirici bilgileri ve yorumlar, indirmeden önce tehlikeli bir uygulamayı ayırt etmenize yardım ediyor.",
         "source": "ShiftDelete",
         "published": "2026-12-20T23:41:08+03:00"
+      },
+      {
+        "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+        "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+        "description": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 115 # Comments: 69",
+        "source": "HackerNews",
+        "published": "2026-12-20T23:18:37+00:00"
+      },
+      {
+        "title": "Mixture-of-Loops Transformer",
+        "link": "https://arxiv.org/abs/2611.34923",
+        "description": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 33 # Comments: 2",
+        "source": "HackerNews",
+        "published": "2026-12-20T22:37:03+00:00"
       },
       {
         "title": "Siri ajanları iPhone'un kendisinde çalışabilir",
@@ -33,14 +75,14 @@
       {
         "title": "An Unneccessary Number of Alphas",
         "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-        "description": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 11 # Comments: 0",
+        "description": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 21 # Comments: 2",
         "source": "HackerNews",
         "published": "2026-12-20T21:04:16+00:00"
       },
       {
         "title": "Iskierka – programming language for synthetic data generation",
         "link": "https://github.com/wojfil/iskierka",
-        "description": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 25 # Comments: 0",
+        "description": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 54 # Comments: 3",
         "source": "HackerNews",
         "published": "2026-12-20T20:53:11+00:00"
       },
@@ -66,9 +108,9 @@
         "published": "2026-12-20T19:57:23+03:00"
       },
       {
-        "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+        "title": "I got a live feed of everyone's Gemini chat titles",
         "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-        "description": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 185 # Comments: 51",
+        "description": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 462 # Comments: 144",
         "source": "HackerNews",
         "published": "2026-12-20T19:52:05+00:00"
       },
@@ -94,6 +136,13 @@
         "published": "2026-12-20T18:56:59+03:00"
       },
       {
+        "title": "The year AI got better, and the backlash got worse",
+        "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got...",
+        "source": "The Verge",
+        "published": "2026-12-20T18:34:02-05:00"
+      },
+      {
         "title": "The underrated pleasures of an internet radio",
         "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
         "description": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
@@ -110,23 +159,16 @@
       {
         "title": "3FS: High Performance Distributed Filesystem",
         "link": "https://github.com/deepseek-ai/3fs",
-        "description": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 215 # Comments: 45",
+        "description": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 253 # Comments: 54",
         "source": "HackerNews",
         "published": "2026-12-20T18:22:56+00:00"
       },
       {
         "title": "A 17 year old macOS bug",
         "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-        "description": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 107 # Comments: 13",
+        "description": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 151 # Comments: 19",
         "source": "HackerNews",
         "published": "2026-12-20T18:11:16+00:00"
-      },
-      {
-        "title": "What models do when humanity disappears",
-        "link": "https://octopus-os.si/experiments/silent-earth/",
-        "description": "Article URL: https://octopus-os.si/experiments/silent-earth/ Comments URL: https://news.ycombinator.com/item?id=50979732 Points: 41 # Comments: 15",
-        "source": "HackerNews",
-        "published": "2026-12-20T18:09:31+00:00"
       },
       {
         "title": "Honor X90 Pro Max ön siparişe açıldı",
@@ -134,20 +176,6 @@
         "description": "Honor, X serisinin en güçlü modeli olarak tanıttığı telefonun koi balığı işlemeli kırmızı tasarımını gösterdi. Sızıntılar 13.500 mAh batarya ve geniş bir 7 inç ekrana işaret ediyor.",
         "source": "ShiftDelete",
         "published": "2026-12-20T18:02:43+03:00"
-      },
-      {
-        "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-        "link": "https://luxir.org/",
-        "description": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 76 # Comments: 13",
-        "source": "HackerNews",
-        "published": "2026-12-20T17:54:24+00:00"
-      },
-      {
-        "title": "Lode Runner 2099 (now with online vs/coop play)",
-        "link": "https://loderunner2099.techpique.com",
-        "description": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 46 # Comments: 14",
-        "source": "HackerNews",
-        "published": "2026-12-20T17:41:43+00:00"
       },
       {
         "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -164,25 +192,11 @@
         "published": "2026-12-20T17:05:00+00:00"
       },
       {
-        "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-        "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-        "description": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 168 # Comments: 64",
-        "source": "HackerNews",
-        "published": "2026-12-20T16:57:50+00:00"
-      },
-      {
         "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
         "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
         "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
         "source": "TechCrunch",
         "published": "2026-12-20T16:10:00+00:00"
-      },
-      {
-        "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-        "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-        "description": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 73 # Comments: 42",
-        "source": "HackerNews",
-        "published": "2026-12-20T15:23:44+00:00"
       },
       {
         "title": "The Verge’s 2026 holiday gift guide",
@@ -225,20 +239,6 @@
         "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
         "source": "TechCrunch",
         "published": "2026-12-19T20:05:57+00:00"
-      },
-      {
-        "title": "The year AI got better, and the backlash got worse",
-        "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-        "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got...",
-        "source": "The Verge",
-        "published": "2026-12-19T19:06:08-05:00"
-      },
-      {
-        "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-        "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-        "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-        "source": "TechCrunch",
-        "published": "2026-12-19T18:00:00+00:00"
       },
       {
         "title": "Spor Arabaların Fren Kaliperleri Neden Renkli?",
@@ -355,6 +355,27 @@
     ],
     "dunya": [
       {
+        "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+        "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+        "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+        "source": "BBC News",
+        "published": "2026-12-21T00:12:22+00:00"
+      },
+      {
+        "title": "Watch: Tomasz Schafernaker presents his last forecast for BBC",
+        "link": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
+        "description": "Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster.",
+        "source": "BBC News",
+        "published": "2026-12-20T23:52:22+00:00"
+      },
+      {
+        "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+        "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+        "description": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake...",
+        "source": "The Guardian",
+        "published": "2026-12-20T23:07:02+00:00"
+      },
+      {
         "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
         "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
         "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
@@ -369,6 +390,13 @@
         "published": "2026-12-20T21:06:14+00:00"
       },
       {
+        "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+        "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+        "description": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+        "source": "NPR",
+        "published": "2026-12-20T19:08:55-05:00"
+      },
+      {
         "title": "Briefings against King over Lords plan must stop, says No 10",
         "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
         "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
@@ -376,25 +404,18 @@
         "published": "2026-12-20T19:08:49+00:00"
       },
       {
+        "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+        "description": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+        "source": "BBC News",
+        "published": "2026-12-20T18:53:52+00:00"
+      },
+      {
         "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
         "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
         "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
         "source": "BBC News",
         "published": "2026-12-20T17:57:08+00:00"
-      },
-      {
-        "title": "Watch: BBC reports from Hezbollah protest in Beirut",
-        "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-        "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-        "source": "BBC News",
-        "published": "2026-12-20T16:23:27+00:00"
-      },
-      {
-        "title": "Safety warning issued two years before Glasgow carnival ride accident",
-        "link": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss",
-        "description": "A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.",
-        "source": "BBC News",
-        "published": "2026-12-20T15:38:02+00:00"
       },
       {
         "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
@@ -423,13 +444,6 @@
         "description": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
         "source": "BBC News",
         "published": "2026-12-20T13:33:23+00:00"
-      },
-      {
-        "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-        "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-        "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-        "source": "BBC News",
-        "published": "2026-12-20T13:11:23+00:00"
       },
       {
         "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
@@ -467,16 +481,16 @@
         "published": "2026-12-20T06:00:59+00:00"
       },
       {
-        "title": "4 million Americans have no vote in Congress. Who represents them?",
-        "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-        "description": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+        "title": "What to know about Trump Accounts — and their $1,000 gift",
+        "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+        "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
         "source": "NPR",
         "published": "2026-12-20T05:00:00-05:00"
       },
       {
-        "title": "What to know about Trump Accounts — and their $1,000 gift",
-        "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-        "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+        "title": "4 million Americans have no vote in Congress. Who represents them?",
+        "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+        "description": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
         "source": "NPR",
         "published": "2026-12-20T05:00:00-05:00"
       },
@@ -509,13 +523,6 @@
         "published": "2026-12-19T18:33:08+00:00"
       },
       {
-        "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-        "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-        "description": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
-        "source": "NPR",
-        "published": "2026-12-19T17:31:42-05:00"
-      },
-      {
         "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
         "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
         "description": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she...",
@@ -528,13 +535,6 @@
         "description": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American...",
         "source": "The Guardian",
         "published": "2026-12-19T06:49:56+00:00"
-      },
-      {
-        "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-        "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-        "description": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers,...",
-        "source": "The Guardian",
-        "published": "2026-12-18T20:48:02+00:00"
       },
       {
         "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
@@ -571,7 +571,56 @@
         "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-21-aralik-2026-1756479",
         "description": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 21 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?...",
         "source": "NTV",
-        "published": "2026-12-21T01:30:00+03:00"
+        "published": "2026-12-21T04:30:00+03:00"
+      },
+      {
+        "title": "Hürmüz Boğazı'nda dökme yük gemisi belirlenemeyen bir mühimmatla vuruldu",
+        "link": "https://www.sozcu.com.tr/hurmuz-bogazi-nda-bir-dokme-yuk-gemisi-belirlenemeyen-bir-muhimmatla-vuruldu-p392310",
+        "description": "Hürmüz Boğazı'nda dökme yük gemisi belirlenemeyen bir mühimmatla vuruldu",
+        "source": "Sözcü",
+        "published": "2026-12-21T03:50:59+03:00"
+      },
+      {
+        "title": "Burdur'da 3 çocuk dağda mahsur kaldı: Ekipler 9 saatte kurtardı",
+        "link": "https://www.ntv.com.tr/turkiye/burdurda-3-cocuk-dagda-mahsur-kaldi-ekipler-seferber-oldu-1756476",
+        "description": "Burdur'un Bucak ilçesinde Kestel Dağı'na amatör tırmanış yapmak isteyen 3 çocuk, dağda mahsur kaldı. Yardım çağrısı üzerine AFAD ve jandarma ekipleri yaklaşık 9 saatlik çalışmayla kurtardı.",
+        "source": "NTV",
+        "published": "2026-12-21T03:41:58+03:00"
+      },
+      {
+        "title": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi",
+        "link": "https://www.ntv.com.tr/turkiye/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-1756480",
+        "description": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulunda kabul edildi.",
+        "source": "NTV",
+        "published": "2026-12-21T03:29:00+03:00"
+      },
+      {
+        "title": "Muradiye'de okullara 2 günlük deprem tatili",
+        "link": "https://www.sozcu.com.tr/muradiye-de-okullara-2-gunluk-deprem-tatili-p392309",
+        "description": "Muradiye'de okullara 2 günlük deprem tatili",
+        "source": "Sözcü",
+        "published": "2026-12-21T03:22:54+03:00"
+      },
+      {
+        "title": "Denizli'de iki otomobilin çarpıştığı kazada 2 kişi öldü, 6 kişi yaralandı",
+        "link": "https://www.sozcu.com.tr/denizli-de-iki-otomobilin-carpistigi-kazada-2-kisi-oldu-6-kisi-yaralandi-p392308",
+        "description": "Denizli'de iki otomobilin çarpıştığı kazada 2 kişi öldü, 6 kişi yaralandı",
+        "source": "Sözcü",
+        "published": "2026-12-21T02:38:23+03:00"
+      },
+      {
+        "title": "Bakan Işıkhan’dan emekliye refah payı açıklaması",
+        "link": "https://www.sozcu.com.tr/bakan-isikhan-dan-emekliye-refah-payi-aciklamasi-p392306",
+        "description": "Bakan Işıkhan’dan emekliye refah payı açıklaması",
+        "source": "Sözcü",
+        "published": "2026-12-21T02:06:52+03:00"
+      },
+      {
+        "title": "Erzurum’da yerleşim yerlerine inen kurt sürüsü kameralara yansıdı",
+        "link": "https://www.sozcu.com.tr/erzurum-da-yerlesim-yerlerine-inen-kurt-surusu-kameralara-yansidi-p392305",
+        "description": "Erzurum’da yerleşim yerlerine inen kurt sürüsü kameralara yansıdı",
+        "source": "Sözcü",
+        "published": "2026-12-21T01:48:13+03:00"
       },
       {
         "title": "Ertuğrul Doğan'dan Richarlison açıklaması",
@@ -595,13 +644,6 @@
         "published": "2026-12-21T01:00:53+03:00"
       },
       {
-        "title": "Fenerbahçe'nin Şeb-i Yeldâsı",
-        "link": "https://www.sozcu.com.tr/fenerbahce-nin-seb-i-yeldasi-p392295",
-        "description": "Fenerbahçe'nin Şeb-i Yeldâsı",
-        "source": "Sözcü",
-        "published": "2026-12-21T01:00:20+03:00"
-      },
-      {
         "title": "Al Nassr kupada finale yükseldi",
         "link": "https://www.sozcu.com.tr/al-nassr-kupada-finale-yukseldi-p392300",
         "description": "Al Nassr kupada finale yükseldi",
@@ -616,39 +658,18 @@
         "published": "2026-12-21T00:52:27+03:00"
       },
       {
-        "title": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi",
-        "link": "https://www.ntv.com.tr/turkiye/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-1756480",
-        "description": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulunda kabul edildi.",
-        "source": "NTV",
-        "published": "2026-12-21T00:46:03+03:00"
+        "title": "Birleşik Arap Emirlikleri'nin BM Genel Sekreterliği adayı neden tepki çekiyor?",
+        "link": "https://www.bbc.com/turkce/articles/c50mddm2lnj3o?at_medium=RSS&at_campaign=rss",
+        "description": "Birleşik Arap Emirlikleri'nin (BAE), diplomat Lana Zaki Nusseibeh'i BM Genel Sekreterliği görevine aday göstermesi, Arap medyasında farklı tepkilere yol açtı.",
+        "source": "BBC Turkish",
+        "published": "2026-12-21T00:34:25+00:00"
       },
       {
-        "title": "Emekli maaşları için son açıklama Cevdet Yılmaz'dan geldi! Zam için kaynağı açıkladı",
-        "link": "https://www.sozcu.com.tr/cevdet-yilmaz-emekli-maasi-aciklamasi-p392293",
-        "description": "Emekli maaşları için son açıklama Cevdet Yılmaz'dan geldi! Zam için kaynağı açıkladı",
-        "source": "Sözcü",
-        "published": "2026-12-21T00:17:59+03:00"
-      },
-      {
-        "title": "Talisca Fenerbahçe'yi pişman etmeye devam ediyor! Attığı golle şampiyonluğu getirdi",
-        "link": "https://www.sozcu.com.tr/talisca-fenerbahce-yi-pisman-etmeye-devam-ediyor-attigi-golle-sampiyonlugu-getirdi-p392297",
-        "description": "Talisca Fenerbahçe'yi pişman etmeye devam ediyor! Attığı golle şampiyonluğu getirdi",
-        "source": "Sözcü",
-        "published": "2026-12-21T00:11:29+03:00"
-      },
-      {
-        "title": "Recep Uçar: Beşiktaş bizden daha çok kazanmayı hak etti",
-        "link": "https://www.sozcu.com.tr/recep-ucar-besiktas-bizden-daha-cok-kazanmayi-hak-etti-p392296",
-        "description": "Recep Uçar: Beşiktaş bizden daha çok kazanmayı hak etti",
-        "source": "Sözcü",
-        "published": "2026-12-20T23:57:58+03:00"
-      },
-      {
-        "title": "Getafe Enes Ünal ile kazandı",
-        "link": "https://www.sozcu.com.tr/getafe-enes-unal-ile-kazandi-p392294",
-        "description": "Getafe Enes Ünal ile kazandı",
-        "source": "Sözcü",
-        "published": "2026-12-20T23:50:25+03:00"
+        "title": "Made in EU nedir, Türkiye açısından ne anlama geliyor?",
+        "link": "https://www.bbc.com/turkce/articles/cmzx99xk0q3no?at_medium=RSS&at_campaign=rss",
+        "description": "\"Made in EU\" Avrupa sanayisini güçlendirmeyi ve Birliğin stratejik sektörlerde diğer ülkelere bağımlılığını azaltmayı hedefliyor. Ancak bu düzenleme, AB'nin en büyük ticaret ortaklarından biri olan Türkiye açısından da önemli sonuçlar doğurabilir.",
+        "source": "BBC Turkish",
+        "published": "2026-12-21T00:33:09+00:00"
       },
       {
         "title": "Polis memuru, hemşire olan eski eşini silahla vurdu",
@@ -656,13 +677,6 @@
         "description": "Zonguldak'ın Kozlu ilçesinde polis memuru, tartıştığı eski eşini tabancayla ateş ederek ağır yaraladı.",
         "source": "NTV",
         "published": "2026-12-20T23:26:04+03:00"
-      },
-      {
-        "title": "Burdur'da 3 çocuk dağda mahsur kaldı: Ekipler 4 saatte kurtardı",
-        "link": "https://www.ntv.com.tr/turkiye/burdurda-3-cocuk-dagda-mahsur-kaldi-ekipler-seferber-oldu-1756476",
-        "description": "Burdur'un Bucak ilçesinde Kestel Dağı'na amatör tırmanış yapmak isteyen 3 çocuk, dağda mahsur kaldı. Yardım çağrısı üzerine AFAD ve jandarma ekipleri yaklaşık 4 saatlik çalışmayla kurtardı.",
-        "source": "NTV",
-        "published": "2026-12-20T23:19:46+03:00"
       },
       {
         "title": "Süper Loto çekiliş sonuçları belli oldu: 25 Ağustos 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
@@ -728,13 +742,6 @@
         "published": "2026-12-20T17:42:17+00:00"
       },
       {
-        "title": "Van'daki 5,7 büyüklüğünde depremde can kaybı yok",
-        "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
-        "description": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesindeki 5,7 büyüklüğünde depremde can kaybı olmadığını açıklandı.",
-        "source": "BBC Turkish",
-        "published": "2026-12-20T16:42:54+00:00"
-      },
-      {
         "title": "Davet'ten La Bola Negra'ya: 2026'nın en iyi 26 filmi",
         "link": "https://www.bbc.com/turkce/articles/cwjd7vndxk08o?at_medium=RSS&at_campaign=rss",
         "description": "BBC'nin sinema eleştirmenleri Caryn James ve Nicholas Barber yılın en iyi filmlerini seçti.",
@@ -768,25 +775,18 @@
         "description": "Orta Asya ülkelerinde Cumhurbaşkanlarının kızlarının ön plana çıkması bir yandan kadın haklarının geliştirilmesi açısından önemli bir gelişme, bir yandan da kayırmacılık olarak görülüyor.",
         "source": "BBC Turkish",
         "published": "2026-12-20T08:02:57+00:00"
-      },
-      {
-        "title": "Son Osmanlı padişahı Vahdettin'in mezarı neden Şam'da?",
-        "link": "https://www.bbc.com/turkce/articles/cr9d7zl8p7zxo?at_medium=RSS&at_campaign=rss",
-        "description": "Osmanlı İmparatorluğu'nun son padişahı Vahdettin sürgün günlerini nasıl geçirdi? İtalya'da hayatını kaybettikten sonra neden Şam'a gömüldü?",
-        "source": "BBC Turkish",
-        "published": "2026-12-20T07:37:45+00:00"
       }
     ]
   },
   "exchange_rates": {
-    "usd_try": 51.3879,
-    "eur_try": 54.875,
-    "eur_usd": 0.9356
+    "usd_try": 51.3854,
+    "eur_try": 54.8901,
+    "eur_usd": 0.9361
   },
   "weather": {
-    "condition": "Güneşli",
-    "temp": "+71°F",
-    "wind": "↖3mph",
-    "humidity": "21%"
+    "condition": "Patchy rain nearby",
+    "temp": "+59°F",
+    "wind": "←3mph",
+    "humidity": "90%"
   }
 }
