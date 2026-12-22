@@ -1,7 +1,119 @@
 {
-  "updated_at": "2026-12-21T18:07:53.591428+00:00",
+  "updated_at": "2026-12-22T00:56:39.496260+00:00",
   "categories": {
     "teknoloji": [
+      {
+        "title": "We are entering the software singularity",
+        "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "description": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 6 # Comments: 0",
+        "source": "HackerNews",
+        "published": "2026-12-22T00:22:44+00:00"
+      },
+      {
+        "title": "Apple Container",
+        "link": "https://github.com/apple/container",
+        "description": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 28 # Comments: 7",
+        "source": "HackerNews",
+        "published": "2026-12-21T23:42:42+00:00"
+      },
+      {
+        "title": "Opus 5.6 can't write a tokenizer",
+        "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "description": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 353 # Comments: 96",
+        "source": "HackerNews",
+        "published": "2026-12-21T23:34:20+00:00"
+      },
+      {
+        "title": "An Update from the GameMaker Team",
+        "link": "https://gamemaker.io/en/blog/gamemaker-team-update",
+        "description": "Article URL: https://gamemaker.io/en/blog/gamemaker-team-update Comments URL: https://news.ycombinator.com/item?id=50999149 Points: 32 # Comments: 19",
+        "source": "HackerNews",
+        "published": "2026-12-21T23:26:51+00:00"
+      },
+      {
+        "title": "Claude Opus 5.6 ve Sonnet 5.6 kullanıma sunuldu",
+        "link": "https://shiftdelete.net/claude-opus-5-6-sonnet-5-6",
+        "description": "Anthropic'in yeni modelleri aynı fiyatla daha güçlü sonuç veriyor. Sonnet 5.6 ücretsiz hesaplarda hemen açılırken uygun ücretli planlarda kullanım limitleri 3 Ocak'a kadar iki katına çıkıyor.",
+        "source": "ShiftDelete",
+        "published": "2026-12-21T22:59:19+03:00"
+      },
+      {
+        "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+        "link": "https://iacr.org/policy/ai_statement.html",
+        "description": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 30 # Comments: 8",
+        "source": "HackerNews",
+        "published": "2026-12-21T22:56:11+00:00"
+      },
+      {
+        "title": "The unreasonable effectiveness of affine transformations",
+        "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+        "description": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 25 # Comments: 4",
+        "source": "HackerNews",
+        "published": "2026-12-21T22:14:26+00:00"
+      },
+      {
+        "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+        "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+        "description": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months Comments...",
+        "source": "HackerNews",
+        "published": "2026-12-21T22:00:36+00:00"
+      },
+      {
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:55:48+00:00"
+      },
+      {
+        "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+        "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+        "description": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 48 # Comments: 6",
+        "source": "HackerNews",
+        "published": "2026-12-21T21:46:34+00:00"
+      },
+      {
+        "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+        "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+        "description": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:46:02+00:00"
+      },
+      {
+        "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+        "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+        "description": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:41:00+00:00"
+      },
+      {
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:35:40+00:00"
+      },
+      {
+        "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+        "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+        "description": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:31:09+00:00"
+      },
+      {
+        "title": "Starship Flight 16",
+        "link": "https://www.spacex.com/launches/starship-flight-16",
+        "description": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 201 # Comments: 80",
+        "source": "HackerNews",
+        "published": "2026-12-21T21:10:34+00:00"
+      },
+      {
+        "title": "Portugal's largest bank shuts website and app after cyberattack",
+        "link": "https://www.cgd.pt/",
+        "description": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 179 # Comments: 90",
+        "source": "HackerNews",
+        "published": "2026-12-21T20:57:27+00:00"
+      },
       {
         "title": "Xbox Elite Series 3 özel kapaklarla gelebilir",
         "link": "https://shiftdelete.net/xbox-elite-series-3-degistirilebilir-on-kapak",
@@ -15,6 +127,13 @@
         "description": "Yapay zeka ajanlarının işini artık telefondan izleyip onaylayabilirsiniz. Ücretsiz uygulama Türkçe destek sunuyor ve Türkiye'den indirilebiliyor.",
         "source": "ShiftDelete",
         "published": "2026-12-21T20:42:15+03:00"
+      },
+      {
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T20:14:47+00:00"
       },
       {
         "title": "OpenAI, GPT-Ada'yı duyurdu",
@@ -59,6 +178,13 @@
         "published": "2026-12-21T19:30:00+03:00"
       },
       {
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "description": "Pricing will remain the same for both models.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T19:30:00+00:00"
+      },
+      {
         "title": "Yeni Snapdragon 32 GB RAM desteğiyle gelebilir",
         "link": "https://shiftdelete.net/snapdragon-32-gb-ram-sm8a75",
         "description": "Snapdragon 8 Elite Extreme Gen 7 olması beklenen SM8A75, 64 bit LPDDR5X arayüzünü koruyabilir. Bu durumda bellek bant genişliği 84,8 GB/sn ile önceki nesilde kalacak.",
@@ -66,11 +192,11 @@
         "published": "2026-12-21T18:41:58+03:00"
       },
       {
-        "title": "Nothing ve CMF 2027'de 7 telefon çıkarabilir",
-        "link": "https://shiftdelete.net/nothing-cmf-2027-yedi-telefon-sizinti",
-        "description": "Sızan model numaralarına göre telefonların beşi Nothing, ikisi CMF adıyla gelecek. Listedeki A036 kodlu model ise 4 GB RAM ve 5.200 mAh batarya ile görüldü.",
-        "source": "ShiftDelete",
-        "published": "2026-12-21T18:06:09+03:00"
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T18:13:37+00:00"
       },
       {
         "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -80,11 +206,25 @@
         "published": "2026-12-21T18:05:35+00:00"
       },
       {
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "description": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that...",
+        "source": "The Verge",
+        "published": "2026-12-21T18:05:26-05:00"
+      },
+      {
         "title": "Proton takes on Google Translate with a privacy-focused translation service",
         "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
         "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
         "source": "TechCrunch",
         "published": "2026-12-21T17:42:29+00:00"
+      },
+      {
+        "title": "Congress approves warrantless surveillance — but swears change is coming",
+        "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+        "description": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners'...",
+        "source": "The Verge",
+        "published": "2026-12-21T17:41:50-05:00"
       },
       {
         "title": "The Witcher 4’te Ciri’nin Kararları Görevleri Değiştirecek",
@@ -115,32 +255,18 @@
         "published": "2026-12-21T17:37:21+03:00"
       },
       {
-        "title": "Pi Roam",
-        "link": "https://pi.dev/roam",
-        "description": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 144 # Comments: 39",
-        "source": "HackerNews",
-        "published": "2026-12-21T17:05:56+00:00"
+        "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+        "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+        "description": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support...",
+        "source": "The Verge",
+        "published": "2026-12-21T16:42:20-05:00"
       },
       {
-        "title": "Earendil releases Pi Roam, an open-source agentic operating system",
-        "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-        "description": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
-        "source": "TechCrunch",
-        "published": "2026-12-21T17:00:00+00:00"
-      },
-      {
-        "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-        "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-        "description": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 36 # Comments: 17",
-        "source": "HackerNews",
-        "published": "2026-12-21T16:49:21+00:00"
-      },
-      {
-        "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-        "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-        "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-        "source": "TechCrunch",
-        "published": "2026-12-21T16:42:11+00:00"
+        "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+        "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+        "description": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white...",
+        "source": "The Verge",
+        "published": "2026-12-21T16:22:53-05:00"
       },
       {
         "title": "HUAWEI WiFi Mesh X2 Pro İnceleme | Webtekno",
@@ -150,18 +276,25 @@
         "published": "2026-12-21T16:13:39+03:00"
       },
       {
-        "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-        "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-        "description": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 115 # Comments: 35",
-        "source": "HackerNews",
-        "published": "2026-12-21T15:50:02+00:00"
-      },
-      {
         "title": "Sony PS5'in Dayanıklılık Testlerini Gösterdi",
         "link": "\n                    https://www.webtekno.com/sony-ps5-dayaniklilik-testlerini-gosterdi-h230953.html\n                    ",
         "description": "Sony, PS5'in üretim öncesinde geçtiği dayanıklılık testlerini açıkladı.",
         "source": "Webtekno",
         "published": "2026-12-21T15:46:36+03:00"
+      },
+      {
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days...",
+        "source": "The Verge",
+        "published": "2026-12-21T15:35:21-05:00"
+      },
+      {
+        "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+        "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+        "description": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate...",
+        "source": "The Verge",
+        "published": "2026-12-21T15:30:30-05:00"
       },
       {
         "title": "Hyundai IONIQ 3 Euro NCAP Test Sonucu Belli Oldu",
@@ -185,34 +318,6 @@
         "published": "2026-12-21T15:23:10+03:00"
       },
       {
-        "title": "The Anti-Singularity",
-        "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-        "description": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 136 # Comments: 59",
-        "source": "HackerNews",
-        "published": "2026-12-21T14:56:45+00:00"
-      },
-      {
-        "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-        "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-        "description": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
-        "source": "TechCrunch",
-        "published": "2026-12-21T14:56:40+00:00"
-      },
-      {
-        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-        "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-        "description": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-        "source": "TechCrunch",
-        "published": "2026-12-21T14:52:36+00:00"
-      },
-      {
-        "title": "I hope Anthropic don’t bring an end to our luck",
-        "link": "https://simmsreeve.com/blog/lucky/",
-        "description": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 733 # Comments: 339",
-        "source": "HackerNews",
-        "published": "2026-12-21T14:47:45+00:00"
-      },
-      {
         "title": "Mutfak Planında Bir Davlumbaz Ne Kadar Şey Değiştirebilir? German Design Award Kazanan Bir Tasarımın Hikâyesi",
         "link": "\n                    https://www.webtekno.com/siemens-iq700-lc91klt65-german-design-award-davlumbaz-h229690.html\n                    ",
         "description": "90 santimetrelik bir davlumbaz, ocağın çevresini nasıl gördüğünüzü de değiştiriyor. German Design Award kazanan Siemens iQ700 duvar tipi davlumbazın eğimli gövdesi ve aydınlatması bu tasarımın parçası.",
@@ -220,53 +325,11 @@
         "published": "2026-12-21T14:36:54+03:00"
       },
       {
-        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-        "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-        "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-        "source": "TechCrunch",
-        "published": "2026-12-21T14:34:10+00:00"
-      },
-      {
-        "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-        "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-        "description": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 140 # Comments: 65",
-        "source": "HackerNews",
-        "published": "2026-12-21T14:31:34+00:00"
-      },
-      {
-        "title": "Darktable 5.8.0",
-        "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-        "description": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 146 # Comments: 43",
-        "source": "HackerNews",
-        "published": "2026-12-21T14:25:54+00:00"
-      },
-      {
-        "title": "OpenAI Voyager",
-        "link": "https://openai.com/index/voyager/",
-        "description": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 380 # Comments: 286",
-        "source": "HackerNews",
-        "published": "2026-12-21T13:58:01+00:00"
-      },
-      {
-        "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-        "link": "https://openai.com/index/gpt-ada-physics/",
-        "description": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 230 # Comments: 64",
-        "source": "HackerNews",
-        "published": "2026-12-21T13:56:21+00:00"
-      },
-      {
-        "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-        "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-        "description": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 222 # Comments: 74",
-        "source": "HackerNews",
-        "published": "2026-12-21T12:54:46+00:00"
-      },
-      {
-        "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-        "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-        "description": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate...",
+        "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+        "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+        "description": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the...",
         "source": "The Verge",
-        "published": "2026-12-21T12:22:16-05:00"
+        "published": "2026-12-21T12:57:29-05:00"
       },
       {
         "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
@@ -288,88 +351,81 @@
         "description": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our...",
         "source": "The Verge",
         "published": "2026-12-21T10:19:38-05:00"
-      },
-      {
-        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-        "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun...",
-        "source": "The Verge",
-        "published": "2026-12-21T08:39:36-05:00"
-      },
-      {
-        "title": "When we look at AI all we see is ourselves",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-        "description": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes...",
-        "source": "The Verge",
-        "published": "2026-12-21T08:39:12-05:00"
-      },
-      {
-        "title": "Instinct is the first AI agent given access to Amazon listings",
-        "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-        "description": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after...",
-        "source": "The Verge",
-        "published": "2026-12-21T08:30:22-05:00"
-      },
-      {
-        "title": "We’re getting a Halo movie and Warcraft TV series",
-        "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-        "description": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo...",
-        "source": "The Verge",
-        "published": "2026-12-21T06:53:59-05:00"
-      },
-      {
-        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-        "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-        "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-        "source": "TechCrunch",
-        "published": "2026-12-21T01:00:00+00:00"
-      },
-      {
-        "title": "‘Dune’ director says ‘there’s no AI in the film’",
-        "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-        "description": "\"If it replaces human creativity, then there's a problem.\"",
-        "source": "TechCrunch",
-        "published": "2026-12-20T21:48:42+00:00"
-      },
-      {
-        "title": "US Senate passes new chip export controls",
-        "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-        "description": "The House could take up the bill on Monday.",
-        "source": "TechCrunch",
-        "published": "2026-12-20T21:05:06+00:00"
-      },
-      {
-        "title": "The Verge’s 2026 holiday gift guide",
-        "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-        "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just...",
-        "source": "The Verge",
-        "published": "2026-12-20T13:00:23-05:00"
-      },
-      {
-        "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-        "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-        "description": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their...",
-        "source": "The Verge",
-        "published": "2026-12-19T09:48:57-05:00"
       }
     ],
     "dunya": [
+      {
+        "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+        "description": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+        "source": "BBC News",
+        "published": "2026-12-22T00:08:36+00:00"
+      },
+      {
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "source": "BBC News",
+        "published": "2026-12-21T22:52:24+00:00"
+      },
+      {
+        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+        "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+        "source": "BBC News",
+        "published": "2026-12-21T22:44:35+00:00"
+      },
+      {
+        "title": "SpaceX successfully catches booster after Starship rocket launch",
+        "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+        "description": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+        "source": "BBC News",
+        "published": "2026-12-21T22:13:31+00:00"
+      },
       {
         "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
         "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
         "description": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
         "source": "BBC News",
-        "published": "2026-12-21T17:36:01+00:00"
+        "published": "2026-12-21T21:13:41+00:00"
       },
       {
-        "title": "Two rides shut down by inspectors day before Glasgow carnival accident",
-        "link": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss",
-        "description": "The Health and Safety Executive took enforcement action after \"concerns were identified\" with the Lifting Cyclone Twist and XS Miami rides.",
+        "title": "Man City appeal hearing concludes with outcome expected in January",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+        "description": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
         "source": "BBC News",
-        "published": "2026-12-21T17:15:26+00:00"
+        "published": "2026-12-21T21:09:37+00:00"
       },
       {
-        "title": "'There is hope and there is a life after this' - Joanne Young speaks after sentencing",
+        "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+        "link": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+        "description": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+        "source": "BBC News",
+        "published": "2026-12-21T19:25:27+00:00"
+      },
+      {
+        "title": "Cambridge chancellor asked to step back after misconduct allegations",
+        "link": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss",
+        "description": "The University Council says furthers concerns have been raised regarding Lord Chris Smith.",
+        "source": "BBC News",
+        "published": "2026-12-21T18:53:31+00:00"
+      },
+      {
+        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+        "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+        "source": "BBC News",
+        "published": "2026-12-21T17:59:27+00:00"
+      },
+      {
+        "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+        "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+        "description": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+        "source": "NPR",
+        "published": "2026-12-21T17:29:58-05:00"
+      },
+      {
+        "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
         "link": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
         "description": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
         "source": "BBC News",
@@ -385,58 +441,23 @@
       {
         "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
         "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-        "description": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a...",
+        "description": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic...",
         "source": "The Guardian",
         "published": "2026-12-21T16:32:03+00:00"
       },
       {
-        "title": "China vows measures against US laws to restrict AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-        "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-        "source": "BBC News",
-        "published": "2026-12-21T15:54:41+00:00"
+        "title": "2026: The images that stayed with us",
+        "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+        "description": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
+        "source": "NPR",
+        "published": "2026-12-21T15:36:21-05:00"
       },
       {
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-        "source": "BBC News",
-        "published": "2026-12-21T14:53:39+00:00"
-      },
-      {
-        "title": "Alzheimer's jab trial shows early signs of promise - but experts are cautious",
-        "link": "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo?at_medium=RSS&at_campaign=rss",
-        "description": "The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.",
-        "source": "BBC News",
-        "published": "2026-12-21T14:44:25+00:00"
-      },
-      {
-        "title": "Hormuz ship attacks reach new weekly record",
-        "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
-        "description": "Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.",
-        "source": "BBC News",
-        "published": "2026-12-21T14:02:10+00:00"
-      },
-      {
-        "title": "PM vows to take action after anonymous briefings against the King",
-        "link": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-        "description": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
-        "source": "BBC News",
-        "published": "2026-12-21T12:58:47+00:00"
-      },
-      {
-        "title": "Tina Daheley named as new BBC Breakfast host",
-        "link": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
-        "description": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
-        "source": "BBC News",
-        "published": "2026-12-21T11:00:09+00:00"
-      },
-      {
-        "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
-        "link": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&at_campaign=rss",
-        "description": "There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.",
-        "source": "BBC News",
-        "published": "2026-12-21T10:11:38+00:00"
+        "title": "The lawsuits are starting. When could we see more Epstein files?",
+        "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+        "description": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+        "source": "NPR",
+        "published": "2026-12-21T15:23:58-05:00"
       },
       {
         "title": "Escalating US threats against Cuba raise fears of surprise attack",
@@ -474,13 +495,6 @@
         "published": "2026-12-21T07:00:25-05:00"
       },
       {
-        "title": "A new generation of conservatives face an uncertain future after Trump",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
-        "description": "Young conservatives gathered at Turning Point's America Fest this weekend were split on who should lead the Republican party into the future.",
-        "source": "NPR",
-        "published": "2026-12-21T05:00:00-05:00"
-      },
-      {
         "title": "Doomsday prepping is having a mainstream moment. Here's why",
         "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
         "description": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
@@ -495,13 +509,6 @@
         "published": "2026-12-21T05:00:00-05:00"
       },
       {
-        "title": "How Trump administration visa policy has led to a new wave of family separations",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
-        "description": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have either a U.S. citizen spouse or children.",
-        "source": "NPR",
-        "published": "2026-12-21T05:00:00-05:00"
-      },
-      {
         "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
         "link": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
         "description": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy is lacking.",
@@ -512,13 +519,6 @@
         "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
         "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
         "description": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
-        "source": "NPR",
-        "published": "2026-12-21T05:00:00-05:00"
-      },
-      {
-        "title": "El Niño flooding raises a tough question: should communities move?",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6062399/el-nino-flooding-san-rafael",
-        "description": "Extreme tides driven by the Super El Niño could cause flooding on the West Coast again this week. That's driving a debate about relocating shoreline development, even if that makes the housing shortage worse.",
         "source": "NPR",
         "published": "2026-12-21T05:00:00-05:00"
       },
@@ -567,6 +567,139 @@
     ],
     "turkiye": [
       {
+        "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 22 Aralık 2026",
+        "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-22-aralik-2026-1756623",
+        "description": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 22 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?...",
+        "source": "NTV",
+        "published": "2026-12-22T03:30:00+03:00"
+      },
+      {
+        "title": "Son Dakika... Konya'da çöken binaya ilişkin soruşturmada 6 kişi gözaltına alındı",
+        "link": "https://www.sozcu.com.tr/son-dakika-konya-da-coken-binaya-iliskin-sorusturmada-6-kisi-gozaltina-alindi-p392564",
+        "description": "Son Dakika... Konya'da çöken binaya ilişkin soruşturmada 6 kişi gözaltına alındı",
+        "source": "Sözcü",
+        "published": "2026-12-22T03:24:48+03:00"
+      },
+      {
+        "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 6 kişi kurtarıldı, 6 kişi enkaz altında",
+        "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-kurtarildi-6-kisi-enkaz-altinda-1756622",
+        "description": "Konya'da 6 katlı bir bina çöktü. Olayda bir kişi hayatını kaybetti. Enkazdan 6 kişi sağ kurtarıldı, 6 kişi için kurtarma çalışmaları devam ediyor.",
+        "source": "NTV",
+        "published": "2026-12-22T03:15:39+03:00"
+      },
+      {
+        "title": "Ümraniye’de çatısından beton parçaları düşen 4 katlı bina tahliye edildi",
+        "link": "https://www.sozcu.com.tr/umraniye-de-catisindan-beton-parcalari-dusen-4-katli-bina-tahliye-edildi-p392565",
+        "description": "Ümraniye’de çatısından beton parçaları düşen 4 katlı bina tahliye edildi",
+        "source": "Sözcü",
+        "published": "2026-12-22T03:15:37+03:00"
+      },
+      {
+        "title": "Konya'da 6 katlı bina çöktü! 6 kişi sağ olarak kurtarıldı, 1 can kaybı var",
+        "link": "https://www.sozcu.com.tr/konya-da-6-katli-bina-yikildi-ihbari-p392555",
+        "description": "Konya'da 6 katlı bina çöktü! 6 kişi sağ olarak kurtarıldı, 1 can kaybı var",
+        "source": "Sözcü",
+        "published": "2026-12-22T03:09:28+03:00"
+      },
+      {
+        "title": "Çatı çöktü, molozlar sokağa savruldu. 4 katlı bina tahliye edildi",
+        "link": "https://www.ntv.com.tr/turkiye/cati-coktu-molozlar-sokaga-savruldu-4-katli-bina-tahliye-edildi-1756628",
+        "description": "Ümraniye’de 4 katlı binanın çatısından kopan beton parçalarının sokağa düştü. Park halindeki 3 otomobilde hasar meydana gelirken, bina tedbir amacıyla tahliye edildi.",
+        "source": "NTV",
+        "published": "2026-12-22T03:02:09+03:00"
+      },
+      {
+        "title": "Tüfek saçmaları okul servisine isabet etti. 8 yaşındaki Sümeyye hayatını kaybetti",
+        "link": "https://www.ntv.com.tr/turkiye/tufek-sacmalari-okul-servisine-isabet-etti-8-yasindaki-sumeyye-hayatini-kaybetti-1756627",
+        "description": "Van'ın Edremit ilçesinde kazara ateş alan av tüfeğinden çıkan saçmanın isabet ettiği 8 yaşındaki öğrenci hayatını kaybetti.",
+        "source": "NTV",
+        "published": "2026-12-22T02:27:16+03:00"
+      },
+      {
+        "title": "Kayserispor'a FIFA şoku: 1,8 milyon euroluk fatura!",
+        "link": "https://www.sozcu.com.tr/kayserispor-a-fifa-soku-1-8-milyon-euroluk-fatura-p392563",
+        "description": "Kayserispor'a FIFA şoku: 1,8 milyon euroluk fatura!",
+        "source": "Sözcü",
+        "published": "2026-12-22T02:12:02+03:00"
+      },
+      {
+        "title": "Bartın'daki maden faciasında ölü sayısı 4'e yükseldi",
+        "link": "https://www.ntv.com.tr/turkiye/bartindaki-maden-faciasinda-olu-sayisi-4e-yukseldi-1756626",
+        "description": "Bartın'ın Amasra ilçesindeki maden ocağında meydana gelen göçükte yaralanan madencilerden biri, hastanede 14 gün sonra hayatını kaybetti. Olayda hayatını kaybeden madenci sayısı 4'e yükseldi.",
+        "source": "NTV",
+        "published": "2026-12-22T01:56:26+03:00"
+      },
+      {
+        "title": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alacak",
+        "link": "https://www.sozcu.com.tr/saglik-bakanligi-8-bin-939-surekli-isci-alacak-p392562",
+        "description": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alacak",
+        "source": "Sözcü",
+        "published": "2026-12-22T01:54:02+03:00"
+      },
+      {
+        "title": "Sağlık Bakanlığı, 8 bin 939 sürekli işçi alımı yapacak",
+        "link": "https://www.ntv.com.tr/turkiye/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-1756625",
+        "description": "Sağlık Bakanlığı, taşra teşkilatında istihdam edilmek üzere 8 bin 939 sürekli işçi alımı yapacak. Başvurular 22-28 Aralık tarihleri arasında Türkiye İş Kurumu (İŞKUR) üzerinden gerçekleştirilecek.",
+        "source": "NTV",
+        "published": "2026-12-22T01:34:11+03:00"
+      },
+      {
+        "title": "Chelsea’ye evinde şok! Aston Villa 10 kişiyle kazandı",
+        "link": "https://www.sozcu.com.tr/chelsea-ye-evinde-sok-aston-villa-10-kisiyle-kazandi-p392561",
+        "description": "Chelsea’ye evinde şok! Aston Villa 10 kişiyle kazandı",
+        "source": "Sözcü",
+        "published": "2026-12-22T01:06:05+03:00"
+      },
+      {
+        "title": "Tarlalarına kaya tozu serpmeye başladılar: Hem toprağı iyileştiriyor hem verimi artırıyor",
+        "link": "https://www.sozcu.com.tr/tarlalarina-kaya-tozu-serpmeye-basladilar-hem-topragi-iyilestiriyor-hem-verimi-artiriyor-p392560",
+        "description": "Tarlalarına kaya tozu serpmeye başladılar: Hem toprağı iyileştiriyor hem verimi artırıyor",
+        "source": "Sözcü",
+        "published": "2026-12-22T01:01:15+03:00"
+      },
+      {
+        "title": "İBB'ye yönelik yolsuzluk davasında İmamoğlu için 377 yıl hapis cezası istendi",
+        "link": "https://www.ntv.com.tr/turkiye/ibbye-yonelik-yolsuzluk-davasinda-imamoglu-icin-377-yil-hapis-cezasi-istendi-1756616",
+        "description": "İBB'ye yönelik yolsuzluk davasında Ekrem İmamoğlu için 377 yıla kadar hapis cezası istendi.",
+        "source": "NTV",
+        "published": "2026-12-22T00:47:44+03:00"
+      },
+      {
+        "title": "Servet değerindeki 155 milyon metrekarelik arazisini bağışladı",
+        "link": "https://www.sozcu.com.tr/servet-degerindeki-155-milyon-metrekarelik-arazisini-bagisladi-p392559",
+        "description": "Servet değerindeki 155 milyon metrekarelik arazisini bağışladı",
+        "source": "Sözcü",
+        "published": "2026-12-22T00:24:10+03:00"
+      },
+      {
+        "title": "Berkan Kutlu’dan transfer açıklaması! ‘Görüştük ama nasip olmadı’",
+        "link": "https://www.sozcu.com.tr/berkan-kutlu-dan-transfer-aciklamasi-gorustuk-ama-nasip-olmadi-p392557",
+        "description": "Berkan Kutlu’dan transfer açıklaması! ‘Görüştük ama nasip olmadı’",
+        "source": "Sözcü",
+        "published": "2026-12-21T23:58:48+03:00"
+      },
+      {
+        "title": "Trabzonspor Teknik Direktörü Thomas Reis: ‘Bugün bizim günümüz değildi’",
+        "link": "https://www.sozcu.com.tr/trabzonspor-teknik-direktoru-thomas-reis-bugun-bizim-gunumuz-degildi-p392554",
+        "description": "Trabzonspor Teknik Direktörü Thomas Reis: ‘Bugün bizim günümüz değildi’",
+        "source": "Sözcü",
+        "published": "2026-12-21T23:34:55+03:00"
+      },
+      {
+        "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 21 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
+        "link": "https://www.ntv.com.tr/turkiye/galeri-sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-mpi-cilgin-sayisal-loto-sorgulama-1756621",
+        "description": "Milyonların hayalini süsleyen Çılgın Sayısal Loto çekilişi tamamlandı. Büyük ikramiye miktarının katlanarak büyüdüğü çekilişte şanslı rakamlar belli oldu. Biletinizi sorgulamak ve kazanan numaraları görmek için Milli Piyango İdaresi (MPİ) üzerinden...",
+        "source": "NTV",
+        "published": "2026-12-21T23:32:48+03:00"
+      },
+      {
+        "title": "Yabancı sevgilisinin 1,5 yıldır gümrükte takılıp kaldığını sanıyor, 2 milyon lira gönderdi",
+        "link": "https://www.ntv.com.tr/turkiye/yabanci-sevgilisinin-15-yildir-gumrukte-takilip-kaldigini-saniyor-2-milyon-lira-gonderdi-1756614",
+        "description": "58 yaşındaki bir adam yabancı sevgilisinin 1,5 yıldır gümrükte takılı kaldığını sanıyor. Eşref amca sevgilisini kurtarmak için televizyon programlarına çıktı.",
+        "source": "NTV",
+        "published": "2026-12-21T22:47:43+03:00"
+      },
+      {
         "title": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 21 Aralık 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
         "link": "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1756612",
         "description": "Şans oyunları tutkunlarının heyecanla beklediği On Numara çekiliş sonuçları belli oldu. Kazandıran şanslı numaralar ve ikramiye dağılımı açıklanırken, Milli Piyango İdaresi (MPİ) bilet sorgulama ekranı üzerinden hızlıca sonuçları öğrenebilirsiniz....",
@@ -574,116 +707,18 @@
         "published": "2026-12-21T20:43:06+03:00"
       },
       {
-        "title": "ABD ile gerilimde kaçırılma senaryosu! Grönland Başbakanı açıkladı",
-        "link": "https://www.sozcu.com.tr/abd-ile-gerilimde-kacirilma-senaryosu-gronland-basbakani-acikladi-p392530",
-        "description": "ABD ile gerilimde kaçırılma senaryosu! Grönland Başbakanı açıkladı",
-        "source": "Sözcü",
-        "published": "2026-12-21T20:40:28+03:00"
+        "title": "İBB davası: Esas hakkındaki 1.234 sayfalık mütalaa mahkemeye sunuldu",
+        "link": "https://www.bbc.com/turkce/articles/c6kggwqnevdko?at_medium=RSS&at_campaign=rss",
+        "description": "İstanbul Büyükşehir Belediyesi'nde (İBB) yolsuzluk iddiasıyla açılan ve Ekrem İmamoğlu dahil 400'ü aşkın sanığın yargılandığı davada savcılık, esas hakkındaki mütalaasını mahkemeye sundu.",
+        "source": "BBC Turkish",
+        "published": "2026-12-21T19:25:06+00:00"
       },
       {
-        "title": "DEM Parti heyeti, Meclis Başkanı Kurtulmuş ve AK Parti Grubu ile görüştü",
-        "link": "https://www.ntv.com.tr/turkiye/imrali-heyeti-uyeleri-meclis-baskani-kurtulmus-ile-gorustu-1756605",
-        "description": "TBMM Başkanı Numan Kurtulmuş, DEM Parti İmralı Heyeti Üyeleri Pervin Buldan ve Mithat Sancar ile görüştü.",
-        "source": "NTV",
-        "published": "2026-12-21T20:39:23+03:00"
-      },
-      {
-        "title": "Düğününü yapacaktı, mevlidi düzenlendi! Şehit askerin babasından yürek yakan sözler",
-        "link": "https://www.sozcu.com.tr/sehit-askerin-dugunu-icin-tutulan-salonda-vefa-sofrasi-kuruldu-p392529",
-        "description": "Düğününü yapacaktı, mevlidi düzenlendi! Şehit askerin babasından yürek yakan sözler",
-        "source": "Sözcü",
-        "published": "2026-12-21T20:30:44+03:00"
-      },
-      {
-        "title": "Cumhurbaşkanı Erdoğan: Made in Europe düzenlemesi siyasidir",
-        "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kabine-toplantisi-sonrasi-aciklamalarda-bulunuyor-1756603",
-        "description": "Cumhurbaşkanı Erdoğan, Avrupa Birliği'nin 'Made in Europe' düzenlemesine tepki gösterdi. Erdoğan, \"Haklarımızı ve sanayimizi korumak için tereddüt etmeyiz, kendimize yeni rota çizeriz\" dedi.",
-        "source": "NTV",
-        "published": "2026-12-21T20:09:42+03:00"
-      },
-      {
-        "title": "Yerine geçecek hocayı bile açıkladılar! Arda Turan için yolun sonu görünüyor",
-        "link": "https://www.sozcu.com.tr/yerine-gececek-hocayi-bile-acikladilar-arda-turan-icin-yolun-sonu-gorunuyor-p392524",
-        "description": "Yerine geçecek hocayı bile açıkladılar! Arda Turan için yolun sonu görünüyor",
-        "source": "Sözcü",
-        "published": "2026-12-21T20:08:19+03:00"
-      },
-      {
-        "title": "TFF olağanüstü toplanıyor! Resmi açıklama geldi",
-        "link": "https://www.sozcu.com.tr/tff-olaganustu-toplaniyor-resmi-aciklama-geldi-p392525",
-        "description": "TFF olağanüstü toplanıyor! Resmi açıklama geldi",
-        "source": "Sözcü",
-        "published": "2026-12-21T20:06:29+03:00"
-      },
-      {
-        "title": "Uzman isim beklediği rakamları açıkladı! Emekli ve asgari ücretliye zam hesabı",
-        "link": "https://www.sozcu.com.tr/asgari-ucret-ve-emekli-maasi-2027-de-ne-kadar-olacak-p392518",
-        "description": "Uzman isim beklediği rakamları açıkladı! Emekli ve asgari ücretliye zam hesabı",
-        "source": "Sözcü",
-        "published": "2026-12-21T20:02:12+03:00"
-      },
-      {
-        "title": "Cumhurbaşkanı Erdoğan'dan AB'ye 'Made in EU' tepkisi",
-        "link": "https://www.sozcu.com.tr/2026-yilinin-son-kabine-toplantisi-yapildi-erdogan-in-konusuyor-p392520",
-        "description": "Cumhurbaşkanı Erdoğan'dan AB'ye 'Made in EU' tepkisi",
-        "source": "Sözcü",
-        "published": "2026-12-21T19:59:35+03:00"
-      },
-      {
-        "title": "15 yıl önce evlerini terk etmek zorunda kalmışlardı: Geri dönüş yasağı kaldırıldı",
-        "link": "https://www.sozcu.com.tr/15-yil-once-evlerini-terk-etmek-zorunda-kalmislardi-geri-donus-yasagi-kaldirildi-p392522",
-        "description": "15 yıl önce evlerini terk etmek zorunda kalmışlardı: Geri dönüş yasağı kaldırıldı",
-        "source": "Sözcü",
-        "published": "2026-12-21T19:48:14+03:00"
-      },
-      {
-        "title": "Milyar dolarlık füze hamlesi: Patriot yerine seçtikleri sistemden yeniden sipariş verdiler",
-        "link": "https://www.sozcu.com.tr/milyar-dolarlik-fuze-hamlesi-patriot-yerine-sectikleri-sistemden-yeniden-siparis-verdiler-p392517",
-        "description": "Milyar dolarlık füze hamlesi: Patriot yerine seçtikleri sistemden yeniden sipariş verdiler",
-        "source": "Sözcü",
-        "published": "2026-12-21T19:18:15+03:00"
-      },
-      {
-        "title": "Bu köyde güneş 13.00'da doğuyor, yalnızca üç saat görebiliyorlar",
-        "link": "https://www.ntv.com.tr/turkiye/galeri-bu-koyde-gunes-1300da-doguyor-yalnizca-uc-saat-gorebiliyorlar-1756608",
-        "description": "Karaman'da Daran köyünde vatandaşlar kış aylarında güneşi yaklaşık 3 saat görebiliyor. Köy sakinleri güneşin bazen 12.30, bazen de 13.00'de doğduğunu belirtiyor.",
-        "source": "NTV",
-        "published": "2026-12-21T18:54:32+03:00"
-      },
-      {
-        "title": "Süper Lig’in en değerli takımı belli oldu! Listede Amedspor sürprizi",
-        "link": "https://www.sozcu.com.tr/super-lig-in-en-degerli-takimi-belli-oldu-listede-amedspor-surprizi-p392515",
-        "description": "Süper Lig’in en değerli takımı belli oldu! Listede Amedspor sürprizi",
-        "source": "Sözcü",
-        "published": "2026-12-21T18:46:23+03:00"
-      },
-      {
-        "title": "85 günde yetişiyor, kuraklığa dayanıyor: Yakıttan sonra şimdi de makine yağı ürettiler",
-        "link": "https://www.sozcu.com.tr/85-gunde-yetisiyor-kurakliga-dayaniyor-yakittan-sonra-simdi-de-makine-yagi-urettiler-p392514",
-        "description": "85 günde yetişiyor, kuraklığa dayanıyor: Yakıttan sonra şimdi de makine yağı ürettiler",
-        "source": "Sözcü",
-        "published": "2026-12-21T18:45:39+03:00"
-      },
-      {
-        "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 21 Aralık 2026",
-        "link": "https://www.ntv.com.tr/turkiye/son-dakika-vanda-deprem-mi-oldu-az-once-deprem-vanda-nerede-oldu-van-deprem-kandilli-ve-afad-son-depremler-listesi-21-aralik-2026-1756607",
-        "description": "Son dakika Van deprem haberleri.. Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van Kandilli ve AFAD son depremler.. 21 Aralık 2026 Van deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu Van'da? Van son deprem...",
-        "source": "NTV",
-        "published": "2026-12-21T18:30:00+03:00"
-      },
-      {
-        "title": "7 faili meçhul dosyası yeniden açıldı, 27 şüpheli hakkında işlem yapıldı",
-        "link": "https://www.ntv.com.tr/turkiye/7-faili-mechul-dosyasi-yeniden-acildi-27-supheli-hakiinda-islem-yapildi-1756601",
-        "description": "Adalet Bakanı Gürlek, faili meçhul cinayetlere ilişkin 7 ayrı soruşturma dosyasının yeniden ele alındığını ve 27 kişi hakkında işlem yapıldığını açıkladı.",
-        "source": "NTV",
-        "published": "2026-12-21T18:19:36+03:00"
-      },
-      {
-        "title": "Van'da 5,4 büyüklüğünde deprem",
-        "link": "https://www.ntv.com.tr/turkiye/vanda-54-buyuklugunde-deprem-1756592",
-        "description": "Van'ın Muradiye ilçesinde saat 15.40'ta 5,4 büyüklüğünde deprem meydana geldi. Muradiye'de 20 Aralık'ta da 5,7'lik deprem olmuştu.",
-        "source": "NTV",
-        "published": "2026-12-21T18:17:01+03:00"
+        "title": "Grönland Başbakanı: ABD tarafından kaçırılma ihtimaline karşı hazırlık yapıldı",
+        "link": "https://www.bbc.com/turkce/articles/cqrmmwyz92kjo?at_medium=RSS&at_campaign=rss",
+        "description": "Jens-Frederik Nielsen, ABD’nin Venezuela liderini yakalamasının benzer bir operasyon endişelerini artırdığını ve bir planın devreye sokulduğunu söylüyor.",
+        "source": "BBC Turkish",
+        "published": "2026-12-21T18:50:48+00:00"
       },
       {
         "title": "İngiltere'de yıllarca eşini uyuşturup tecavüz eden Philip Young'a müebbet hapis",
@@ -707,21 +742,7 @@
         "published": "2026-12-21T17:00:58+00:00"
       },
       {
-        "title": "İstanbul'da nostaljik kırmızı otobüs dönemi",
-        "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-nostaljik-kirmizi-otobus-donemi-1756600",
-        "description": "İstanbul Büyükşehir Belediyesi'nin yeni aldığı 20 otobüs ile 35 metrobüs hizmete alındı. Yeni otobüslerin rengi yapılan anketle belirlenmişti.",
-        "source": "NTV",
-        "published": "2026-12-21T16:50:20+03:00"
-      },
-      {
-        "title": "Van'da 5,4 büyüklüğünde deprem: Lokantadakiler panikle dışarı koştu",
-        "link": "https://www.ntv.com.tr/turkiye/video-van-bu-kez-54-buyuklugundeki-depremle-sallandi-1756596",
-        "description": "Van’ın Muradiye ilçesinde saat 15.40’ta 5,4 büyüklüğünde deprem meydana geldi. Deprem sırasında lokantada yemek yiyen vatandaşlar panikle dışarı çıktı.",
-        "source": "NTV",
-        "published": "2026-12-21T16:44:34+03:00"
-      },
-      {
-        "title": "Diyarbakır ve Şırnak'ta aynı gecede iki kadın öldürüldü",
+        "title": "Diyarbakır ve Şırnak'ta aynı gece iki kadın öldürüldü",
         "link": "https://www.bbc.com/turkce/articles/cqkggjxe8z3wo?at_medium=RSS&at_campaign=rss",
         "description": "Diyarbakır'ın Kayapınar ve Şırnak'ın İdil ilçelerinde 18 Aralık gecesi meydana gelen iki ayrı olayda, 19 yaşındaki İrem Beyaz ve 24 yaşındaki Bahar Şimşek öldürüldü.",
         "source": "BBC Turkish",
@@ -735,25 +756,11 @@
         "published": "2026-12-21T15:50:30+00:00"
       },
       {
-        "title": "Van'daki deprem ne anlama geliyor? \"15 yıldır biriken stres fayı kırdı\"",
-        "link": "https://www.ntv.com.tr/turkiye/galeri-vandaki-deprem-ne-anlama-geliyor-15-yildir-biriken-stres-fayi-kirdi-1756579",
-        "description": "Van'da meydana gelen 5,7 büyüklüğündeki depremin ardından artçı sarsıntılar sürüyor. Uzmanlar bu depremin 2011'de meydana gelen Van depreminin oluşturduğu stresin bir sonucu olduğuna işaret ediyor.",
-        "source": "NTV",
-        "published": "2026-12-21T15:31:29+03:00"
-      },
-      {
         "title": "ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi",
         "link": "https://www.bbc.com/turkce/articles/ckzddp70m5vgo?at_medium=RSS&at_campaign=rss",
         "description": "ABD Kongresi, Washington'un Doğu Akdeniz'de enerji ve savunma alanındaki işbirliğini güçlendirmesini öngören Doğu Akdeniz Geçidi Yasası'nı onayladı. Başkan Trump'ın onaylayacağı ya da veto edeceği yasada Türkiye'ye yer verilmedi. Peki yasa tasarısı...",
         "source": "BBC Turkish",
         "published": "2026-12-21T14:21:34+00:00"
-      },
-      {
-        "title": "Avrupa kraliyet ailelerinin bu yılki noel kartlarında hangi fotoğraflar kullanıldı?",
-        "link": "https://www.bbc.com/turkce/articles/cmewwlppelvzo?at_medium=RSS&at_campaign=rss",
-        "description": "Bu yılki kraliyet Noel kartları arasında arkadaşlık bileklikleri, evcil hayvanlar ve İskandinav kara polisiyelerini andıran görüntüler var.",
-        "source": "BBC Turkish",
-        "published": "2026-12-21T13:55:32+00:00"
       },
       {
         "title": "Ermenistan Başbakanı Paşinyan sosyal medyada nasıl fenomen oldu?",
@@ -768,25 +775,18 @@
         "description": "Türkiye'yi çok yakından ilgilendiren Made in EU düzenlemesi konusunda Avrupa Birliği (AB) ülkeleri arasındaki görüş ayrılıkları giderilemedi. AB Konseyi'nin ortak tutum belirlemesi için yapılan son toplantıdan da sonuç çıkmayınca görüşmeler 2027'ye...",
         "source": "BBC Turkish",
         "published": "2026-12-21T12:44:55+00:00"
-      },
-      {
-        "title": "Kuzey Kore lideri Kim Jong Un'un konutlarındaki değişiklikler ne anlama geliyor?",
-        "link": "https://www.bbc.com/turkce/articles/cmewwlge2k2yo?at_medium=RSS&at_campaign=rss",
-        "description": "Uzmanlar BBC'ye verdikleri demeçte, tadilatların zamanlamasının ve biçiminin \"alışılmadık\" olduğunu söylüyor.",
-        "source": "BBC Turkish",
-        "published": "2026-12-21T11:56:44+00:00"
       }
     ]
   },
   "exchange_rates": {
-    "usd_try": 51.3854,
-    "eur_try": 54.8901,
-    "eur_usd": 0.9361
+    "usd_try": 51.4697,
+    "eur_try": 55.0757,
+    "eur_usd": 0.9346
   },
   "weather": {
     "condition": "Parçalı bulutlu",
-    "temp": "+54°F",
-    "wind": "→5mph",
-    "humidity": "50%"
+    "temp": "+33°F",
+    "wind": "↖2mph",
+    "humidity": "89%"
   }
 }
