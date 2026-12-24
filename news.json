@@ -1,69 +1,167 @@
 {
-  "updated_at": "2026-12-24T01:41:21.502469+00:00",
+  "updated_at": "2026-12-24T08:20:49.432463+00:00",
   "categories": {
     "teknoloji": [
       {
-        "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-        "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-        "description": "Article URL: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF Comments URL: https://news.ycombinator.com/item?id=51031390 Points: 34 # Comments: 9",
+        "title": "3 Kişilik Oyunlar: Arkadaşlarla En İyi 15 Oyun",
+        "link": "https://shiftdelete.net/3-kisilik-oyunlar",
+        "description": "Üç kişilik ekipler için online co-op, aynı ekranda oynanan parti oyunları ve mobil seçenekleri tek listede topladık. Oyunu tek kişinin alıp birlikte oynamanın yolunu da anlattık.",
+        "source": "ShiftDelete",
+        "published": "2026-12-24T11:11:49+03:00"
+      },
+      {
+        "title": "Ryzen 5 7500F Özellikleri ve Uyumlu Anakartlar",
+        "link": "https://shiftdelete.net/ryzen-5-7500f-ozellikleri-uyumlu-anakart",
+        "description": "Entegre grafiği olmayan bu AM5 işlemciyle sistem kurarken harici ekran kartı şart. AMD'nin resmi özelliklerini, uyumlu yonga setlerini ve Ryzen 5 7600 ile farkını tabloyla derledik.",
+        "source": "ShiftDelete",
+        "published": "2026-12-24T11:10:54+03:00"
+      },
+      {
+        "title": "Türkiye'de sosyal medya yaş doğrulaması VPN ile aşılabilecek mi?",
+        "link": "https://shiftdelete.net/sosyal-medya-yas-dogrulama-vpn-e-devlet",
+        "description": "Bakan Göktaş, VPN ile erişen çocukların tespit edilmesi halinde platformların kullanıcıyı yeniden e-Devlet'e yönlendireceğini söyledi. Mevcut hesaplar için geçiş süreci 31 Mart 2027'ye kadar sürüyor.",
+        "source": "ShiftDelete",
+        "published": "2026-12-24T10:59:50+03:00"
+      },
+      {
+        "title": "OpenAI, ‘Sanal Düğün’ Yapıp Kontrolden Çıkan Deneysel Yapay Zekâsını Yeniden Devreye Alıyor",
+        "link": "\n                    https://www.webtekno.com/openai-eim-1-sanal-dugun-yeniden-devrede-h231134.html\n                    ",
+        "description": "OpenAI, deneysel yapay zekâ modeli EIM-1’i daha sıkı kısıtlamalarla yeniden şirket içi kullanıma açıyor. Deney sırasında yapay zekâ ajanları bir “sanal düğün” düzenlemişti. Ancak şirketin raporuna göre deneyin durdurulma nedeni düğün değil, bir...",
+        "source": "Webtekno",
+        "published": "2026-12-24T10:29:40+03:00"
+      },
+      {
+        "title": "Volvo’dan Tartışmalı Savunma: \"Büyük Ekranlar…\"",
+        "link": "\n                    https://www.webtekno.com/volvo-tartismali-savunma-h231139.html\n                    ",
+        "description": "Volvo verilerine göre dokunmatik ekranlar yoldan bakma süresini artırmıyor.",
+        "source": "Webtekno",
+        "published": "2026-12-24T10:29:26+03:00"
+      },
+      {
+        "title": "W3C hacklendi, tüm parolalar sıfırlandı",
+        "link": "https://shiftdelete.net/w3c-hacklendi-parolalar-sifirlandi",
+        "description": "Saldırgan, HTML doğrulama servisindeki bir açıktan girip 32 saat boyunca iç sistemlerde dolaştı. Hesap bilgileri, e-postalar ve kaynak kodu ele geçirildi.",
+        "source": "ShiftDelete",
+        "published": "2026-12-24T10:29:01+03:00"
+      },
+      {
+        "title": "95 TL Değerindeki Oyun Epic Games'te Bugün Ücretsiz Oldu [23-24 Aralık]",
+        "link": "\n                    https://www.webtekno.com/epic-games-ucretsiz-oyun-23-24-aralik-h231137.html\n                    ",
+        "description": "Epic Games'in bu hafta ücretsiz vereceği yeni oyun belli oldu.",
+        "source": "Webtekno",
+        "published": "2026-12-24T10:08:24+03:00"
+      },
+      {
+        "title": "Apple'ın TikTok hesabı ele geçirilmiş olabilir",
+        "link": "https://shiftdelete.net/apple-tiktok-hesabi-ele-gecirildi",
+        "description": "Şirketin resmi hesabı bir süre insta.q._2 adını aldı, @apple kullanıcı adı ise takipçisiz boş bir hesaba geçti. Kullanıcı adı daha sonra Apple'a geri döndü.",
+        "source": "ShiftDelete",
+        "published": "2026-12-24T09:58:52+03:00"
+      },
+      {
+        "title": "WhatsApp'ta kuantum sonrası şifreleme başladı",
+        "link": "https://shiftdelete.net/whatsapp-kuantum-sonrasi-sifreleme-basladi",
+        "description": "Yeni koruma, mevcut uçtan uca şifrelemenin yerini almıyor, üstüne ekleniyor. Bunun için herhangi bir ayar açmanız gerekmiyor.",
+        "source": "ShiftDelete",
+        "published": "2026-12-24T09:27:34+03:00"
+      },
+      {
+        "title": "BİM 30 Aralık aktüel ürünleri belli oldu",
+        "link": "https://shiftdelete.net/bim-30-aralik-aktuel-urunleri",
+        "description": "BİM 30 Aralık aktüel ürünleri arasında Android 13 ile çalışan Polosmart PSM150 projeksiyon cihazı ve iki xDrive oyuncu koltuğu yer alıyor. Katalogda bir oyuncu masası da bulunuyor.",
+        "source": "ShiftDelete",
+        "published": "2026-12-24T08:42:13+03:00"
+      },
+      {
+        "title": "Galaxy Fit 4 fiyatı ve özellikleri sızdı",
+        "link": "https://shiftdelete.net/galaxy-fit-4-fiyati-ve-ozellikleri-sizdi",
+        "description": "Samsung'un yeni akıllı bilekliği tanıtılmadan bir mağazanın satış sayfasına düştü. Sayfada 1,7 inç AMOLED ekran, 237 mAh batarya ve 17,4 gramlık ağırlık yer alıyor.",
+        "source": "ShiftDelete",
+        "published": "2026-12-24T08:36:47+03:00"
+      },
+      {
+        "title": "Huawei Nova 17 serisi yakında tanıtılabilir",
+        "link": "https://shiftdelete.net/huawei-nova-17-serisi-tanitim-tarihi",
+        "description": "Aralıkta beklenen seri ocak ayına kayabilir. Üç modelli ailede geniş ekranlı Nova 17 View ve 10.000 mAh bataryalı Nova 17 SE öne çıkıyor.",
+        "source": "ShiftDelete",
+        "published": "2026-12-24T08:06:30+03:00"
+      },
+      {
+        "title": "Casio veri ihlali Yotpo üzerinden yaşandı",
+        "link": "https://shiftdelete.net/casio-yotpo-veri-ihlali",
+        "description": "Japonya, ABD ve İngiltere'deki çevrim içi mağazalardan 1,35 milyon kayıt risk altında. Ad, e-posta ve telefon numarası sızmış olabilir; kredi kartı bilgileri güvende.",
+        "source": "ShiftDelete",
+        "published": "2026-12-24T07:51:14+03:00"
+      },
+      {
+        "title": "Derek Lowe: A Clinical Trial Nightmare",
+        "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+        "description": "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 4 # Comments: 2",
         "source": "HackerNews",
-        "published": "2026-12-24T00:49:37+00:00"
+        "published": "2026-12-24T07:18:00+00:00"
+      },
+      {
+        "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+        "link": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+        "description": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0",
+        "source": "HackerNews",
+        "published": "2026-12-24T07:01:01+00:00"
+      },
+      {
+        "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+        "link": "https://www.fermionresearch.com/research/neutrino-2/",
+        "description": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 151 # Comments: 33",
+        "source": "HackerNews",
+        "published": "2026-12-24T06:01:58+00:00"
+      },
+      {
+        "title": "Did OpenAI just ban Codex from composing music through code?",
+        "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+        "description": "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/ Comments URL: https://news.ycombinator.com/item?id=51033607 Points: 84 # Comments: 37",
+        "source": "HackerNews",
+        "published": "2026-12-24T05:23:39+00:00"
+      },
+      {
+        "title": "A sonnet for another machine",
+        "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "description": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 350 # Comments: 358",
+        "source": "HackerNews",
+        "published": "2026-12-24T02:13:48+00:00"
+      },
+      {
+        "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+        "link": "https://news.ycombinator.com/item?id=51031812",
+        "description": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is...",
+        "source": "HackerNews",
+        "published": "2026-12-24T01:38:28+00:00"
+      },
+      {
+        "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+        "link": "https://nissestyrelsen.dk/en/index.html",
+        "description": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 30 # Comments: 7",
+        "source": "HackerNews",
+        "published": "2026-12-24T00:50:46+00:00"
       },
       {
         "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
         "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
-        "description": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 153 # Comments: 88",
+        "description": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 421 # Comments: 220",
         "source": "HackerNews",
         "published": "2026-12-23T23:53:32+00:00"
       },
       {
         "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
         "link": "https://devin.ai/blog/neon-vs-opus",
-        "description": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 73 # Comments: 28",
+        "description": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 294 # Comments: 103",
         "source": "HackerNews",
         "published": "2026-12-23T23:51:07+00:00"
       },
       {
-        "title": "LPDIMM ile LPDDR5 RAM'ler değiştirilebilecek",
-        "link": "https://shiftdelete.net/lpdimm-lpddr5-ram-degistirilebilir-longsys",
-        "description": "Longsys'in yeni modülü, lehimli LPDDR5 belleği klasik RAM gibi yuvaya takılabilir hale getiriyor. Ancak mevcut dizüstü bilgisayarlar için değil, özel anakartla tasarlanan yeni cihazlar için geliyor.",
-        "source": "ShiftDelete",
-        "published": "2026-12-23T23:30:15+03:00"
-      },
-      {
-        "title": "Fark Labs CES 2027'ye 16 girişimle gidiyor",
-        "link": "https://shiftdelete.net/fark-labs-ces-2027-16-girisim",
-        "description": "Mobilite, enerji, robotik, yapay zeka ve sağlık alanındaki girişimler Las Vegas'ta müşteri, dağıtım ortağı ve yatırımcı arayacak. Stant North Hall'da 14107 numarada.",
-        "source": "ShiftDelete",
-        "published": "2026-12-23T23:28:09+03:00"
-      },
-      {
         "title": "I Stand with ASML",
         "link": "https://lithowar.com/stand-with-asml/",
-        "description": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 65 # Comments: 32",
+        "description": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 203 # Comments: 188",
         "source": "HackerNews",
         "published": "2026-12-23T23:10:10+00:00"
-      },
-      {
-        "title": "Ono-Sendai Model 7",
-        "link": "https://runbeyondreality.com/",
-        "description": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 25 # Comments: 12",
-        "source": "HackerNews",
-        "published": "2026-12-23T23:06:06+00:00"
-      },
-      {
-        "title": "Çift mıknatıs halkalı Android telefon gelebilir",
-        "link": "https://shiftdelete.net/cift-miknatis-halkali-android-telefon-honor",
-        "description": "Sızıntıya göre şubat sonunda gelecek telefonda Apple'ın tek halkası yerine iç ve dış iki mıknatıs halkası olacak. Android Authority, telefonun Honor'un yeni amiral gemisi olabileceğini düşünüyor.",
-        "source": "ShiftDelete",
-        "published": "2026-12-23T23:00:48+03:00"
-      },
-      {
-        "title": "7 inç Redmi telefon dev bataryayla gelebilir",
-        "link": "https://shiftdelete.net/redmi-7-inc-telefon-10000-mah-batarya",
-        "description": "Sızıntıya göre Dimensity 9 serisi işlemcili telefon, 200 megapiksel çift kamera ve ultrasonik parmak izi okuyucuyla da gelebilir. Model adının Redmi Turbo 6 Pro Max olabileceği konuşuluyor.",
-        "source": "ShiftDelete",
-        "published": "2026-12-23T22:30:09+03:00"
       },
       {
         "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -71,83 +169,6 @@
         "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
         "source": "TechCrunch",
         "published": "2026-12-23T22:19:38+00:00"
-      },
-      {
-        "title": "The Tragedy of WebRTC",
-        "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-        "description": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 45 # Comments: 17",
-        "source": "HackerNews",
-        "published": "2026-12-23T22:12:22+00:00"
-      },
-      {
-        "title": "Qualcomm sürücüsü yapay zeka hızını geri getirdi",
-        "link": "https://shiftdelete.net/qualcomm-adreno-surucu-32-0-187-1-yapay-zeka-hizi",
-        "description": "Snapdragon X2 Elite için yayınlanan Adreno 32.0.187.1 sürücüsü, önceki sürümle gelen LLM yavaşlamasını düzeltiyor. Bir kullanıcının testinde 30 milyar parametreli modelde hız yüzde 350 arttı.",
-        "source": "ShiftDelete",
-        "published": "2026-12-23T22:00:26+03:00"
-      },
-      {
-        "title": "Ironies of Automation [pdf]",
-        "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-        "description": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 42 # Comments: 6",
-        "source": "HackerNews",
-        "published": "2026-12-23T21:53:41+00:00"
-      },
-      {
-        "title": "Nvidia App hatası SSD'yi boşuna yorabiliyor",
-        "link": "https://shiftdelete.net/nvidia-app-hatasi-ssd-galeri-tarama",
-        "description": "Bir kullanıcının tespitine göre NVIDIA Overlay, 27.000 dosyalık galeriyi yaklaşık 40 dakika boyunca yeniden tarıyor. Sorun özellikle çok sayıda ekran görüntüsü biriktirenlerde belirginleşiyor.",
-        "source": "ShiftDelete",
-        "published": "2026-12-23T21:30:32+03:00"
-      },
-      {
-        "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-        "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-        "description": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 102 # Comments: 51",
-        "source": "HackerNews",
-        "published": "2026-12-23T21:18:15+00:00"
-      },
-      {
-        "title": "Exercise does not cause Atrial Fibrillation in men",
-        "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-        "description": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 71 # Comments: 23",
-        "source": "HackerNews",
-        "published": "2026-12-23T21:04:41+00:00"
-      },
-      {
-        "title": "Snapdragon 8 Elite Gen 6 Geekbench'te yenildi",
-        "link": "https://shiftdelete.net/snapdragon-8-elite-gen-6-vs-gen-5-geekbench-antutu",
-        "description": "Xiaomi 18 Pro ile Xiaomi 17 karşı karşıya geldi. Yeni çip AnTuTu'da öne geçse de Geekbench'teki sonuç akıllara ısınma sorusunu getirdi.",
-        "source": "ShiftDelete",
-        "published": "2026-12-23T21:00:49+03:00"
-      },
-      {
-        "title": "Paged Out Issue #10 [pdf]",
-        "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-        "description": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 138 # Comments: 11",
-        "source": "HackerNews",
-        "published": "2026-12-23T20:57:30+00:00"
-      },
-      {
-        "title": "Windows 11 için Bliss tarzı duvar kağıdı çıktı",
-        "link": "https://shiftdelete.net/windows-11-bliss-duvar-kagidi-temasi",
-        "description": "Windows Insider Horizon adlı tema gündüz ve gece olmak üzere iki sürümle geliyor. Temayı indirmek için Insider olmanız gerekmiyor, Türkiye'deki Microsoft Store'da da ücretsiz.",
-        "source": "ShiftDelete",
-        "published": "2026-12-23T20:30:47+03:00"
-      },
-      {
-        "title": "Nothing katlanabilir telefon ipucu verdi",
-        "link": "https://shiftdelete.net/nothing-katlanabilir-telefon-dizustu-saat-ipucu",
-        "description": "Ear (note) reklamındaki 2027 listesinde kompakt telefon, dizüstü bilgisayar ve akıllı saat de var. Listedeki Nothing Glasses satırı ise videonun sonunda siliniyor.",
-        "source": "ShiftDelete",
-        "published": "2026-12-23T20:16:49+03:00"
-      },
-      {
-        "title": "Redmi K90'da iOS 26 çalıştırıldı",
-        "link": "https://shiftdelete.net/redmi-k90-ios-26-calistirildi-hackios",
-        "description": "Deneysel açık kaynak proje, Android'i silmeden telefona ikinci sistem olarak iOS 26.6.2 ekliyor. 5G, AirDrop ve kameralar çalışırken App Store ve Bluetooth eşleştirme yok.",
-        "source": "ShiftDelete",
-        "published": "2026-12-23T20:00:30+03:00"
       },
       {
         "title": "Tesla delivers its first Cybercab to a private customer",
@@ -218,27 +239,6 @@
         "description": "Eski Rockstar geliştiricisi Rubino, GTA 6'nın %90 insan yapımı son oyun olacağını ve yapay zekânın sektörü dönüştüreceğini söyledi.",
         "source": "Webtekno",
         "published": "2026-12-23T17:59:01+03:00"
-      },
-      {
-        "title": "Noel Baba Yola Çıktı: Kızağının Konumunu Canlı Takip Edebilirsiniz",
-        "link": "\n                    https://www.webtekno.com/noel-baba-yola-cikti-kizaginin-konumunu-canli-takip-h231127.html\n                    ",
-        "description": "Uçuş takip platformu Flightradar24, Noel Baba’nın kızağını bu yıl da haritasına ekledi.",
-        "source": "Webtekno",
-        "published": "2026-12-23T17:58:42+03:00"
-      },
-      {
-        "title": "Nothing, 2027’de Ürün Gamını Genişletiyor: Katlanabilir Telefon, Laptop ve Akıllı Saat Yolda Olabilir!",
-        "link": "\n                    https://www.webtekno.com/nothing-2027-urun-gami-katlanabilir-telefon-laptop-akilli-saat-h231106.html\n                    ",
-        "description": "Nothing’in görüşmeleri yazıya dökebilen yeni kulaklığı Ear (note) için yayımladığı tanıtım videosunda, markanın 2027’de çıkarabileceği ürünlerin adı geçti.",
-        "source": "Webtekno",
-        "published": "2026-12-23T17:08:50+03:00"
-      },
-      {
-        "title": "2 Milyon TL Bütçe ile Alınabilecek 5 SUV",
-        "link": "\n                    https://www.webtekno.com/2-milyon-tl-alti-en-mantikli-5-suv-h230665.html\n                    ",
-        "description": "2 milyon TL bütçe ile alınabilecek en mantıklı 5 SUV modelini inceliyoruz.",
-        "source": "Webtekno",
-        "published": "2026-12-23T16:52:38+03:00"
       },
       {
         "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -355,18 +355,46 @@
     ],
     "dunya": [
       {
-        "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+        "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
         "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
         "description": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
         "source": "BBC News",
-        "published": "2026-12-24T01:04:46+00:00"
+        "published": "2026-12-24T07:48:00+00:00"
       },
       {
-        "title": "US and China agree to extend trade truce by six months",
-        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+        "title": "One in four Church of England senior bishop posts vacant at Christmas",
+        "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
+        "description": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
         "source": "BBC News",
-        "published": "2026-12-24T00:39:29+00:00"
+        "published": "2026-12-24T06:00:04+00:00"
+      },
+      {
+        "title": "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+        "description": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+        "source": "BBC News",
+        "published": "2026-12-24T04:06:39+00:00"
+      },
+      {
+        "title": "Peru landslide death toll jumps as rescue efforts continue",
+        "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+        "description": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+        "source": "BBC News",
+        "published": "2026-12-24T03:38:18+00:00"
+      },
+      {
+        "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+        "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+        "description": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+        "source": "BBC News",
+        "published": "2026-12-24T02:24:17+00:00"
+      },
+      {
+        "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+        "description": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+        "source": "NPR",
+        "published": "2026-12-24T01:33:05-05:00"
       },
       {
         "title": "Who died in 2026? Notable deaths of the year",
@@ -390,18 +418,11 @@
         "published": "2026-12-23T23:54:02+00:00"
       },
       {
-        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-        "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-        "description": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+        "title": "The complicated politics of Clint Eastwood",
+        "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+        "description": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
         "source": "BBC News",
-        "published": "2026-12-23T23:35:36+00:00"
-      },
-      {
-        "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-        "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-        "description": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-        "source": "BBC News",
-        "published": "2026-12-23T23:00:48+00:00"
+        "published": "2026-12-23T22:56:45+00:00"
       },
       {
         "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
@@ -425,25 +446,11 @@
         "published": "2026-12-23T20:55:41+00:00"
       },
       {
-        "title": "Lord offers £50k for ex-minister's stolen medals",
-        "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-        "description": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
-        "source": "BBC News",
-        "published": "2026-12-23T20:04:41+00:00"
-      },
-      {
         "title": "Six people arrested in Panama over deaths of two American women",
         "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
         "description": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the women’s...",
         "source": "The Guardian",
         "published": "2026-12-23T18:40:47+00:00"
-      },
-      {
-        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-        "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-        "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-        "source": "BBC News",
-        "published": "2026-12-23T16:02:19+00:00"
       },
       {
         "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
@@ -537,13 +544,6 @@
         "published": "2026-12-23T05:00:00-05:00"
       },
       {
-        "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-        "description": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-        "source": "NPR",
-        "published": "2026-12-23T05:00:00-05:00"
-      },
-      {
         "title": "US homeland security orders Somali refugees to leave country or be deported",
         "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
         "description": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security...",
@@ -567,88 +567,165 @@
     ],
     "turkiye": [
       {
-        "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 24 Aralık 2026",
-        "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-24-aralik-2026-1756951",
-        "description": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 24 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?...",
+        "title": "6 ayda bir adaya dönüşen kasaba: Her yıl aynı dönemde sularla çevriliyor",
+        "link": "https://www.sozcu.com.tr/6-ayda-bir-adaya-donusen-kasaba-her-yil-ayni-donemde-sularla-cevriliyor-p393271",
+        "description": "6 ayda bir adaya dönüşen kasaba: Her yıl aynı dönemde sularla çevriliyor",
+        "source": "Sözcü",
+        "published": "2026-12-24T11:17:46+03:00"
+      },
+      {
+        "title": "AKOM'dan son dakika uyarısı: İstanbul'a bu akşam giriyor, günlerce sürecel",
+        "link": "https://www.sozcu.com.tr/akom-dan-son-dakika-uyarisi-istanbul-a-bu-aksam-giriyor-yilbasina-kadar-surecek-p393266",
+        "description": "AKOM'dan son dakika uyarısı: İstanbul'a bu akşam giriyor, günlerce sürecel",
+        "source": "Sözcü",
+        "published": "2026-12-24T11:16:16+03:00"
+      },
+      {
+        "title": "Süper Lig'in gözdesi Arda Okan Kurtulan",
+        "link": "https://www.sozcu.com.tr/super-lig-in-gozdesi-arda-okan-kurtulan-p393269",
+        "description": "Süper Lig'in gözdesi Arda Okan Kurtulan",
+        "source": "Sözcü",
+        "published": "2026-12-24T11:15:35+03:00"
+      },
+      {
+        "title": "Otobüs şoförüne yarasa saldırdı: 150 öğrenciyi taşıyan araç uçuruma devrildi",
+        "link": "https://www.sozcu.com.tr/otobus-soforune-yarasa-saldirdi-150-ogrenciyi-tasiyan-arac-ucuruma-devrildi-p393246",
+        "description": "Otobüs şoförüne yarasa saldırdı: 150 öğrenciyi taşıyan araç uçuruma devrildi",
+        "source": "Sözcü",
+        "published": "2026-12-24T11:12:38+03:00"
+      },
+      {
+        "title": "Tüm güçlü markalara fark attı: En sorunsuz otomobil belli oldu",
+        "link": "https://www.sozcu.com.tr/tum-guclu-markalara-fark-atti-en-sorunsuz-otomobil-belli-oldu-p393255",
+        "description": "Tüm güçlü markalara fark attı: En sorunsuz otomobil belli oldu",
+        "source": "Sözcü",
+        "published": "2026-12-24T11:12:16+03:00"
+      },
+      {
+        "title": "Haliç Köprüsü'nde kaza: İki motosiklet böyle çarpıştı",
+        "link": "https://www.ntv.com.tr/turkiye/video-halic-koprusunde-kaza-iki-motosiklet-boyle-carpisti-1757032",
+        "description": "Haliç Köprüsü’nde arka arkaya seyreden iki motosiklet çarpıştı. Kazada hafif yaralanan 3 kişiye çevredeki vatandaşlar ve bir otomobil sürücüsü yardım etti.",
         "source": "NTV",
-        "published": "2026-12-24T04:30:00+03:00"
+        "published": "2026-12-24T11:10:59+03:00"
       },
       {
-        "title": "1,4 trilyon dolarlık yasa yürürlükte! Trump, 5 yıllık tarım yasasını imzaladı",
-        "link": "https://www.sozcu.com.tr/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi-p393143",
-        "description": "1,4 trilyon dolarlık yasa yürürlükte! Trump, 5 yıllık tarım yasasını imzaladı",
+        "title": "7 aylık evlilikte kriz: Fotoğrafları sildi, takibi bile bıraktı",
+        "link": "https://www.sozcu.com.tr/7-aylik-evlilikte-kriz-fotograflari-sildi-takibi-bile-birakti-p393264",
+        "description": "7 aylık evlilikte kriz: Fotoğrafları sildi, takibi bile bıraktı",
         "source": "Sözcü",
-        "published": "2026-12-24T02:36:59+03:00"
+        "published": "2026-12-24T11:07:46+03:00"
       },
       {
-        "title": "ABD ile Çin arasındaki Busan mutabakatı 6 ay daha uzatıldı",
-        "link": "https://www.sozcu.com.tr/abd-ile-cin-arasindaki-busan-mutabakati-6-ay-daha-uzatildi-p393142",
-        "description": "ABD ile Çin arasındaki Busan mutabakatı 6 ay daha uzatıldı",
+        "title": "Alperen Şengün ve Adem Bona'nın karşı karşıya geldiği maçta kazanan Houston Rockets",
+        "link": "https://www.sozcu.com.tr/alperen-sengun-ve-adem-bona-nin-karsi-karsiya-geldigi-macta-kazanan-houston-rockets-p393263",
+        "description": "Alperen Şengün ve Adem Bona'nın karşı karşıya geldiği maçta kazanan Houston Rockets",
         "source": "Sözcü",
-        "published": "2026-12-24T01:52:57+03:00"
+        "published": "2026-12-24T11:04:56+03:00"
       },
       {
-        "title": "Yüzde 30'a varan indirim olacak: Gelişmeyi İstanbul Valisi Gül duyurdu....",
-        "link": "https://www.sozcu.com.tr/istanbullularla-ilgili-gelismeyi-vali-gul-duyurdu-yuzde-30-a-varan-indirim-olacak-p393139",
-        "description": "Yüzde 30'a varan indirim olacak: Gelişmeyi İstanbul Valisi Gül duyurdu....",
-        "source": "Sözcü",
-        "published": "2026-12-24T01:20:50+03:00"
-      },
-      {
-        "title": "Akaryakıtta tabelalar bir kez daha değişti",
-        "link": "https://www.sozcu.com.tr/akaryakitta-tabelalar-bir-kez-daha-degisti-p393140",
-        "description": "Akaryakıtta tabelalar bir kez daha değişti",
-        "source": "Sözcü",
-        "published": "2026-12-24T01:18:20+03:00"
-      },
-      {
-        "title": "Bu gurur Arda Güler’in! Milli futbolcumuz İspanya’da dev listeye adını yazdırdı",
-        "link": "https://www.sozcu.com.tr/bu-gurur-arda-guler-in-milli-futbolcumuz-ispanya-da-dev-listeye-adini-yazdirdi-p393137",
-        "description": "Bu gurur Arda Güler’in! Milli futbolcumuz İspanya’da dev listeye adını yazdırdı",
-        "source": "Sözcü",
-        "published": "2026-12-24T01:03:08+03:00"
-      },
-      {
-        "title": "Dünya alarmda! Grip ve Covid-19 aynı anda yayılıyor: ABD'den Asya'ya milyonlarca vaka",
-        "link": "https://www.sozcu.com.tr/covid-19-grip-salgini-yayiliyor-p393132",
-        "description": "Dünya alarmda! Grip ve Covid-19 aynı anda yayılıyor: ABD'den Asya'ya milyonlarca vaka",
-        "source": "Sözcü",
-        "published": "2026-12-24T01:00:43+03:00"
-      },
-      {
-        "title": "12 yıl önce avlanmasını yasaklamışlardı: Balıkçılara 20 tonluk izin verecekler",
-        "link": "https://www.sozcu.com.tr/12-yil-once-avlanmasini-yasaklamislardi-balikcilara-20-tonluk-izin-verecekler-p393138",
-        "description": "12 yıl önce avlanmasını yasaklamışlardı: Balıkçılara 20 tonluk izin verecekler",
-        "source": "Sözcü",
-        "published": "2026-12-24T01:00:31+03:00"
-      },
-      {
-        "title": "2016'da takılan elektrik sayaçları için son tarih belli oldu",
-        "link": "https://www.sozcu.com.tr/2016-da-takilan-elektrik-sayaclari-icin-son-tarih-belli-oldu-p393136",
-        "description": "2016'da takılan elektrik sayaçları için son tarih belli oldu",
-        "source": "Sözcü",
-        "published": "2026-12-24T00:55:59+03:00"
-      },
-      {
-        "title": "Cam balkonlara yeni düzenleme",
-        "link": "https://www.ntv.com.tr/turkiye/cam-balkonlara-yeni-duzenleme-getirildi-binalarda-bir-cok-degisiklik-artik-ruhsata-tabi-degil-1756954",
-        "description": "Yıllardır dava ve tartışma konusu olan evlerdeki tadilat işlemleri için yeni düzenlemeye gidildi. Cam balkonlar da artık belirli şartlara göre yapılacak.",
+        "title": "Ekrem İmamoğlu'na yeni dava. \"Kişisel verileri yayma\" iddiasıyla 7 yıl hapsi istendi",
+        "link": "https://www.ntv.com.tr/turkiye/ekrem-imamogluna-yeni-dava-kisisel-verileri-yayma-iddiasiyla-7-yil-hapsi-istendi-1757028",
+        "description": "Ekrem İmamoğlu hakkında Yükseköğretim Denetleme Kurulu üyelerinin kişisel verilerini hukuka aykırı olarak yayınladığı iddiasıyla yürütülen soruşturma tamamlandı.",
         "source": "NTV",
-        "published": "2026-12-24T00:51:25+03:00"
+        "published": "2026-12-24T11:03:15+03:00"
       },
       {
-        "title": "Esenler Erokspor 10’da 10 yaparak tur atladı",
-        "link": "https://www.sozcu.com.tr/esenler-erokspor-10-da-10-yaparak-tur-atladi-p393135",
-        "description": "Esenler Erokspor 10’da 10 yaparak tur atladı",
+        "title": "7 ülke art arda nakit para bulundurun çağrısı yaptı: Perde arkası ortaya çıktı",
+        "link": "https://www.sozcu.com.tr/7-ulke-art-arda-nakit-para-bulundurun-cagrisi-yapti-perde-arkasi-ortaya-cikti-p393259",
+        "description": "7 ülke art arda nakit para bulundurun çağrısı yaptı: Perde arkası ortaya çıktı",
         "source": "Sözcü",
-        "published": "2026-12-24T00:47:32+03:00"
+        "published": "2026-12-24T11:00:09+03:00"
       },
       {
-        "title": "Maduro'nun oğlundan olay yaratacak ihanet iddiası",
-        "link": "https://www.sozcu.com.tr/maduro-nun-oglundan-olay-yaratacak-ihanet-iddiasi-p393134",
-        "description": "Maduro'nun oğlundan olay yaratacak ihanet iddiası",
+        "title": "Ön sözünü Devlet Bahçeli'nin yazdığı kitap çıktı",
+        "link": "https://www.sozcu.com.tr/on-sozunu-devlet-bahceli-nin-yazdigi-kitap-cikti-p393247",
+        "description": "Ön sözünü Devlet Bahçeli'nin yazdığı kitap çıktı",
         "source": "Sözcü",
-        "published": "2026-12-24T00:44:25+03:00"
+        "published": "2026-12-24T10:41:48+03:00"
+      },
+      {
+        "title": "Kalkınma Yolu Projesi'nde imzalar atıldı",
+        "link": "https://www.ntv.com.tr/turkiye/kalkinma-yolu-projesinde-imzalar-atildi-1757015",
+        "description": "Kalkınma Yolu Projesi'nde inşaat ve finansman ayrıntılarını içeren mutabakat zaptı imzalandı.",
+        "source": "NTV",
+        "published": "2026-12-24T10:32:44+03:00"
+      },
+      {
+        "title": "Kombiyi açıp kapatanlar yandı: Boş odanın peteğini kapatmak da işe yaramıyor",
+        "link": "https://www.sozcu.com.tr/kombiyi-acip-kapatanlar-yandi-bos-odanin-petegini-kapatmak-da-ise-yaramiyor-p393241",
+        "description": "Kombiyi açıp kapatanlar yandı: Boş odanın peteğini kapatmak da işe yaramıyor",
+        "source": "Sözcü",
+        "published": "2026-12-24T10:29:32+03:00"
+      },
+      {
+        "title": "Ara sokaktan çıkan araca çarpan otomobil, yan yatarak metrelerce savruldu",
+        "link": "https://www.ntv.com.tr/turkiye/video-ara-sokaktan-cikan-araca-carpan-otomobil-yan-yatarak-metrelerce-savruldu-1757014",
+        "description": "Gaziantep'te ara sokaktan çıkan araca çarpan otomobil, yan yatarak metrelerce savruldu.",
+        "source": "NTV",
+        "published": "2026-12-24T10:20:52+03:00"
+      },
+      {
+        "title": "Ocak Partisi Genel Başkanı Kadir Canpolat'ı öldüren ağabeyine ağırlaştırılmış müebbet hapis istemi",
+        "link": "https://www.ntv.com.tr/turkiye/ocak-partisi-genel-baskani-kadir-canpolati-olduren-agabeyine-agirlastirilmis-muebbet-hapis-istemi-1757004",
+        "description": "Erzurum'da geçen yıl miras paylaşımı nedeniyle çıkan tartışmada Ocak Partisi Genel Başkanı Kadir Canpolat'ı silahla vurarak öldüren ağabeyi için istenen ceza belli oldu.",
+        "source": "NTV",
+        "published": "2026-12-24T09:59:39+03:00"
+      },
+      {
+        "title": "Van'da otobüs kazası: Biri ağır 12 yaralı",
+        "link": "https://www.ntv.com.tr/turkiye/vanda-otobus-kazasi-biri-agir-12-yarali-1756994",
+        "description": "Van'ın Gevaş ilçesinde bir yolcu otobüsünün şarampole yuvarlanması sonucu 12 kişi yaralandı.",
+        "source": "NTV",
+        "published": "2026-12-24T09:50:55+03:00"
+      },
+      {
+        "title": "Aleyna'nın ameliyat sonrası ölümü: Profesöre altı yıl hapis istemi",
+        "link": "https://www.ntv.com.tr/turkiye/aleynanin-ameliyat-sonrasi-olumu-profesore-alti-yil-hapis-istemi-1757002",
+        "description": "İzmir'de özel bir hastanede yağ aldırma ameliyatı olduktan sonra yaşamını yitiren Aleyna Bozkurt'un ölümüne ilişkin soruşturmada doktorun 6 yıla kadar hapsi istendi.",
+        "source": "NTV",
+        "published": "2026-12-24T09:34:22+03:00"
+      },
+      {
+        "title": "Bursa'da aşk kavgası kanlı bitti: Eski ve yeni sevgili birbirini böyle bıçakladı",
+        "link": "https://www.ntv.com.tr/turkiye/video-bursada-ask-kavgasi-kanli-bitti-eski-ve-yeni-sevgili-birbirini-boyle-bicakladi-1756997",
+        "description": "Bursa’da eski sevgili ile yeni sevgili arasında çıkan tartışma bıçaklı kavgaya dönüştü. Olayda 2 erkek ve 1 kadın yaralanırken, 4 kişi gözaltına alındı.",
+        "source": "NTV",
+        "published": "2026-12-24T09:27:11+03:00"
+      },
+      {
+        "title": "Miraç Kandili tarihi 2027. Miraç Kandili ne zaman, hangi gün idrak edilecek?",
+        "link": "https://www.ntv.com.tr/turkiye/galeri-mirac-kandili-tarihi-2027-mirac-kandili-ne-zaman-hangi-gun-idrak-edilecek-1756987",
+        "description": "Üç ayların başlamasıyla birlikte mübarek gecelere yönelik araştırmalar sürmeye devam ediyor. Recep ayının 27. gecesine denk gelen ve Hz. Muhammed'in göğe yükseldiği gece olarak kabul edilen Miraç Kandili, bu yıl ocak ayında idrak edilecek. Peki,...",
+        "source": "NTV",
+        "published": "2026-12-24T09:06:32+03:00"
+      },
+      {
+        "title": "İstanbul'da bir mahalle diken üstünde. Kazıda toprak kaydı, müteahhit bırakıp gitti",
+        "link": "https://www.ntv.com.tr/turkiye/istanbulda-bir-mahalle-diken-ustunde-kazida-toprak-kaydi-muteahhit-birakip-gitti-1756974",
+        "description": "İstanbul'da temel kazısı yapılan bir arsada toprak kayması yaşandı. Arsaya komşu olan 5 binada çökme yaşandığı iddia edilirken 40 aile, korku içinde facia yaşanmasın diye acil müdahale çağrısı yaptı.",
+        "source": "NTV",
+        "published": "2026-12-24T08:34:39+03:00"
+      },
+      {
+        "title": "Gazeteci Tuğba Tekerek ve Kaos GL yöneticileri hakim karşısına çıkıyor",
+        "link": "https://www.bbc.com/turkce/articles/c6n00dq5ppxyo?at_medium=RSS&at_campaign=rss",
+        "description": "Gazeteci Tuğba Tekerek ve LGBTİ+ hakları alanında faaliyet gösteren Kaos GL derneğinin yöneticilerinin de aralarında bulunduğu 17 kişinin yargılandığı davanın ilk duruşması bugün Ankara'da görülecek.",
+        "source": "BBC Turkish",
+        "published": "2026-12-24T07:47:20+00:00"
+      },
+      {
+        "title": "Güney Kore'de 'yüzyılın boşanması': Mahkeme 706 milyon dolar ödemeyi onayladı",
+        "link": "https://www.bbc.com/turkce/articles/c30rrg125qnvo?at_medium=RSS&at_campaign=rss",
+        "description": "Güney Kore'nin en büyük şirket gruplarından SK Group'un Yönetim Kurulu Başkanı Chey Tae-won, dokuz yıldır süren boşanma davasının ardından eski eşine 706 milyon dolar ödeyecek. Yerel medya, ülke tarihinin en yüksek maliyetli boşanma davalarından...",
+        "source": "BBC Turkish",
+        "published": "2026-12-24T06:35:07+00:00"
+      },
+      {
+        "title": "Eyüpsultan Belediye Başkanı Bülent Özmen tahliye edildi",
+        "link": "https://www.bbc.com/turkce/articles/cq98xkd2j5d5o?at_medium=RSS&at_campaign=rss",
+        "description": "Ankara 3. Sulh Ceza Hakimliği Eyüpsultan Belediyesine yönelik soruşturma kapsamında tutuklanarak görevinden uzaklaştırılan Belediye Başkanı Mithat Bülent Özmen tahliye edildi.",
+        "source": "BBC Turkish",
+        "published": "2026-12-24T06:12:12+00:00"
       },
       {
         "title": "Kendine özgü sesiyle dikkat çeken penguenden 'Taylor Swift'e benzeyen' böceğe: Bilim dünyasının 2026'ya kadar tanımadığı hayvanlar",
@@ -665,20 +742,6 @@
         "published": "2026-12-24T00:16:49+00:00"
       },
       {
-        "title": "Hazine ve Maliye Bakanlığı'nda üst düzey atamalar",
-        "link": "https://www.ntv.com.tr/turkiye/hazine-ve-maliye-bakanliginda-ust-duzey-atamalar-1756953",
-        "description": "Hazine ve Maliye Bakanlığı'nda atamalar gerçekleşti. Finansal Piyasalar ve Kambiyo Genel Müdürü Deniz Yılmaz görevden alınırken, yerine Genel Müdür Yardımcısı Serdar Ülker atandı.",
-        "source": "NTV",
-        "published": "2026-12-24T00:16:22+03:00"
-      },
-      {
-        "title": "28 ülkeye yeni büyükelçi ataması",
-        "link": "https://www.ntv.com.tr/turkiye/28-ulkeye-yeni-buyukelci-atamasi-1756947",
-        "description": "28 ülkeye yeni büyükelçi ataması gerçekleştirilecek. Atamalar öncesi Dışişleri Bakanı Hakan Fidan, ataması gerçekleştirilen isimlere görevlerini tebliğ etti.",
-        "source": "NTV",
-        "published": "2026-12-23T23:32:53+03:00"
-      },
-      {
         "title": "'Casusluk' davasında Merdan Yanardağ'a ev hapsi: Özkan, Gün ve İmamoğlu'nun tutukluğuna devam kararı",
         "link": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&at_campaign=rss",
         "description": "Ekrem İmamoğlu dahil dört kişinin \"siyasal casusluk\" suçlamasıyla yargılandığı davanın dördüncü duruşmasında Merdan Yanardağ'a ev hapsiyle tahliye kararı verildi. Necati Özkan, Ekrem İmamoğlu ve iş insanı Hüseyin Gün'ün ise tutukluluğuna devam...",
@@ -686,60 +749,11 @@
         "published": "2026-12-23T22:24:53+00:00"
       },
       {
-        "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 23 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
-        "link": "https://www.ntv.com.tr/turkiye/galeri-sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-mpi-cilgin-sayisal-loto-sorgulama-1756942",
-        "description": "Milyonların hayalini süsleyen Çılgın Sayısal Loto çekilişi tamamlandı. Büyük ikramiye miktarının katlanarak büyüdüğü çekilişte şanslı rakamlar belli oldu. Biletinizi sorgulamak ve kazanan numaraları görmek için Milli Piyango İdaresi (MPİ) üzerinden...",
-        "source": "NTV",
-        "published": "2026-12-23T22:17:12+03:00"
-      },
-      {
         "title": "Ukrayna ile Rusya arasında iki günlük Noel ateşkesi başladı",
         "link": "https://www.bbc.com/turkce/articles/crq88vvlj2eeo?at_medium=RSS&at_campaign=rss",
         "description": "Rusya Savunma Bakanlığı, Perşembe günü erken saatlerde yaptığı açıklamada, Ukrayna ile savaşta Noel ve yılbaşı dönemi için kararlaştırılan üç ateşkesin ilkinin yürürlüğe girdiğini ve Rus güçlerinin ateşkese uyduğunu duyurdu",
         "source": "BBC Turkish",
         "published": "2026-12-23T22:14:58+00:00"
-      },
-      {
-        "title": "İşçi servisi tarlaya devrildi. 14 yaralı",
-        "link": "https://www.ntv.com.tr/turkiye/isci-servisi-tarlaya-devrildi-14-yarali-1756940",
-        "description": "Edirne'de tarım işçilerini taşıyan servis minibüsü takla attı. Araçtaki 14 kişi yaralandı.",
-        "source": "NTV",
-        "published": "2026-12-23T21:36:46+03:00"
-      },
-      {
-        "title": "Şans Topu Sonuçları Sorgulama Ekranı 23 Aralık | MPİ Şans Topu Sonuçları Tıkla Hızlı Bilet Sorgula",
-        "link": "https://www.ntv.com.tr/turkiye/galeri-sans-topu-sonuclari-sorgulama-ekrani-2026-51-kazandiran-numaralar-ve-mpi-bilet-sorgulama-sayfasi-1756939",
-        "description": "Şans Topu (5+1) çekiliş sonuçları açıklandı. Kazandıran şanslı numaraları görmek ve MPİ bilet sorgulama modülü üzerinden ikramiye kontrolü yapmak için tıklayın.",
-        "source": "NTV",
-        "published": "2026-12-23T21:25:16+03:00"
-      },
-      {
-        "title": "Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi",
-        "link": "https://www.ntv.com.tr/turkiye/eski-eyupsultan-belediye-baskani-mithat-bulent-ozmen-tahliye-edildi-1756935",
-        "description": "Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi.",
-        "source": "NTV",
-        "published": "2026-12-23T19:29:03+03:00"
-      },
-      {
-        "title": "Sümeyye'nin son sözleri yürek yaktı. \"Baba bugün beni okula gönderme\"",
-        "link": "https://www.ntv.com.tr/turkiye/sumeyyenin-son-sozleri-yurek-yakti-baba-bugun-beni-okula-gonderme-1756926",
-        "description": "Van'da av tüfeğinden çıkan saçmaların servise isabet etmesi sonucu hayatını kaybeden 8 yaşındaki Sümeyye'nin babasına olay günü \"Baba deprem oluyor, beni bugün okula gönderme\" dediği ortaya çıktı.",
-        "source": "NTV",
-        "published": "2026-12-23T18:18:48+03:00"
-      },
-      {
-        "title": "Erva öğretmenin acı ölümü. Cesedi bazaya sıkışmış halde bulundu",
-        "link": "https://www.ntv.com.tr/turkiye/erva-ogretmenin-aci-olumu-cesedi-bazaya-sikismis-halde-bulundu-1756928",
-        "description": "Muğla'da 32 yaşındaki Erva öğretmenin cesedi, evinde bazaya sıkışmış halde bulundu.",
-        "source": "NTV",
-        "published": "2026-12-23T18:01:04+03:00"
-      },
-      {
-        "title": "Eyüpsultan Belediye Başkanı Bülent Özmen için tahliye kararı",
-        "link": "https://www.bbc.com/turkce/articles/cq98xkd2j5d5o?at_medium=RSS&at_campaign=rss",
-        "description": "Ankara 3. Sulh Ceza Hakimliği Eyüpsultan Belediyesine yönelik soruşturma kapsamında tutuklanarak görevinden uzaklaştırılan Belediye Başkanı Mithat Bülent Özmen hakkında tahliye kararı verdi.",
-        "source": "BBC Turkish",
-        "published": "2026-12-23T16:53:22+00:00"
       },
       {
         "title": "Asgari ücret: Alım gücü, enflasyon ve gelir dağılımı açısından ne anlama geliyor?",
@@ -761,20 +775,6 @@
         "description": "Sırbistan Ulusal Bankası'nın eski başkanı Dejan Soskic, Öğrenci Listesi'nde büyük bir devlet kurumunu yönetme deneyimine sahip az kişiden biri.",
         "source": "BBC Turkish",
         "published": "2026-12-23T11:44:12+00:00"
-      },
-      {
-        "title": "Gazze, İran, Türkiye, Suriye... Trump-Eisenkot görüşmesinde öne çıkan başlıklar",
-        "link": "https://www.bbc.com/turkce/articles/c91448ngz354o?at_medium=RSS&at_campaign=rss",
-        "description": "ABD Başkanı Donald Trump, İsrail'in yeni Başbakanı Gadi Eisenkot ile yaptığı görüşmenin ardından, İran'a yönelik yeni bir askeri operasyon için acil bir plan bulunmadığını söyledi.",
-        "source": "BBC Turkish",
-        "published": "2026-12-23T11:24:54+00:00"
-      },
-      {
-        "title": "Adalet Bakanı Gürlek, Tayfun Kahraman'ın hukuki durumunu nasıl değerlendirdi?",
-        "link": "https://www.bbc.com/turkce/articles/crlyy5j4lj86o?at_medium=RSS&at_campaign=rss",
-        "description": "Adalet Bakanı Akın Gürlek, Gezi Parkı davası hükümlüsü şehir plancısı Tayfun Kahraman hakkında AYM'nin verdiği hak ihlali kararının gereğinin yerine getirildiğini savundu. Gürlek, \"Yerel mahkeme ihlal kararının gereğini yerine getirdi, gerekçesini...",
-        "source": "BBC Turkish",
-        "published": "2026-12-23T10:17:33+00:00"
       }
     ]
   },
@@ -784,9 +784,9 @@
     "eur_usd": 0.9365
   },
   "weather": {
-    "condition": "Hafif yağmurlu",
-    "temp": "+59°F",
-    "wind": "↖15mph",
-    "humidity": "97%"
+    "condition": "Açık",
+    "temp": "+41°F",
+    "wind": "←4mph",
+    "humidity": "27%"
   }
 }
