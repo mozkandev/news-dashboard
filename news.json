@@ -1,20 +1,76 @@
 {
-  "updated_at": "2026-12-26T01:29:51.448700+00:00",
+  "updated_at": "2026-12-26T07:45:23.183188+00:00",
   "categories": {
     "teknoloji": [
       {
-        "title": "Bash is the only tool a coding agent needs",
-        "link": "https://ytimesy.com/blog/bash-only",
-        "description": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 10 # Comments: 9",
-        "source": "HackerNews",
-        "published": "2026-12-26T00:25:10+00:00"
+        "title": "PlayStation Portal'da Steam Link çalıştırıldı",
+        "link": "https://shiftdelete.net/playstation-portal-steam-link-calistirildi",
+        "description": "Geliştirici, en güncel 8.0.0 yazılımında root erişimi ve kalıcı ADB elde ettiğini söylüyor. Ancak uygulama yükleme özelliği şimdilik yeniden başlatmada kayboluyor.",
+        "source": "ShiftDelete",
+        "published": "2026-12-26T10:39:50+03:00"
       },
       {
-        "title": "Hardening Neural Networks for Space",
-        "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-        "description": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 4 # Comments: 0",
+        "title": "iPhone şarja takılıyken pil neden azalır?",
+        "link": "https://shiftdelete.net/iphone-sarja-takiliyken-pil-neden-azalir",
+        "description": "Sorun çoğu zaman düşük güçlü şarj aleti, yoğun uygulama ya da ısıdan kaynaklanıyor. Şarj sınırı gibi özellikler ise küçük düşüşleri normal hale getiriyor.",
+        "source": "ShiftDelete",
+        "published": "2026-12-26T10:23:18+03:00"
+      },
+      {
+        "title": "e-Devlet barkodlu belge doğrulama nasıl yapılır",
+        "link": "https://shiftdelete.net/e-devlet-barkodlu-belge-dogrulama-nasil-yapilir",
+        "description": "Belgedeki barkod numarası ya da karekod, belgenin gerçek olup olmadığını şifresiz gösteriyor. Sonuçta neye bakmanız gerektiğini de anlattık.",
+        "source": "ShiftDelete",
+        "published": "2026-12-26T09:27:47+03:00"
+      },
+      {
+        "title": "Rafadan Tayfa Gordion vizyona girdi",
+        "link": "https://shiftdelete.net/rafadan-tayfa-gordion-vizyona-girdi",
+        "description": "Ankara'da geçen yerli animasyon, hafta sonu sinemalara gelen tek yeni yapım. Dijitalde ise Netflix'in Kore yapımı aksiyon komedisi Ev Ajanı 2 öne çıkıyor.",
+        "source": "ShiftDelete",
+        "published": "2026-12-26T07:43:59+03:00"
+      },
+      {
+        "title": "Oppo Pad 6 F Avrupa'da satışa çıktı",
+        "link": "https://shiftdelete.net/oppo-pad-6-f-satisa-cikti",
+        "description": "Oppo, 12,6 inç ekranlı ve 11.000 mAh bataryalı yeni tabletini İngiltere, Almanya ve İtalya mağazalarına getirdi. Wi-Fi ve LTE seçenekleri olan tabletin kalemi ve kılıfı ayrı satılıyor.",
+        "source": "ShiftDelete",
+        "published": "2026-12-26T07:04:32+03:00"
+      },
+      {
+        "title": "You Are Not Google",
+        "link": "https://thiesen.dev/posts/you-are-not-google/",
+        "description": "Article URL: https://thiesen.dev/posts/you-are-not-google/ Comments URL: https://news.ycombinator.com/item?id=51057654 Points: 49 # Comments: 20",
         "source": "HackerNews",
-        "published": "2026-12-26T00:19:57+00:00"
+        "published": "2026-12-26T05:10:08+00:00"
+      },
+      {
+        "title": "FTLC is a _fast_ C and C++ compiler",
+        "link": "https://github.com/rysana-os/ftlc",
+        "description": "Article URL: https://github.com/rysana-os/ftlc Comments URL: https://news.ycombinator.com/item?id=51056627 Points: 37 # Comments: 21",
+        "source": "HackerNews",
+        "published": "2026-12-26T02:35:56+00:00"
+      },
+      {
+        "title": "In-browser STM32 bare metal Arduino-like IDE",
+        "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+        "description": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 35 # Comments: 3",
+        "source": "HackerNews",
+        "published": "2026-12-26T01:53:14+00:00"
+      },
+      {
+        "title": "Thin NbP wires outperform copper in computer chips",
+        "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+        "description": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 60 # Comments: 37",
+        "source": "HackerNews",
+        "published": "2026-12-26T00:39:14+00:00"
+      },
+      {
+        "title": "Dolphin Progress Release 2612",
+        "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+        "description": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 101 # Comments: 20",
+        "source": "HackerNews",
+        "published": "2026-12-26T00:37:41+00:00"
       },
       {
         "title": "A look back at the European unicorns of 2026",
@@ -33,7 +89,7 @@
       {
         "title": "Evil Attractor States in LLMs",
         "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-        "description": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 25 # Comments: 4",
+        "description": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 171 # Comments: 106",
         "source": "HackerNews",
         "published": "2026-12-25T23:17:07+00:00"
       },
@@ -47,9 +103,16 @@
       {
         "title": "150 Years of the Telephone",
         "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-        "description": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 44 # Comments: 11",
+        "description": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 88 # Comments: 25",
         "source": "HackerNews",
         "published": "2026-12-25T22:34:07+00:00"
+      },
+      {
+        "title": "End of an Era",
+        "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+        "description": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 290 # Comments: 261",
+        "source": "HackerNews",
+        "published": "2026-12-25T21:29:57+00:00"
       },
       {
         "title": "Claude şifre kaydetme özelliği beta olarak geldi",
@@ -66,11 +129,11 @@
         "published": "2026-12-25T21:02:37+03:00"
       },
       {
-        "title": "Recreation of the EIM-1 wedding alignment incident",
-        "link": "https://heartofthelake.art/",
-        "description": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 39 # Comments: 34",
-        "source": "HackerNews",
-        "published": "2026-12-25T20:44:57+00:00"
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back...",
+        "source": "The Verge",
+        "published": "2026-12-25T21:00:37-05:00"
       },
       {
         "title": "Pluribus 2. sezon daha fazla bölümle geliyor",
@@ -82,14 +145,14 @@
       {
         "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
         "link": "https://github.com/daedlock/hyperbox",
-        "description": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 108 # Comments: 49",
+        "description": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 160 # Comments: 88",
         "source": "HackerNews",
         "published": "2026-12-25T20:26:59+00:00"
       },
       {
         "title": "I Built a Ruby Compiler",
         "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-        "description": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 89 # Comments: 54",
+        "description": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 133 # Comments: 82",
         "source": "HackerNews",
         "published": "2026-12-25T20:05:39+00:00"
       },
@@ -99,62 +162,6 @@
         "description": "Windows kabuğundaki yeni bellek iyileştirmeleri önce Insider üyelerine geliyor. Arama ve Widget'ların ortak web motoruna geçmesi de planda.",
         "source": "ShiftDelete",
         "published": "2026-12-25T20:03:12+03:00"
-      },
-      {
-        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-        "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-        "description": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 188 # Comments: 117",
-        "source": "HackerNews",
-        "published": "2026-12-25T19:58:31+00:00"
-      },
-      {
-        "title": "Ask HN: What fiction books have you been reading in 2026?",
-        "link": "https://news.ycombinator.com/item?id=51053147",
-        "description": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or...",
-        "source": "HackerNews",
-        "published": "2026-12-25T19:53:20+00:00"
-      },
-      {
-        "title": "Hy4.1 Flash",
-        "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-        "description": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 105 # Comments: 15",
-        "source": "HackerNews",
-        "published": "2026-12-25T19:50:33+00:00"
-      },
-      {
-        "title": "HyperOS 4.1 Beta çıktı: İşte 3 yeni özellik",
-        "link": "https://shiftdelete.net/hyperos-4-1-beta-yeni-ozellikler",
-        "description": "Xiaomi'nin yeni beta sürümü şimdilik yalnızca Çin'de, Xiaomi 18 serisi ve REDMI K100 serisi dahil 10 cihazda. Türkiye takvimi henüz belli değil.",
-        "source": "ShiftDelete",
-        "published": "2026-12-25T19:46:12+03:00"
-      },
-      {
-        "title": "DEATHLOOP Epic Games'te ücretsiz oldu",
-        "link": "https://shiftdelete.net/deathloop-epic-games-ucretsiz",
-        "description": "Dishonored'ın yapımcısından zaman döngüsü temalı nişancı oyunu DEATHLOOP, Epic Games Store'da 24 saatliğine ücretsiz. Teklif yarın 19:00'da sona eriyor.",
-        "source": "ShiftDelete",
-        "published": "2026-12-25T19:42:30+03:00"
-      },
-      {
-        "title": "Findeks ücretsiz kredi notunda son gün 29 Aralık",
-        "link": "https://shiftdelete.net/findeks-ucretsiz-kredi-notu-son-gun-29-aralik",
-        "description": "Salı günlerine özel kampanya 31 Aralık'ta bitiyor. Bireysel üyeler kredi notlarını ayda en fazla 2 kez, Findeks Mobil ya da i-Şube üzerinden 0 TL'ye alabiliyor.",
-        "source": "ShiftDelete",
-        "published": "2026-12-25T19:29:22+03:00"
-      },
-      {
-        "title": "iPhone 20 ince tasarımla Air'ın yerini alabilir",
-        "link": "https://shiftdelete.net/iphone-20-ince-tasarim-air-yerini-alabilir",
-        "description": "Weibo'daki anonim bir sızdırıcıya göre standart iPhone 20 daha ince ve hafif olacak, MagSafe de çift halkaya geçecek. Kaynağın geçmişi zayıf ve önceki iddiasıyla çelişiyor.",
-        "source": "ShiftDelete",
-        "published": "2026-12-25T19:09:59+03:00"
-      },
-      {
-        "title": "Geniş katlanabilir Honor yakında gelebilir",
-        "link": "https://shiftdelete.net/honor-genis-katlanabilir-subat-kamera-tasarimi",
-        "description": "Sızıntıya göre telefon Magic 8 Pro Air'ın yatay kamera düzenini kullanabilir. Cihazda 7,6 inç ana ekran, 7.000 mAh pil ve kırışıksız ekran için yeni bir menteşe olabilir.",
-        "source": "ShiftDelete",
-        "published": "2026-12-25T18:46:48+03:00"
       },
       {
         "title": "Microsoft Doğruladı: Windows 11'de SSD Performansı Artacak",
@@ -225,13 +232,6 @@
         "description": "Samsung Galaxy S27, S27+, S27 Pro ve S27 Ultra modellerinin tüm sızdırılan teknik özellikleri ve işlemci detayları ortaya çıktı.",
         "source": "Webtekno",
         "published": "2026-12-25T15:01:40+03:00"
-      },
-      {
-        "title": "Jensen Huang and the dark side of the founder myth",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-        "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back...",
-        "source": "The Verge",
-        "published": "2026-12-25T08:19:01-05:00"
       },
       {
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -355,11 +355,53 @@
     ],
     "dunya": [
       {
-        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
         "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+        "description": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
         "source": "BBC News",
-        "published": "2026-12-26T01:15:47+00:00"
+        "published": "2026-12-26T07:32:20+00:00"
+      },
+      {
+        "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+        "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+        "description": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate...",
+        "source": "The Guardian",
+        "published": "2026-12-26T07:27:33+00:00"
+      },
+      {
+        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+        "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+        "description": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday,...",
+        "source": "The Guardian",
+        "published": "2026-12-26T07:15:27+00:00"
+      },
+      {
+        "title": "Unlicensed betting sponsors to be banned from Premier League",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+        "description": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+        "source": "BBC News",
+        "published": "2026-12-26T06:07:10+00:00"
+      },
+      {
+        "title": "At least 14 die in retirement home fire in Brazil",
+        "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+        "description": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina...",
+        "source": "The Guardian",
+        "published": "2026-12-26T05:27:33+00:00"
+      },
+      {
+        "title": "Japan's defence minister admits communication failures in soldier's death",
+        "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+        "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+        "source": "BBC News",
+        "published": "2026-12-26T05:10:00+00:00"
+      },
+      {
+        "title": "Rescuers search for survivors after deadly Ecuador landslides",
+        "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+        "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+        "source": "BBC News",
+        "published": "2026-12-26T03:50:18+00:00"
       },
       {
         "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
@@ -390,11 +432,11 @@
         "published": "2026-12-26T00:00:17+00:00"
       },
       {
-        "title": "Strictly Come Dancing crowns its Christmas champions",
-        "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
-        "description": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+        "title": "Bruce Willis' wife calls for US dementia registry",
+        "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+        "description": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
         "source": "BBC News",
-        "published": "2026-12-25T18:38:38+00:00"
+        "published": "2026-12-25T21:01:04+00:00"
       },
       {
         "title": "Harry Potter fans and critics give their verdicts on new TV show",
@@ -409,27 +451,6 @@
         "description": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
         "source": "NPR",
         "published": "2026-12-25T17:23:20-05:00"
-      },
-      {
-        "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-        "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
-        "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
-        "source": "BBC News",
-        "published": "2026-12-25T15:33:54+00:00"
-      },
-      {
-        "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-        "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
-        "description": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
-        "source": "BBC News",
-        "published": "2026-12-25T15:19:36+00:00"
-      },
-      {
-        "title": "Watch: The King's Christmas message in full",
-        "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
-        "description": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
-        "source": "BBC News",
-        "published": "2026-12-25T15:10:04+00:00"
       },
       {
         "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
@@ -523,20 +544,6 @@
         "published": "2026-12-23T18:40:47+00:00"
       },
       {
-        "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-        "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-        "description": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the...",
-        "source": "The Guardian",
-        "published": "2026-12-23T15:37:13+00:00"
-      },
-      {
-        "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-        "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-        "description": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump...",
-        "source": "The Guardian",
-        "published": "2026-12-23T13:35:13+00:00"
-      },
-      {
         "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
         "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
         "description": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has...",
@@ -556,50 +563,148 @@
         "description": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering...",
         "source": "The Guardian",
         "published": "2026-12-22T05:00:56+00:00"
-      },
-      {
-        "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-        "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-        "description": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab...",
-        "source": "The Guardian",
-        "published": "2026-12-21T16:37:32+00:00"
       }
     ],
     "turkiye": [
       {
-        "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 26 Aralık 2026",
-        "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-26-aralik-2026-1757259",
-        "description": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 26 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?...",
+        "title": "Şartları taşıyan tapu sahiplerinin arazisini alıp yerine hazine arazisi verecekler",
+        "link": "https://www.sozcu.com.tr/sartlari-tasiyan-tapu-sahiplerinin-arazisini-alip-yerine-hazine-arazisi-verecekler-p393802",
+        "description": "Şartları taşıyan tapu sahiplerinin arazisini alıp yerine hazine arazisi verecekler",
+        "source": "Sözcü",
+        "published": "2026-12-26T10:44:49+03:00"
+      },
+      {
+        "title": "Faciada acı bilanço ağırlaşıyor: Hayatını kaybedenlerin sayısı 5'e yükseldi",
+        "link": "https://www.sozcu.com.tr/faciada-aci-bilanco-agirlasiyor-hayatini-kaybedenlerin-sayisi-5-e-yukseldi-p393801",
+        "description": "Faciada acı bilanço ağırlaşıyor: Hayatını kaybedenlerin sayısı 5'e yükseldi",
+        "source": "Sözcü",
+        "published": "2026-12-26T10:33:17+03:00"
+      },
+      {
+        "title": "Tek bir el hareketiyle hayatı kurtuldu",
+        "link": "https://www.sozcu.com.tr/tek-bir-el-hareketiyle-hayati-kurtuldu-p393799",
+        "description": "Tek bir el hareketiyle hayatı kurtuldu",
+        "source": "Sözcü",
+        "published": "2026-12-26T10:29:27+03:00"
+      },
+      {
+        "title": "Galatasaray'a Batrakov'dan sonra bir Rus yıldız daha: Tarihe geçecek transfer",
+        "link": "https://www.sozcu.com.tr/galatasaray-a-batrakov-dan-sonra-bir-rus-yildiz-daha-tarihe-gececek-transfer-p393800",
+        "description": "Galatasaray'a Batrakov'dan sonra bir Rus yıldız daha: Tarihe geçecek transfer",
+        "source": "Sözcü",
+        "published": "2026-12-26T10:28:56+03:00"
+      },
+      {
+        "title": "Bartın'daki maden ocağı patlamasından bir acı haber daha",
+        "link": "https://www.ntv.com.tr/turkiye/bartindaki-maden-ocagi-patlamasindan-bir-aci-haber-daha-1757305",
+        "description": "Bartın'da 7 Aralık günü bir maden ocağında meydana gelen patlamada yaralanan işçilerden Hamza Derin de tedavi gördüğü hastanede yaşamını yitirdi.",
         "source": "NTV",
-        "published": "2026-12-26T04:00:00+03:00"
+        "published": "2026-12-26T10:24:00+03:00"
       },
       {
-        "title": "Hürmüz'de sıcak saatler: 4 tankerde patlama",
-        "link": "https://www.sozcu.com.tr/hurmuz-de-sicak-saatler-4-tankerde-patlama-p393747",
-        "description": "Hürmüz'de sıcak saatler: 4 tankerde patlama",
+        "title": "İstanbul'da yılbaşından önce hava değişiyor: AKOM son raporu açıkladı",
+        "link": "https://www.sozcu.com.tr/istanbul-da-yilbasindan-once-hava-degisiyor-akom-son-raporu-acikladi-p393798",
+        "description": "İstanbul'da yılbaşından önce hava değişiyor: AKOM son raporu açıkladı",
         "source": "Sözcü",
-        "published": "2026-12-26T03:57:22+03:00"
+        "published": "2026-12-26T10:23:40+03:00"
       },
       {
-        "title": "Bu kez difteri hortladı: 118 kişi hayatını kaybetti",
-        "link": "https://www.sozcu.com.tr/bu-kez-difteri-hortladi-118-kisi-hayatini-kaybetti-p393751",
-        "description": "Bu kez difteri hortladı: 118 kişi hayatını kaybetti",
+        "title": "Otomotiv devi seri üretim fabrikasını kapatıyor: 12 milyon araç üretmişti",
+        "link": "https://www.sozcu.com.tr/otomotiv-devi-seri-uretim-fabrikasini-kapatiyor-12-milyon-arac-uretmisti-p393797",
+        "description": "Otomotiv devi seri üretim fabrikasını kapatıyor: 12 milyon araç üretmişti",
         "source": "Sözcü",
-        "published": "2026-12-26T02:40:35+03:00"
+        "published": "2026-12-26T10:12:44+03:00"
       },
       {
-        "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi",
-        "link": "https://www.sozcu.com.tr/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-getirildi-p393749",
-        "description": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi",
+        "title": "Spor tarihine geçen an: Baba-oğul rakip oldular",
+        "link": "https://www.sozcu.com.tr/spor-tarihine-gecen-an-baba-ogul-rakip-oldular-p393796",
+        "description": "Spor tarihine geçen an: Baba-oğul rakip oldular",
         "source": "Sözcü",
-        "published": "2026-12-26T01:38:15+03:00"
+        "published": "2026-12-26T10:06:27+03:00"
       },
       {
-        "title": "AK Partili Nazım Elmas trafik kazası geçirdi",
-        "link": "https://www.sozcu.com.tr/ak-partili-nazim-elmas-trafik-kazasi-gecirdi-p393748",
-        "description": "AK Partili Nazım Elmas trafik kazası geçirdi",
+        "title": "Tüm peron dehşetle izledi: Anne ve çocuğa art arda iki tren çarptı",
+        "link": "https://www.sozcu.com.tr/fransa-da-gizemli-olay-anne-ve-cocuga-art-arda-iki-tren-carpti-p393795",
+        "description": "Tüm peron dehşetle izledi: Anne ve çocuğa art arda iki tren çarptı",
         "source": "Sözcü",
-        "published": "2026-12-26T01:29:10+03:00"
+        "published": "2026-12-26T10:05:16+03:00"
+      },
+      {
+        "title": "Yıllardır kira alamadığı villasına girdi, gördüklerine inanamadı: Lüks villaya ne oldu?",
+        "link": "https://www.sozcu.com.tr/yillardir-kira-alamadigi-villasina-girdi-gorduklerine-inanamadi-burasi-ev-degil-savas-alani-p393794",
+        "description": "Yıllardır kira alamadığı villasına girdi, gördüklerine inanamadı: Lüks villaya ne oldu?",
+        "source": "Sözcü",
+        "published": "2026-12-26T10:04:12+03:00"
+      },
+      {
+        "title": "Türkiye'deki 186 üniversiteden mezun olanlar 6 ay dolmadan iş buluyor",
+        "link": "https://www.sozcu.com.tr/turkiye-deki-186-universiteden-mezun-olanlar-6-ay-dolmadan-is-buluyor-p393793",
+        "description": "Türkiye'deki 186 üniversiteden mezun olanlar 6 ay dolmadan iş buluyor",
+        "source": "Sözcü",
+        "published": "2026-12-26T09:59:32+03:00"
+      },
+      {
+        "title": "Cumhurbaşkanı Erdoğan İzmir'de konuşacak: Gündeminde hangi projeler var?",
+        "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmirde-konusacak-gundeminde-hangi-projeler-var-1757298",
+        "description": "Cumhurbaşkanı Recep Tayyip Erdoğan, bugün İzmir'i ziyaret edecek. Konak Meydanı'nda vatandaşlara hitap etmesi beklenen Erdoğan, toplu açılış törenine de katılacak.",
+        "source": "NTV",
+        "published": "2026-12-26T09:54:55+03:00"
+      },
+      {
+        "title": "Ece Naz bu fotoğraftan dakikalar sonra ölmüş. Silah doğrultup fotoğrafını çekmişler",
+        "link": "https://www.ntv.com.tr/turkiye/galeri-ece-naz-bu-fotograftan-dakikalar-sonra-olmus-silah-dogrultup-fotografini-cekmisler-1757289",
+        "description": "Kocaeli'de misafirliğe gittiği evde öldürülen 18 yaşındaki Ece Naz Macit'in yeni bir fotoğrafı ortaya çıktı. Katil zanlılarının Ece Naz'a olay gecesi silah doğrulttuğu fotoğraf ile belgelendi.",
+        "source": "NTV",
+        "published": "2026-12-26T09:50:48+03:00"
+      },
+      {
+        "title": "Tahminler şekilleniyor. Yılbaşında kar yağacak mı, hava nasıl olacak?",
+        "link": "https://www.ntv.com.tr/turkiye/galeri-tahminler-sekilleniyor-yilbasinda-kar-yagacak-mi-hava-nasil-olacak-1757284",
+        "description": "Yurt genelinde Balkanlardan gelen soğuk hava dalgasıyla birlikte sıcaklık sert düşüyor. Yılbaşında kar yağışı olup olmayacağı merak ediliyor. İşte yılbaşında beklenen hava durumu...",
+        "source": "NTV",
+        "published": "2026-12-26T09:48:51+03:00"
+      },
+      {
+        "title": "Terörle mücadele kapsamında bazı kişilerin mal varlıkları donduruldu",
+        "link": "https://www.ntv.com.tr/turkiye/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-donduruldu-1757297",
+        "description": "Hazine ve Maliye Bakanlığı, terörle mücadele kapsamında bazı kişilerin malvarlıklarının dondurulmasına karar verdi.",
+        "source": "NTV",
+        "published": "2026-12-26T09:38:16+03:00"
+      },
+      {
+        "title": "İstanbul'da Mahmutbey yolu gece yarısı kapanacak",
+        "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-mahmutbey-yolu-gece-yarisi-kapanacak-1757281",
+        "description": "İstanbul'da O-3 Karayolu'nda devam eden çalışmalar nedeniyle karayolunun Mahmutbey yönü gece yarısı 00.00'da trafiğe kapatılacak.",
+        "source": "NTV",
+        "published": "2026-12-26T09:32:48+03:00"
+      },
+      {
+        "title": "BEDAŞ ilçe ilçe duyurdu: İstanbul'un 18 ilçesinde onlarca sokakta elektrik kesintisi",
+        "link": "https://www.ntv.com.tr/turkiye/galeri-bedas-ilce-ilce-duyurdu-istanbulun-18-ilcesinde-onlarca-sokakta-elektrik-kesintisi-1757277",
+        "description": "İstanbul'un Avrupa Yakası'ndaki 18 ilçesinde birçok sokakta bugün elektrik kesintisi yapılacak. BEDAŞ'ın açıklamasına göre bazı noktalarda elektrik kesintisi süresi 8 saati bulacak.",
+        "source": "NTV",
+        "published": "2026-12-26T08:09:44+03:00"
+      },
+      {
+        "title": "Çekici yolda otomobili düşürdü, farkına bile varmadı",
+        "link": "https://www.ntv.com.tr/turkiye/cekici-yolda-otomobili-dusurdu-farkina-bile-varmadi-1757267",
+        "description": "Bolu’da seyir halindeki oto kurtarıcının üzerindeki otomobil yola düştü. Kurtarıcının sürücüsü olayı fark etmeyip yoluna devam etti.",
+        "source": "NTV",
+        "published": "2026-12-26T04:30:56+03:00"
+      },
+      {
+        "title": "ABD ile Küba arasında gerilim neden yüksek?",
+        "link": "https://www.bbc.com/turkce/articles/cklyy480g38qo?at_medium=RSS&at_campaign=rss",
+        "description": "ABD Başkanı Donald Trump'ın Küba'ya yönelik askeri müdahale tehditleri ve Amerikan ordusunun ada yakınlarında düzenlediği tatbikatlar, iki ülke arasındaki gerilimi tırmandırıyor",
+        "source": "BBC Turkish",
+        "published": "2026-12-26T02:00:13+00:00"
+      },
+      {
+        "title": "Lordlar Kamarası: İngiltere hükümetinin kaldırmak istediği 700 yıllık kurumun kökenleri",
+        "link": "https://www.bbc.com/turkce/articles/cqjddnkd4245o?at_medium=RSS&at_campaign=rss",
+        "description": "Bir devrimden sağ çıktı, üyeliği miras yoluyla devralan aristokratların ayrılışına tanıklık etti. Şimdi ise demokrasilerde yasaları kimin yapması gerektiği sorusu, Lordlar Kamarası'nı bir kez daha zorluyor.",
+        "source": "BBC Turkish",
+        "published": "2026-12-26T01:33:52+00:00"
       },
       {
         "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
@@ -609,13 +714,6 @@
         "published": "2026-12-26T01:08:58+03:00"
       },
       {
-        "title": "Fenerbahçe Tarfin Başantrenörü Ahmet Çakı'dan Galatasaray sözleri",
-        "link": "https://www.sozcu.com.tr/fenerbahce-tarfin-basantrenoru-ahmet-caki-dan-galatasaray-sozleri-p393746",
-        "description": "Fenerbahçe Tarfin Başantrenörü Ahmet Çakı'dan Galatasaray sözleri",
-        "source": "Sözcü",
-        "published": "2026-12-26T00:56:55+03:00"
-      },
-      {
         "title": "İBB'de 'kripto para soruşturması' kapsamında 14 kişi tutuklandı",
         "link": "https://www.bbc.com/turkce/articles/ckedqp1136jwo?at_medium=RSS&at_campaign=rss",
         "description": "İstanbul Büyükşehir Belediyesi'nde suç gelirlerinin kripto para aracılığıyla yurt dışına aktarıldığı iddialarıyla ilgili soruşturma kapsamında gözaltına alınan şüphelilerden 14'ü tutuklandı",
@@ -623,39 +721,11 @@
         "published": "2026-12-26T00:50:13+00:00"
       },
       {
-        "title": "Yalancı bahar bitti, hazırlıklı olun! Meteoroloji 12 İli peş peşe uyardı: Sağanak ve kar geliyor!",
-        "link": "https://www.sozcu.com.tr/yalanci-bahar-bitti-hazirlikli-olun-meteoroloji-12-ili-pes-pese-uyardi-saganak-ve-kar-geliyor-p393743",
-        "description": "Yalancı bahar bitti, hazırlıklı olun! Meteoroloji 12 İli peş peşe uyardı: Sağanak ve kar geliyor!",
-        "source": "Sözcü",
-        "published": "2026-12-26T00:49:23+03:00"
-      },
-      {
         "title": "Bilirkişi ve tanık ücret tarifeleri yenilendi",
         "link": "https://www.ntv.com.tr/turkiye/bilirkisi-ve-tanik-ucret-tarifeleri-yenilendi-1757261",
         "description": "Adalet Bakanlığı, 2027 yılında uygulanacak bilirkişilik ve tanıklık asgari ücret tarifelerini belirledi.",
         "source": "NTV",
         "published": "2026-12-26T00:43:16+03:00"
-      },
-      {
-        "title": "Üç mahalleye acil uyarı. Barajda doluluk yüzde 90'a ulaştı, su salınımı başladı",
-        "link": "https://www.ntv.com.tr/turkiye/uc-mahalleye-acil-uyari-barajda-doluluk-yuzde-90a-ulasti-su-salinimi-basladi-1757262",
-        "description": "Bursa'da Babasultan Barajı'ndan kontrollü su salınımına başladı. Üç mahalle için acil uyarı yapıldı.",
-        "source": "NTV",
-        "published": "2026-12-26T00:37:59+03:00"
-      },
-      {
-        "title": "15 yıllık kayıp dosyasında 4 tutuklama",
-        "link": "https://www.sozcu.com.tr/15-yillik-kayip-dosyasinda-4-tutuklama-p393744",
-        "description": "15 yıllık kayıp dosyasında 4 tutuklama",
-        "source": "Sözcü",
-        "published": "2026-12-26T00:37:31+03:00"
-      },
-      {
-        "title": "Dünya yıldızı Galatasaray forması giydi! Sarı-kırmızılı taraftarı heyecanlandıran görüntüler",
-        "link": "https://www.sozcu.com.tr/dunya-yildizi-galatasaray-formasi-giydi-sari-kirmizili-taraftari-heyecanlandiran-goruntuler-p393742",
-        "description": "Dünya yıldızı Galatasaray forması giydi! Sarı-kırmızılı taraftarı heyecanlandıran görüntüler",
-        "source": "Sözcü",
-        "published": "2026-12-26T00:28:51+03:00"
       },
       {
         "title": "Harry Potter'daki Felsefe Taşı'nın gerçek hikayesini anlatan altı şaşırtıcı bilgi",
@@ -670,62 +740,6 @@
         "description": "BBC editörleri, Namibya çöllerinde yas tutan bir filden İskoçya'nın karanlık sularında ışıldayan köpekbalıklarına uzanan 2026'nın en çarpıcı 12 doğa fotoğrafını seçti",
         "source": "BBC Turkish",
         "published": "2026-12-26T00:04:34+00:00"
-      },
-      {
-        "title": "Salgın erken başladı: Türkiye'de vakalar %28'e fırladı: Bu belirtiler varsa hemen acile gidin!",
-        "link": "https://www.sozcu.com.tr/salgin-erken-basladi-turkiye-de-vakalar-28-e-firladi-bu-belirtiler-varsa-hemen-acile-gidin-p393741",
-        "description": "Salgın erken başladı: Türkiye'de vakalar %28'e fırladı: Bu belirtiler varsa hemen acile gidin!",
-        "source": "Sözcü",
-        "published": "2026-12-25T23:58:56+03:00"
-      },
-      {
-        "title": "Acun Ilıcalı’nın yıldızından Fenerbahçe itirafı! Transfer için mesajlar yağdı",
-        "link": "https://www.sozcu.com.tr/acun-ilicali-nin-yildizindan-fenerbahce-itirafi-transfer-icin-mesajlar-yagdi-p393740",
-        "description": "Acun Ilıcalı’nın yıldızından Fenerbahçe itirafı! Transfer için mesajlar yağdı",
-        "source": "Sözcü",
-        "published": "2026-12-25T23:53:25+03:00"
-      },
-      {
-        "title": "Şehit Eren Bülbül ve annesine hakaret eden kişi tutuklandı",
-        "link": "https://www.ntv.com.tr/turkiye/sehit-eren-bulbul-ve-annesine-hakaret-eden-kisi-tutuklandi-1757255",
-        "description": "Şehit Eren Bülbül ile annesi hakkında sosyal medyada hakaret içerikli paylaşım yapan kişi, İstanbul'da yakalanarak tutuklandı.",
-        "source": "NTV",
-        "published": "2026-12-25T23:33:39+03:00"
-      },
-      {
-        "title": "Mersin'de soba faciası: Aynı aileden 4 kişi hayatını kaybetti",
-        "link": "https://www.ntv.com.tr/turkiye/mersinde-soba-faciasi-ayni-aileden-4-kisi-hayatini-kaybetti-1757249",
-        "description": "Mersin'in Çamlıyayla ilçesinde bugün kendilerinden haber alınamayan baba, anne ve iki oğulları kömür sobasından sızan karbonmonoksit gazından zehirlenmiş halde evlerinde ölü olarak bulundu.",
-        "source": "NTV",
-        "published": "2026-12-25T23:32:43+03:00"
-      },
-      {
-        "title": "Alihan Kuriş örgütüne operasyon. 14 şüpheli tutuklandı",
-        "link": "https://www.ntv.com.tr/turkiye/alihan-kuris-orgutune-operasyon-14-supheli-tutuklandi-1757253",
-        "description": "Alihan Kuriş suç örgütüne yönelik operasyonda gözaltına alınan 26 şüpheliden 14'ü tutuklandı.",
-        "source": "NTV",
-        "published": "2026-12-25T23:14:53+03:00"
-      },
-      {
-        "title": "KAAN'ın uçuşundan yeni görüntüler",
-        "link": "https://www.ntv.com.tr/turkiye/galeri-kaanin-yeni-ucusundan-yeni-goruntuler-1757252",
-        "description": "Milli muharip uçak KAAN'ın seri üretime esas teşkil edecek ilk prototipinin ilk uçuşu ona eşlik eden insansız hava aracı AKSUNGUR ve F-16'dan görüntülendi.",
-        "source": "NTV",
-        "published": "2026-12-25T22:36:56+03:00"
-      },
-      {
-        "title": "KAAN'ın yeni uçuşundaki özel anlar videoya yansıdı",
-        "link": "https://www.ntv.com.tr/turkiye/video-kaanin-yeni-ucusundaki-ozel-anlar-videoya-yansidi-1757251",
-        "description": "Milli muharip uçak KAAN'ın seri üretime esas teşkil edecek ilk prototipinin ilk uçuşu ona eşlik eden insansız hava aracı AKSUNGUR ve F-16'dan görüntülendi.",
-        "source": "NTV",
-        "published": "2026-12-25T22:01:30+03:00"
-      },
-      {
-        "title": "Okulda camdan düşen öğrenci hayatını kaybetti",
-        "link": "https://www.ntv.com.tr/turkiye/okulda-camdan-dusen-ogrenci-hayatini-kaybetti-1757250",
-        "description": "Esenyurt'ta bir okulun 3. katındadaki camdan düşen 16 yaşındaki öğrenci yaşamını yitirdi.",
-        "source": "NTV",
-        "published": "2026-12-25T21:47:00+03:00"
       },
       {
         "title": "Rusya ile Ukrayna arasında Noel ateşkesi sürüyor",
@@ -749,25 +763,11 @@
         "published": "2026-12-25T15:52:37+00:00"
       },
       {
-        "title": "Lordlar Kamarası: İngiltere hükümetinin kaldırmak istediği 700 yıllık kurumun kökenleri",
-        "link": "https://www.bbc.com/turkce/articles/cqjddnkd4245o?at_medium=RSS&at_campaign=rss",
-        "description": "Bir devrimden sağ çıktı, üyeliği miras yoluyla devralan aristokratların ayrılışına tanıklık etti. Şimdi ise demokrasilerde yasaları kimin yapması gerektiği sorusu, Lordlar Kamarası'nı bir kez daha zorluyor.",
-        "source": "BBC Turkish",
-        "published": "2026-12-25T14:37:09+00:00"
-      },
-      {
         "title": "Özgür Özel ziyareti sonrasında Mansur Yavaş: 'Parti değişikliği söz konusu değil'",
         "link": "https://www.bbc.com/turkce/articles/cqm22e840pdxo?at_medium=RSS&at_campaign=rss",
         "description": "Ankara Büyükşehir Belediye Başkanı Mansur Yavaş, kendisi gibi CHP'den istifa ederek yoluna bağımsız devam eden beş ilçe belediye başkanıyla birlikte Yeni Parti Genel Merkezi'nde Genel Başkan Özgür Özel'i ziyaret etti. Yavaş, görüşme sonrasında...",
         "source": "BBC Turkish",
         "published": "2026-12-25T13:37:35+00:00"
-      },
-      {
-        "title": "Brezilya futbol takımının 71 ölümle sonuçlanan uçak kazasından 6 kişi nasıl sağ çıktı?",
-        "link": "https://www.bbc.com/turkce/articles/c9n77mem24m1o?at_medium=RSS&at_campaign=rss",
-        "description": "Arjantinli bir gazeteci, Chapecoense takımını taşıyan uçağın düşüşünü ve altı kişinin hayatta kalmasını mümkün kılan koşulları 10 yıl boyunca araştırdı.",
-        "source": "BBC Turkish",
-        "published": "2026-12-25T06:39:54+00:00"
       },
       {
         "title": "Reuters: Türkiye S-400'leri Endonezya'ya transfer ediyor",
@@ -784,9 +784,9 @@
     "eur_usd": 0.9346
   },
   "weather": {
-    "condition": "Kapalı",
-    "temp": "+12°C",
-    "wind": "↗14km/h",
-    "humidity": "90%"
+    "condition": "Smoky haze",
+    "temp": "+47°F",
+    "wind": "←2mph",
+    "humidity": "33%"
   }
 }
