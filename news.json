@@ -1,13 +1,55 @@
 {
-  "updated_at": "2026-12-25T21:26:40.762445+00:00",
+  "updated_at": "2026-12-26T01:29:51.448700+00:00",
   "categories": {
     "teknoloji": [
+      {
+        "title": "Bash is the only tool a coding agent needs",
+        "link": "https://ytimesy.com/blog/bash-only",
+        "description": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 10 # Comments: 9",
+        "source": "HackerNews",
+        "published": "2026-12-26T00:25:10+00:00"
+      },
+      {
+        "title": "Hardening Neural Networks for Space",
+        "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+        "description": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 4 # Comments: 0",
+        "source": "HackerNews",
+        "published": "2026-12-26T00:19:57+00:00"
+      },
+      {
+        "title": "A look back at the European unicorns of 2026",
+        "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+        "description": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+        "source": "TechCrunch",
+        "published": "2026-12-25T23:45:00+00:00"
+      },
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "source": "TechCrunch",
+        "published": "2026-12-25T23:25:29+00:00"
+      },
+      {
+        "title": "Evil Attractor States in LLMs",
+        "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "description": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 25 # Comments: 4",
+        "source": "HackerNews",
+        "published": "2026-12-25T23:17:07+00:00"
+      },
       {
         "title": "Yazılı Pusulası denemeyi yapay zekayla puanlıyor",
         "link": "https://shiftdelete.net/yazili-pusulasi-denemeyi-yapay-zekayla-puanliyor",
         "description": "Öğrenci kağıtta çözdüğü denemenin fotoğrafını gönderiyor, Bilge adlı yapay zeka öğretmen her soruya ayrı puan veriyor. Uygulama ücretsiz, değerlendirme özelliği ise Premium abonelikte.",
         "source": "ShiftDelete",
         "published": "2026-12-25T22:46:49+03:00"
+      },
+      {
+        "title": "150 Years of the Telephone",
+        "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+        "description": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 44 # Comments: 11",
+        "source": "HackerNews",
+        "published": "2026-12-25T22:34:07+00:00"
       },
       {
         "title": "Claude şifre kaydetme özelliği beta olarak geldi",
@@ -26,7 +68,7 @@
       {
         "title": "Recreation of the EIM-1 wedding alignment incident",
         "link": "https://heartofthelake.art/",
-        "description": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 5 # Comments: 0",
+        "description": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 39 # Comments: 34",
         "source": "HackerNews",
         "published": "2026-12-25T20:44:57+00:00"
       },
@@ -40,14 +82,14 @@
       {
         "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
         "link": "https://github.com/daedlock/hyperbox",
-        "description": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 9 # Comments: 0",
+        "description": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 108 # Comments: 49",
         "source": "HackerNews",
         "published": "2026-12-25T20:26:59+00:00"
       },
       {
         "title": "I Built a Ruby Compiler",
         "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-        "description": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 41 # Comments: 33",
+        "description": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 89 # Comments: 54",
         "source": "HackerNews",
         "published": "2026-12-25T20:05:39+00:00"
       },
@@ -59,9 +101,23 @@
         "published": "2026-12-25T20:03:12+03:00"
       },
       {
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "description": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 188 # Comments: 117",
+        "source": "HackerNews",
+        "published": "2026-12-25T19:58:31+00:00"
+      },
+      {
+        "title": "Ask HN: What fiction books have you been reading in 2026?",
+        "link": "https://news.ycombinator.com/item?id=51053147",
+        "description": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or...",
+        "source": "HackerNews",
+        "published": "2026-12-25T19:53:20+00:00"
+      },
+      {
         "title": "Hy4.1 Flash",
         "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-        "description": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 42 # Comments: 5",
+        "description": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 105 # Comments: 15",
         "source": "HackerNews",
         "published": "2026-12-25T19:50:33+00:00"
       },
@@ -87,13 +143,6 @@
         "published": "2026-12-25T19:29:22+03:00"
       },
       {
-        "title": "Jev 1.16",
-        "link": "https://typesafe.ai/blog/jev-1-16",
-        "description": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 87 # Comments: 47",
-        "source": "HackerNews",
-        "published": "2026-12-25T19:15:02+00:00"
-      },
-      {
         "title": "iPhone 20 ince tasarımla Air'ın yerini alabilir",
         "link": "https://shiftdelete.net/iphone-20-ince-tasarim-air-yerini-alabilir",
         "description": "Weibo'daki anonim bir sızdırıcıya göre standart iPhone 20 daha ince ve hafif olacak, MagSafe de çift halkaya geçecek. Kaynağın geçmişi zayıf ve önceki iddiasıyla çelişiyor.",
@@ -101,46 +150,11 @@
         "published": "2026-12-25T19:09:59+03:00"
       },
       {
-        "title": "Why does England have green belts?",
-        "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-        "description": "Article URL: https://worksinprogress.co/issue/why-does-england-have-green-belts/ Comments URL: https://news.ycombinator.com/item?id=51052555 Points: 6 # Comments: 0",
-        "source": "HackerNews",
-        "published": "2026-12-25T18:49:05+00:00"
-      },
-      {
         "title": "Geniş katlanabilir Honor yakında gelebilir",
         "link": "https://shiftdelete.net/honor-genis-katlanabilir-subat-kamera-tasarimi",
         "description": "Sızıntıya göre telefon Magic 8 Pro Air'ın yatay kamera düzenini kullanabilir. Cihazda 7,6 inç ana ekran, 7.000 mAh pil ve kırışıksız ekran için yeni bir menteşe olabilir.",
         "source": "ShiftDelete",
         "published": "2026-12-25T18:46:48+03:00"
-      },
-      {
-        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-        "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-        "description": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 36 # Comments: 0",
-        "source": "HackerNews",
-        "published": "2026-12-25T18:32:19+00:00"
-      },
-      {
-        "title": "Challenging projects every programmer should try (2019)",
-        "link": "https://austinhenley.com/blog/challengingprojects.html",
-        "description": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 64 # Comments: 23",
-        "source": "HackerNews",
-        "published": "2026-12-25T18:26:27+00:00"
-      },
-      {
-        "title": "LiveWhere: What is it like to live there?",
-        "link": "https://livewhere.ilias.in/",
-        "description": "Article URL: https://livewhere.ilias.in/ Comments URL: https://news.ycombinator.com/item?id=51052117 Points: 15 # Comments: 8",
-        "source": "HackerNews",
-        "published": "2026-12-25T18:06:58+00:00"
-      },
-      {
-        "title": "Freenet 1.0",
-        "link": "https://freenet.org/about/news/freenet-1-0/",
-        "description": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 351 # Comments: 111",
-        "source": "HackerNews",
-        "published": "2026-12-25T18:01:56+00:00"
       },
       {
         "title": "Microsoft Doğruladı: Windows 11'de SSD Performansı Artacak",
@@ -318,20 +332,6 @@
         "published": "2026-12-23T19:27:01+00:00"
       },
       {
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-        "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-        "source": "TechCrunch",
-        "published": "2026-12-23T18:51:10+00:00"
-      },
-      {
-        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-        "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-        "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-        "source": "TechCrunch",
-        "published": "2026-12-23T18:12:10+00:00"
-      },
-      {
         "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
         "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
         "description": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited...",
@@ -355,11 +355,39 @@
     ],
     "dunya": [
       {
-        "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
-        "link": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
-        "description": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
         "source": "BBC News",
-        "published": "2026-12-25T19:25:43+00:00"
+        "published": "2026-12-26T01:15:47+00:00"
+      },
+      {
+        "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+        "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
+        "description": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+        "source": "BBC News",
+        "published": "2026-12-26T00:07:34+00:00"
+      },
+      {
+        "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+        "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
+        "description": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+        "source": "BBC News",
+        "published": "2026-12-26T00:00:32+00:00"
+      },
+      {
+        "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+        "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
+        "description": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+        "source": "BBC News",
+        "published": "2026-12-26T00:00:29+00:00"
+      },
+      {
+        "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+        "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+        "description": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+        "source": "BBC News",
+        "published": "2026-12-26T00:00:17+00:00"
       },
       {
         "title": "Strictly Come Dancing crowns its Christmas champions",
@@ -374,6 +402,13 @@
         "description": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
         "source": "BBC News",
         "published": "2026-12-25T17:42:42+00:00"
+      },
+      {
+        "title": "Faith leaders warn AI personhood would harm society",
+        "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+        "description": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+        "source": "NPR",
+        "published": "2026-12-25T17:23:20-05:00"
       },
       {
         "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
@@ -397,13 +432,6 @@
         "published": "2026-12-25T15:10:04+00:00"
       },
       {
-        "title": "China warns of global economic chaos over US chip law",
-        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-        "source": "BBC News",
-        "published": "2026-12-25T14:01:20+00:00"
-      },
-      {
         "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
         "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
         "description": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
@@ -411,25 +439,11 @@
         "published": "2026-12-25T13:50:32-05:00"
       },
       {
-        "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-        "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-        "description": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-        "source": "BBC News",
-        "published": "2026-12-25T13:03:48+00:00"
-      },
-      {
         "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
         "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
         "description": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
         "source": "NPR",
         "published": "2026-12-25T12:33:44-05:00"
-      },
-      {
-        "title": "The 26 best sports photos of 2026 - and the stories behind them",
-        "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
-        "description": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-        "source": "BBC News",
-        "published": "2026-12-25T08:35:33+00:00"
       },
       {
         "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
@@ -479,20 +493,6 @@
         "description": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
         "source": "NPR",
         "published": "2026-12-25T04:46:32-05:00"
-      },
-      {
-        "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-        "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
-        "description": "How much attention did you pay to what happened in the world between January and March 2026?",
-        "source": "BBC News",
-        "published": "2026-12-25T01:25:04+00:00"
-      },
-      {
-        "title": "California encourages Colorado River states to follow its lead",
-        "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-        "description": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
-        "source": "NPR",
-        "published": "2026-12-25T00:01:00-05:00"
       },
       {
         "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
@@ -567,18 +567,109 @@
     ],
     "turkiye": [
       {
-        "title": "Dünya yıldızı Galatasaray forması giydi! Sarı-kırmızılı taraftarı heyecanlandıran görüntüler",
-        "link": "https://www.sozcu.com.tr/dunya-yildizi-galatasaray-formasi-giydi-sari-kirmizili-taraftari-heyecanlandiran-goruntuler-p393742",
-        "description": "Dünya yıldızı Galatasaray forması giydi! Sarı-kırmızılı taraftarı heyecanlandıran görüntüler",
-        "source": "Sözcü",
-        "published": "2026-12-26T00:22:15+03:00"
-      },
-      {
         "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 26 Aralık 2026",
         "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-26-aralik-2026-1757259",
         "description": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 26 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?...",
         "source": "NTV",
-        "published": "2026-12-26T00:00:00+03:00"
+        "published": "2026-12-26T04:00:00+03:00"
+      },
+      {
+        "title": "Hürmüz'de sıcak saatler: 4 tankerde patlama",
+        "link": "https://www.sozcu.com.tr/hurmuz-de-sicak-saatler-4-tankerde-patlama-p393747",
+        "description": "Hürmüz'de sıcak saatler: 4 tankerde patlama",
+        "source": "Sözcü",
+        "published": "2026-12-26T03:57:22+03:00"
+      },
+      {
+        "title": "Bu kez difteri hortladı: 118 kişi hayatını kaybetti",
+        "link": "https://www.sozcu.com.tr/bu-kez-difteri-hortladi-118-kisi-hayatini-kaybetti-p393751",
+        "description": "Bu kez difteri hortladı: 118 kişi hayatını kaybetti",
+        "source": "Sözcü",
+        "published": "2026-12-26T02:40:35+03:00"
+      },
+      {
+        "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi",
+        "link": "https://www.sozcu.com.tr/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-getirildi-p393749",
+        "description": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi",
+        "source": "Sözcü",
+        "published": "2026-12-26T01:38:15+03:00"
+      },
+      {
+        "title": "AK Partili Nazım Elmas trafik kazası geçirdi",
+        "link": "https://www.sozcu.com.tr/ak-partili-nazim-elmas-trafik-kazasi-gecirdi-p393748",
+        "description": "AK Partili Nazım Elmas trafik kazası geçirdi",
+        "source": "Sözcü",
+        "published": "2026-12-26T01:29:10+03:00"
+      },
+      {
+        "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+        "link": "https://www.ntv.com.tr/turkiye/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-1757263",
+        "description": "Resmi Gazete'de yayımlanan Cumhurbaşkanlığı atama kararıyla Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi.",
+        "source": "NTV",
+        "published": "2026-12-26T01:08:58+03:00"
+      },
+      {
+        "title": "Fenerbahçe Tarfin Başantrenörü Ahmet Çakı'dan Galatasaray sözleri",
+        "link": "https://www.sozcu.com.tr/fenerbahce-tarfin-basantrenoru-ahmet-caki-dan-galatasaray-sozleri-p393746",
+        "description": "Fenerbahçe Tarfin Başantrenörü Ahmet Çakı'dan Galatasaray sözleri",
+        "source": "Sözcü",
+        "published": "2026-12-26T00:56:55+03:00"
+      },
+      {
+        "title": "İBB'de 'kripto para soruşturması' kapsamında 14 kişi tutuklandı",
+        "link": "https://www.bbc.com/turkce/articles/ckedqp1136jwo?at_medium=RSS&at_campaign=rss",
+        "description": "İstanbul Büyükşehir Belediyesi'nde suç gelirlerinin kripto para aracılığıyla yurt dışına aktarıldığı iddialarıyla ilgili soruşturma kapsamında gözaltına alınan şüphelilerden 14'ü tutuklandı",
+        "source": "BBC Turkish",
+        "published": "2026-12-26T00:50:13+00:00"
+      },
+      {
+        "title": "Yalancı bahar bitti, hazırlıklı olun! Meteoroloji 12 İli peş peşe uyardı: Sağanak ve kar geliyor!",
+        "link": "https://www.sozcu.com.tr/yalanci-bahar-bitti-hazirlikli-olun-meteoroloji-12-ili-pes-pese-uyardi-saganak-ve-kar-geliyor-p393743",
+        "description": "Yalancı bahar bitti, hazırlıklı olun! Meteoroloji 12 İli peş peşe uyardı: Sağanak ve kar geliyor!",
+        "source": "Sözcü",
+        "published": "2026-12-26T00:49:23+03:00"
+      },
+      {
+        "title": "Bilirkişi ve tanık ücret tarifeleri yenilendi",
+        "link": "https://www.ntv.com.tr/turkiye/bilirkisi-ve-tanik-ucret-tarifeleri-yenilendi-1757261",
+        "description": "Adalet Bakanlığı, 2027 yılında uygulanacak bilirkişilik ve tanıklık asgari ücret tarifelerini belirledi.",
+        "source": "NTV",
+        "published": "2026-12-26T00:43:16+03:00"
+      },
+      {
+        "title": "Üç mahalleye acil uyarı. Barajda doluluk yüzde 90'a ulaştı, su salınımı başladı",
+        "link": "https://www.ntv.com.tr/turkiye/uc-mahalleye-acil-uyari-barajda-doluluk-yuzde-90a-ulasti-su-salinimi-basladi-1757262",
+        "description": "Bursa'da Babasultan Barajı'ndan kontrollü su salınımına başladı. Üç mahalle için acil uyarı yapıldı.",
+        "source": "NTV",
+        "published": "2026-12-26T00:37:59+03:00"
+      },
+      {
+        "title": "15 yıllık kayıp dosyasında 4 tutuklama",
+        "link": "https://www.sozcu.com.tr/15-yillik-kayip-dosyasinda-4-tutuklama-p393744",
+        "description": "15 yıllık kayıp dosyasında 4 tutuklama",
+        "source": "Sözcü",
+        "published": "2026-12-26T00:37:31+03:00"
+      },
+      {
+        "title": "Dünya yıldızı Galatasaray forması giydi! Sarı-kırmızılı taraftarı heyecanlandıran görüntüler",
+        "link": "https://www.sozcu.com.tr/dunya-yildizi-galatasaray-formasi-giydi-sari-kirmizili-taraftari-heyecanlandiran-goruntuler-p393742",
+        "description": "Dünya yıldızı Galatasaray forması giydi! Sarı-kırmızılı taraftarı heyecanlandıran görüntüler",
+        "source": "Sözcü",
+        "published": "2026-12-26T00:28:51+03:00"
+      },
+      {
+        "title": "Harry Potter'daki Felsefe Taşı'nın gerçek hikayesini anlatan altı şaşırtıcı bilgi",
+        "link": "https://www.bbc.com/turkce/articles/cmedd8njp755o?at_medium=RSS&at_campaign=rss",
+        "description": "Harry Potter'la geniş kitlelerin tanıdığı Felsefe Taşı'nı bulmak için 2 bin yıldır süren arayış, modern kimyanın temellerinin atılmasına ve fosforun keşfine öncülük etti",
+        "source": "BBC Turkish",
+        "published": "2026-12-26T00:05:11+00:00"
+      },
+      {
+        "title": "2026'nın en iyi doğa fotoğrafları",
+        "link": "https://www.bbc.com/turkce/articles/cq988l5zegkdo?at_medium=RSS&at_campaign=rss",
+        "description": "BBC editörleri, Namibya çöllerinde yas tutan bir filden İskoçya'nın karanlık sularında ışıldayan köpekbalıklarına uzanan 2026'nın en çarpıcı 12 doğa fotoğrafını seçti",
+        "source": "BBC Turkish",
+        "published": "2026-12-26T00:04:34+00:00"
       },
       {
         "title": "Salgın erken başladı: Türkiye'de vakalar %28'e fırladı: Bu belirtiler varsa hemen acile gidin!",
@@ -595,13 +686,6 @@
         "published": "2026-12-25T23:53:25+03:00"
       },
       {
-        "title": "Bağcılar metro istasyonunda korkutan yangın",
-        "link": "https://www.sozcu.com.tr/bagcilar-metro-istasyonunda-korkutan-yangin-p393739",
-        "description": "Bağcılar metro istasyonunda korkutan yangın",
-        "source": "Sözcü",
-        "published": "2026-12-25T23:42:37+03:00"
-      },
-      {
         "title": "Şehit Eren Bülbül ve annesine hakaret eden kişi tutuklandı",
         "link": "https://www.ntv.com.tr/turkiye/sehit-eren-bulbul-ve-annesine-hakaret-eden-kisi-tutuklandi-1757255",
         "description": "Şehit Eren Bülbül ile annesi hakkında sosyal medyada hakaret içerikli paylaşım yapan kişi, İstanbul'da yakalanarak tutuklandı.",
@@ -616,39 +700,11 @@
         "published": "2026-12-25T23:32:43+03:00"
       },
       {
-        "title": "Son dakika… Kuveyt’teki ABD’de üssüne saldırı",
-        "link": "https://www.sozcu.com.tr/son-dakika-kuveyt-teki-abd-de-ussune-saldiri-p393738",
-        "description": "Son dakika… Kuveyt’teki ABD’de üssüne saldırı",
-        "source": "Sözcü",
-        "published": "2026-12-25T23:27:37+03:00"
-      },
-      {
-        "title": "UEFA’dan skandal karar! Galatasaray’a Filistin soruşturması",
-        "link": "https://www.sozcu.com.tr/uefa-dan-skandal-karar-galatasaray-a-filistin-sorusturmasi-p393737",
-        "description": "UEFA’dan skandal karar! Galatasaray’a Filistin soruşturması",
-        "source": "Sözcü",
-        "published": "2026-12-25T23:15:25+03:00"
-      },
-      {
         "title": "Alihan Kuriş örgütüne operasyon. 14 şüpheli tutuklandı",
         "link": "https://www.ntv.com.tr/turkiye/alihan-kuris-orgutune-operasyon-14-supheli-tutuklandi-1757253",
         "description": "Alihan Kuriş suç örgütüne yönelik operasyonda gözaltına alınan 26 şüpheliden 14'ü tutuklandı.",
         "source": "NTV",
         "published": "2026-12-25T23:14:53+03:00"
-      },
-      {
-        "title": "Yemen ‘acil müdahale çağrısı’ yaptı",
-        "link": "https://www.sozcu.com.tr/yemen-acil-mudahale-cagrisi-yapti-p393735",
-        "description": "Yemen ‘acil müdahale çağrısı’ yaptı",
-        "source": "Sözcü",
-        "published": "2026-12-25T23:05:47+03:00"
-      },
-      {
-        "title": "Kupada finalin adı belli oldu: Galatasaray-Fenerbahçe",
-        "link": "https://www.sozcu.com.tr/kupada-finalin-adi-belli-oldu-galatasaray-fenerbahce-p393734",
-        "description": "Kupada finalin adı belli oldu: Galatasaray-Fenerbahçe",
-        "source": "Sözcü",
-        "published": "2026-12-25T22:51:23+03:00"
       },
       {
         "title": "KAAN'ın uçuşundan yeni görüntüler",
@@ -665,13 +721,6 @@
         "published": "2026-12-25T22:01:30+03:00"
       },
       {
-        "title": "Bahçeşehir Koleji sahasında Trabzonspor'u devirdi",
-        "link": "https://www.sozcu.com.tr/bahcesehir-koleji-sahasinda-trabzonspor-u-devirdi-p393732",
-        "description": "Bahçeşehir Koleji sahasında Trabzonspor'u devirdi",
-        "source": "Sözcü",
-        "published": "2026-12-25T21:49:32+03:00"
-      },
-      {
         "title": "Okulda camdan düşen öğrenci hayatını kaybetti",
         "link": "https://www.ntv.com.tr/turkiye/okulda-camdan-dusen-ogrenci-hayatini-kaybetti-1757250",
         "description": "Esenyurt'ta bir okulun 3. katındadaki camdan düşen 16 yaşındaki öğrenci yaşamını yitirdi.",
@@ -679,39 +728,11 @@
         "published": "2026-12-25T21:47:00+03:00"
       },
       {
-        "title": "ABD’den vatandaşlarına Orta Doğu uyarısı: Hedef olabilecek yerleri açıkladılar",
-        "link": "https://www.sozcu.com.tr/abd-den-vatandaslarina-orta-dogu-uyarisi-hedef-olabilecek-yerleri-acikladilar-p393731",
-        "description": "ABD’den vatandaşlarına Orta Doğu uyarısı: Hedef olabilecek yerleri açıkladılar",
-        "source": "Sözcü",
-        "published": "2026-12-25T21:36:05+03:00"
-      },
-      {
         "title": "Rusya ile Ukrayna arasında Noel ateşkesi sürüyor",
         "link": "https://www.bbc.com/turkce/articles/crq88vvlj2eeo?at_medium=RSS&at_campaign=rss",
         "description": "Rusya ve Ukrayna, karşılıklı ihlal suçlamalarına rağmen 48 saatlik Noel ateşkesinin sürdüğünü açıkladı",
         "source": "BBC Turkish",
         "published": "2026-12-25T20:34:49+00:00"
-      },
-      {
-        "title": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 28 Ağustos 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
-        "link": "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1757247",
-        "description": "Şans oyunları tutkunlarının heyecanla beklediği On Numara çekiliş sonuçları belli oldu. Kazandıran şanslı numaralar ve ikramiye dağılımı açıklanırken, Milli Piyango İdaresi (MPİ) bilet sorgulama ekranı üzerinden hızlıca sonuçları öğrenebilirsiniz....",
-        "source": "NTV",
-        "published": "2026-12-25T20:31:41+03:00"
-      },
-      {
-        "title": "Cumhurbaşkanı Erdoğan, BM genel Sekreteri Guterres ile görüştü",
-        "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-1757246",
-        "description": "Cumhurbaşkanı Erdoğan, Birleşmiş Milletler Genel Sekreteri Antonio Guterres ile telefonda görüştü.",
-        "source": "NTV",
-        "published": "2026-12-25T20:09:02+03:00"
-      },
-      {
-        "title": "Son dakika Kırklareli'de deprem mi oldu? Az önce deprem Kırklareli'de nerede oldu? Kırklareli deprem Kandilli ve AFAD son depremler listesi 25 Aralık 2026",
-        "link": "https://www.ntv.com.tr/turkiye/son-dakika-kirklarelide-deprem-mi-oldu-az-once-deprem-kirklarelide-nerede-oldu-kirklareli-deprem-kandilli-ve-afad-son-depremler-listesi-25-aralik-2026-1757245",
-        "description": "Son dakika Kırklareli deprem haberleri.. Kırklareli'de deprem mi oldu? Az önce deprem Kırklareli'de nerede oldu? Kırklareli Kandilli ve AFAD son depremler.. 25 Aralık 2026 Kırklareli deprem son dakika haberleri haberin detayında... Artçı deprem mi...",
-        "source": "NTV",
-        "published": "2026-12-25T19:20:00+03:00"
       },
       {
         "title": "İki duruşmada hakim karşısına çıkan İmamoğlu savunmasında neler söyledi?",
@@ -742,20 +763,6 @@
         "published": "2026-12-25T13:37:35+00:00"
       },
       {
-        "title": "YRP'de istifaların ardından konuşan Erbakan: 'Şahıslar gelip geçici olabilir ancak davamız bakidir'",
-        "link": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss",
-        "description": "Yeniden Refah Partisi (YRP) yönetiminde üst düzey istifaların ardından partinin Genel Başkanı Fatih Erdoğan, \"Şahıslar gelip geçici olabilir ancak davamız bakidir\" dedi. Kulislere yansıyan bilgilere göre yaşananların odağında ise Suat Kılıç ile...",
-        "source": "BBC Turkish",
-        "published": "2026-12-25T10:33:57+00:00"
-      },
-      {
-        "title": "Okul kahramanından yılan avcısına: Dev pitonları elleriyle yakalayan adam",
-        "link": "https://www.bbc.com/turkce/articles/cv1jjrn0d03go?at_medium=RSS&at_campaign=rss",
-        "description": "Doğaya tutkuyla bağlı yalnız bir çocuktan sosyal medya fenomeni haline gelen Gongo, istemeden de olsa Porto Riko'nun gayri resmi yılan avcısı oldu.",
-        "source": "BBC Turkish",
-        "published": "2026-12-25T07:03:57+00:00"
-      },
-      {
         "title": "Brezilya futbol takımının 71 ölümle sonuçlanan uçak kazasından 6 kişi nasıl sağ çıktı?",
         "link": "https://www.bbc.com/turkce/articles/c9n77mem24m1o?at_medium=RSS&at_campaign=rss",
         "description": "Arjantinli bir gazeteci, Chapecoense takımını taşıyan uçağın düşüşünü ve altı kişinin hayatta kalmasını mümkün kılan koşulları 10 yıl boyunca araştırdı.",
@@ -768,25 +775,18 @@
         "description": "Biri ABD'li yetkili olmak üzere konuya yakın iki kaynak, Perşembe günü Reuters haber ajansına yaptığı açıklamada, Türkiye'nin Rus yapımı S-400 hava savunma sistemlerini önümüzdeki saatlerde Endonezya'ya sevk etmeye başlamasının beklendiğini söyledi",
         "source": "BBC Turkish",
         "published": "2026-12-25T06:38:17+00:00"
-      },
-      {
-        "title": "Dünyanın sarsılmaz görünen güçleri neden sanıldığından daha kırılgan olabilir?",
-        "link": "https://www.bbc.com/turkce/articles/cqkggr4w08jxo?at_medium=RSS&at_campaign=rss",
-        "description": "BBC Dünya Haberleri Editörü John Simpson, 60 yıllık meslek hayatındaki tanıklıklarından yola çıkarak dünyanın en güçlü siyasi sistemlerinin neden sanıldığından daha kırılgan olabileceğini anlatıyor",
-        "source": "BBC Turkish",
-        "published": "2026-12-25T00:46:12+00:00"
       }
     ]
   },
   "exchange_rates": {
-    "usd_try": 51.6156,
-    "eur_try": 55.2425,
-    "eur_usd": 0.9343
+    "usd_try": 51.6378,
+    "eur_try": 55.2467,
+    "eur_usd": 0.9346
   },
   "weather": {
-    "condition": "Patchy rain nearby",
-    "temp": "+46°F",
-    "wind": "→8mph",
-    "humidity": "70%"
+    "condition": "Kapalı",
+    "temp": "+12°C",
+    "wind": "↗14km/h",
+    "humidity": "90%"
   }
 }
