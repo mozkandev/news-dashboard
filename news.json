@@ -1,13 +1,41 @@
 {
-  "updated_at": "2026-12-26T22:56:14.661110+00:00",
+  "updated_at": "2026-12-27T02:19:19.407887+00:00",
   "categories": {
     "teknoloji": [
+      {
+        "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+        "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+        "description": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 24 # Comments: 3",
+        "source": "HackerNews",
+        "published": "2026-12-27T00:26:40+00:00"
+      },
+      {
+        "title": "US bill would require identity checks to download certain AI models",
+        "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "description": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 87 # Comments: 30",
+        "source": "HackerNews",
+        "published": "2026-12-26T23:38:35+00:00"
+      },
+      {
+        "title": "The Art of the Holzhausen",
+        "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+        "description": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 30 # Comments: 6",
+        "source": "HackerNews",
+        "published": "2026-12-26T23:19:56+00:00"
+      },
       {
         "title": "PS5'te PS3 oyunları oynatan emülatör çıktı",
         "link": "https://shiftdelete.net/ps5-ps3-oyunlari-emulator-ps5sx3-rpcs3",
         "description": "RPCS3 tabanlı gayriresmi PS5SX3, PS3 disklerini ve dijital oyunları 4K'ya kadar çalıştırıyor. Emülatör yalnızca kırılmış PS5 konsollarında kullanılabiliyor.",
         "source": "ShiftDelete",
         "published": "2026-12-26T22:14:54+03:00"
+      },
+      {
+        "title": "State of Obsidian 2026",
+        "link": "https://obsidian.md/2026/",
+        "description": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 85 # Comments: 55",
+        "source": "HackerNews",
+        "published": "2026-12-26T21:54:54+00:00"
       },
       {
         "title": "Paribu ön bulgu raporu: Saldırı nasıl yapıldı?",
@@ -19,7 +47,7 @@
       {
         "title": "Reflections on Gandhi (1949)",
         "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-        "description": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 11 # Comments: 0",
+        "description": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 35 # Comments: 14",
         "source": "HackerNews",
         "published": "2026-12-26T21:38:21+00:00"
       },
@@ -38,18 +66,11 @@
         "published": "2026-12-26T21:26:02+03:00"
       },
       {
-        "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
         "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-        "description": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 60 # Comments: 13",
+        "description": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 120 # Comments: 24",
         "source": "HackerNews",
         "published": "2026-12-26T21:18:28+00:00"
-      },
-      {
-        "title": "Embrace the suck",
-        "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
-        "description": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 35 # Comments: 19",
-        "source": "HackerNews",
-        "published": "2026-12-26T21:16:53+00:00"
       },
       {
         "title": "GlassCamera iPhone'u film makinesine çeviriyor",
@@ -57,13 +78,6 @@
         "description": "Leica M6'dan Hasselblad'a klasik gövdeleri ve 61 film türünü canlı vizörde sunan uygulama, hesap ya da abonelik istemiyor. Türkçe dil desteği de var.",
         "source": "ShiftDelete",
         "published": "2026-12-26T21:11:00+03:00"
-      },
-      {
-        "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-        "link": "https://github.com/RavenscarAI/WholeChip",
-        "description": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 7 # Comments: 1",
-        "source": "HackerNews",
-        "published": "2026-12-26T21:03:07+00:00"
       },
       {
         "title": "It’s a tough time for influencers",
@@ -82,7 +96,7 @@
       {
         "title": "UK Pirate Radio – Archive of British pirate radio stations",
         "link": "https://ukpirateradio.co.uk/",
-        "description": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 85 # Comments: 16",
+        "description": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 130 # Comments: 39",
         "source": "HackerNews",
         "published": "2026-12-26T20:44:20+00:00"
       },
@@ -96,7 +110,7 @@
       {
         "title": "C/C++: Faster Than Light Compiler",
         "link": "https://rysana.com/ftlc",
-        "description": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 53 # Comments: 36",
+        "description": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 121 # Comments: 87",
         "source": "HackerNews",
         "published": "2026-12-26T20:23:20+00:00"
       },
@@ -138,21 +152,14 @@
       {
         "title": "Proxmox VE flaw lets container console users run commands as root on the host",
         "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-        "description": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 119 # Comments: 40",
+        "description": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 146 # Comments: 74",
         "source": "HackerNews",
         "published": "2026-12-26T17:35:31+00:00"
       },
       {
-        "title": "My blog does not have DNSSEC any more",
-        "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-        "description": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 63 # Comments: 30",
-        "source": "HackerNews",
-        "published": "2026-12-26T16:48:44+00:00"
-      },
-      {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "description": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 633 # Comments: 259",
+        "description": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 795 # Comments: 334",
         "source": "HackerNews",
         "published": "2026-12-26T16:19:19+00:00"
       },
@@ -162,13 +169,6 @@
         "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
         "source": "TechCrunch",
         "published": "2026-12-26T16:00:00+00:00"
-      },
-      {
-        "title": "If using Opus 5.6, check your projects and skills with a different provider",
-        "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-        "description": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 471 # Comments: 228",
-        "source": "HackerNews",
-        "published": "2026-12-26T15:33:02+00:00"
       },
       {
         "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
@@ -355,25 +355,46 @@
     ],
     "dunya": [
       {
-        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-        "source": "BBC News",
-        "published": "2026-12-26T21:38:10+00:00"
-      },
-      {
         "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
         "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
         "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
         "source": "BBC News",
-        "published": "2026-12-26T21:21:45+00:00"
+        "published": "2026-12-27T02:07:06+00:00"
       },
       {
-        "title": "Watch: Landslide captured on CCTV in Indonesia",
-        "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-        "description": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
         "source": "BBC News",
-        "published": "2026-12-26T20:33:37+00:00"
+        "published": "2026-12-27T00:38:41+00:00"
+      },
+      {
+        "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+        "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+        "description": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+        "source": "BBC News",
+        "published": "2026-12-27T00:03:03+00:00"
+      },
+      {
+        "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+        "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
+        "description": "How much attention did you pay to what happened in the world over the past seven days?",
+        "source": "BBC News",
+        "published": "2026-12-26T23:51:05+00:00"
+      },
+      {
+        "title": "Korean food is having a global moment - but is struggling at home",
+        "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+        "description": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+        "source": "BBC News",
+        "published": "2026-12-26T23:05:52+00:00"
+      },
+      {
+        "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+        "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+        "description": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+        "source": "NPR",
+        "published": "2026-12-26T18:30:51-05:00"
       },
       {
         "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -381,13 +402,6 @@
         "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
         "source": "BBC News",
         "published": "2026-12-26T16:48:08+00:00"
-      },
-      {
-        "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-        "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-        "description": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-        "source": "BBC News",
-        "published": "2026-12-26T16:45:35+00:00"
       },
       {
         "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
@@ -488,16 +502,16 @@
         "published": "2026-12-26T05:27:33+00:00"
       },
       {
-        "title": "Ahead of 2028, Vance navigates the VP trap",
-        "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-        "description": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+        "title": "How one family went from auto shop owners to environmental campaigners",
+        "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+        "description": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
         "source": "NPR",
         "published": "2026-12-26T05:00:00-05:00"
       },
       {
-        "title": "How one family went from auto shop owners to environmental campaigners",
-        "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-        "description": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+        "title": "Ahead of 2028, Vance navigates the VP trap",
+        "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+        "description": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
         "source": "NPR",
         "published": "2026-12-26T05:00:00-05:00"
       },
@@ -507,13 +521,6 @@
         "description": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
         "source": "NPR",
         "published": "2026-12-26T04:09:57-05:00"
-      },
-      {
-        "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-        "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-        "description": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
-        "source": "BBC News",
-        "published": "2026-12-26T00:00:29+00:00"
       },
       {
         "title": "Faith leaders warn AI personhood would harm society",
@@ -528,13 +535,6 @@
         "description": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
         "source": "NPR",
         "published": "2026-12-25T13:50:32-05:00"
-      },
-      {
-        "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-        "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-        "description": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
-        "source": "NPR",
-        "published": "2026-12-25T12:33:44-05:00"
       },
       {
         "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
@@ -567,25 +567,74 @@
     ],
     "turkiye": [
       {
-        "title": "Pendik'te binada patlama: Yaralılar var",
-        "link": "https://www.sozcu.com.tr/pendik-te-binada-patlama-yaralilar-var-p393935",
-        "description": "Pendik'te binada patlama: Yaralılar var",
-        "source": "Sözcü",
-        "published": "2026-12-27T01:35:30+03:00"
+        "title": "Pastanede dedektörle altın aradı",
+        "link": "https://www.ntv.com.tr/turkiye/pastanede-dedektorle-altin-aradi-1757410",
+        "description": "Bartın'da satışa sunduğu yılbaşı pastalarından bazılarına gram altın koyduğunu duyuran pastaneye giden bir kişinin elinde dedektörle yaptığı arama kameraya yansıdı.",
+        "source": "NTV",
+        "published": "2026-12-27T05:09:02+03:00"
+      },
+      {
+        "title": "Pastanede dedektörle altın aradı",
+        "link": "https://www.ntv.com.tr/turkiye/video-pastanede-dedektorle-altin-aradi-1757411",
+        "description": "Bartın'da satışa sunduğu yılbaşı pastalarından bazılarına gram altın koyduğunu duyuran pastaneye giden bir kişinin elinde metal dedektörüyle yaptığı arama kameraya yansıdı.",
+        "source": "NTV",
+        "published": "2026-12-27T05:08:29+03:00"
       },
       {
         "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
         "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-27-aralik-2026-1757405",
         "description": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 27 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar?...",
         "source": "NTV",
-        "published": "2026-12-27T01:30:00+03:00"
+        "published": "2026-12-27T05:00:00+03:00"
       },
       {
-        "title": "Pendik'te doğalgaz patlaması. Camlar kırıldı, araçlar zarar gördü",
-        "link": "https://www.ntv.com.tr/turkiye/pendikte-dogalgaz-patlamasi-camlar-kirildi-araclar-zarar-gordu-1757407",
-        "description": "Pendik'te bir binada doğalgaz patlaması meydana geldi. Patlamanın etkisiyle camlar kırılırken, çevrede bulunan araçlar zarar gördü. Yaralanan bir kişi hastanede tedavi altına alındı.",
+        "title": "İsrail'de gerilim çatışmaya dönüştü: Çok sayıda gözaltı ve yaralı var",
+        "link": "https://www.sozcu.com.tr/israil-de-gerilim-catismaya-donustu-cok-sayida-gozalti-ve-yarali-var-p393940",
+        "description": "İsrail'de gerilim çatışmaya dönüştü: Çok sayıda gözaltı ve yaralı var",
+        "source": "Sözcü",
+        "published": "2026-12-27T04:51:59+03:00"
+      },
+      {
+        "title": "Pendik'te binada patlama: Yaralılar var",
+        "link": "https://www.sozcu.com.tr/pendik-te-binada-patlama-yaralilar-var-p393935",
+        "description": "Pendik'te binada patlama: Yaralılar var",
+        "source": "Sözcü",
+        "published": "2026-12-27T04:28:15+03:00"
+      },
+      {
+        "title": "Pendik'te binada patlama. Molozların altında kalan 4 kişi yaralandı",
+        "link": "https://www.ntv.com.tr/turkiye/pendikte-binada-patlama-molozlarin-altinda-kalan-4-kisi-yaralandi-1757407",
+        "description": "İstanbul Pendik'te 5 katlı binanın giriş katında henüz belirlenemeyen bir nedenle meydana gelen patlamada kısmi göçük oluştu. Molozların altında kalarak yaralanan 4 kişiden 1'inin durumu ağır.",
         "source": "NTV",
-        "published": "2026-12-27T01:04:10+03:00"
+        "published": "2026-12-27T04:15:31+03:00"
+      },
+      {
+        "title": "Coinbase'de siber saldırı: Nakit varlıklar ele geçirildi",
+        "link": "https://www.sozcu.com.tr/coinbase-de-siber-saldiri-nakit-varliklar-ele-gecirildi-p393939",
+        "description": "Coinbase'de siber saldırı: Nakit varlıklar ele geçirildi",
+        "source": "Sözcü",
+        "published": "2026-12-27T03:47:08+03:00"
+      },
+      {
+        "title": "Eski çalışandan fabrikaya silahlı saldırı. 1 ölü, 1 yaralı",
+        "link": "https://www.ntv.com.tr/turkiye/eski-calisandan-fabrikaya-silahli-saldiri-1-olu-1-yarali-1757409",
+        "description": "Diyarbakır'da Ferhat P. isimli kişi, eski çalışanı olduğu fabrikanın sahiplerine silahlı saldırı düzenledi. Veysi C. yaralandı, kardeşi Remziye C. yaşamını yitirdi.",
+        "source": "NTV",
+        "published": "2026-12-27T03:04:18+03:00"
+      },
+      {
+        "title": "Husiler: Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı",
+        "link": "https://www.sozcu.com.tr/husiler-suudi-arabistan-sana-daki-cumhurbaskanligi-sarayi-ni-hedef-aldi-p393938",
+        "description": "Husiler: Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı",
+        "source": "Sözcü",
+        "published": "2026-12-27T02:41:26+03:00"
+      },
+      {
+        "title": "Mısırda feci tren kazası",
+        "link": "https://www.sozcu.com.tr/misirda-feci-tren-kazasi-p393936",
+        "description": "Mısırda feci tren kazası",
+        "source": "Sözcü",
+        "published": "2026-12-27T02:00:30+03:00"
       },
       {
         "title": "2050 rakımda mahsur kaldılar: 4 dağcı için ekipler seferber oldu",
@@ -623,13 +672,6 @@
         "published": "2026-12-26T23:46:30+03:00"
       },
       {
-        "title": "Bebeğin suda çırpındığını gördü, canını hiçe sayarak denize atlayıp kurtardı",
-        "link": "https://www.sozcu.com.tr/bebegin-suda-cirpindigini-gordu-canini-hice-sayarak-denize-atlayip-kurtardi-p393927",
-        "description": "Bebeğin suda çırpındığını gördü, canını hiçe sayarak denize atlayıp kurtardı",
-        "source": "Sözcü",
-        "published": "2026-12-26T23:45:28+03:00"
-      },
-      {
         "title": "Denize düşen bebeğin peşine buz gibi suya atladı",
         "link": "https://www.ntv.com.tr/turkiye/denize-dusen-bebegin-pesine-buz-gibi-suya-atladi-1757404",
         "description": "Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'nın annesinin çığlıklarını duyup suya atlayan Kadir Özkaya, bebeği kurtarıldı. Hastaneye kaldırılan bebeğin hayati tehlikesi sürüyor.",
@@ -642,27 +684,6 @@
         "description": "Trabzon’un 8 ilçesinde bir günde 20 örtü ve ot yangını yaşandı. Ortahisar ilçesinde yangına müdahale ettiği sırada dengesini kaybederek düşen itfaiye eri yaralandı.",
         "source": "NTV",
         "published": "2026-12-26T23:23:24+03:00"
-      },
-      {
-        "title": "Kılıçdaroğlu siyaseti bırakacağı tarihi açıkladı",
-        "link": "https://www.sozcu.com.tr/kilicdaroglu-siyaseti-birakacagi-tarihi-acikladi-p393926",
-        "description": "Kılıçdaroğlu siyaseti bırakacağı tarihi açıkladı",
-        "source": "Sözcü",
-        "published": "2026-12-26T23:21:11+03:00"
-      },
-      {
-        "title": "Ferdi Kadıoğlu göz doldurdu, Brighton farklı kazandı",
-        "link": "https://www.sozcu.com.tr/ferdi-kadioglu-goz-doldurdu-brighton-farkli-kazandi-p393925",
-        "description": "Ferdi Kadıoğlu göz doldurdu, Brighton farklı kazandı",
-        "source": "Sözcü",
-        "published": "2026-12-26T23:16:47+03:00"
-      },
-      {
-        "title": "İzmir Büyükşehir Belediye Başkanı Cemil Tugay'dan YENİ Parti lideri Özgür Özel'e sert tepki",
-        "link": "https://www.sozcu.com.tr/cemil-tugay-dan-ozgur-ozel-e-sert-tepki-p393924",
-        "description": "İzmir Büyükşehir Belediye Başkanı Cemil Tugay'dan YENİ Parti lideri Özgür Özel'e sert tepki",
-        "source": "Sözcü",
-        "published": "2026-12-26T23:06:47+03:00"
       },
       {
         "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 24 Ağustos 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
@@ -684,27 +705,6 @@
         "description": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir ziyareti kapsamında Adnan Menderes Havalimanı Taksi Durağı'nda taksi esnafıyla bir araya geldi.",
         "source": "NTV",
         "published": "2026-12-26T19:53:56+03:00"
-      },
-      {
-        "title": "Yavru Akdeniz foku ağlara takıldı",
-        "link": "https://www.ntv.com.tr/turkiye/galeri-yavru-akdeniz-foku-aglara-takildi-1757390",
-        "description": "Aydın Didim'de denize açılan balıkçıların ağlarına yavru bir Akdeniz foku takıldı. Fok bir süre sonra teknedekilerin de yardımıyla denize atladı.",
-        "source": "NTV",
-        "published": "2026-12-26T19:36:49+03:00"
-      },
-      {
-        "title": "Isparta merkezli 6 ilde kaçak medikal ürün operasyonu: 11'i uzman doktor 21 gözaltı",
-        "link": "https://www.ntv.com.tr/turkiye/isparta-merkezli-6-ilde-kacak-medikal-urun-operasyonu-11i-uzman-doktor-21-gozalti-1757389",
-        "description": "Kaçak emtia soruşturması kapsamında başlatılan incelemeler sonucunda Isparta merkezli 6 ilde eş zamanlı operasyon düzenlendi. Aralarında 11 uzman doktorun bulunduğu 21 şüpheli gözaltına alındı.",
-        "source": "NTV",
-        "published": "2026-12-26T19:19:36+03:00"
-      },
-      {
-        "title": "81 ilde kaçak ve sahte içki operasyonu. 122 şüpheliye işlem yapıldı",
-        "link": "https://www.ntv.com.tr/turkiye/81-ilde-kacak-ve-sahte-icki-operasyonu-122-supheliye-islem-yapildi-1757388",
-        "description": "İçişleri Bakanlığı, ülke genelinde kaçak ve sahte alkollü içkiye yönelik operasyonlarda 13 yasa dışı içki imalathanesinin tespit edildiğini ve 122 şüpheli hakkında adli işlem yapıldığını bildirdi.",
-        "source": "NTV",
-        "published": "2026-12-26T19:00:35+03:00"
       },
       {
         "title": "Sırbistan'da cumhurbaşkanlığı yarışı",
@@ -779,14 +779,14 @@
     ]
   },
   "exchange_rates": {
-    "usd_try": 51.6378,
-    "eur_try": 55.2467,
-    "eur_usd": 0.9346
+    "usd_try": 51.6486,
+    "eur_try": 55.2724,
+    "eur_usd": 0.9344
   },
   "weather": {
-    "condition": "Hafif sağanak yağmur",
-    "temp": "+44°F",
-    "wind": "↑12mph",
+    "condition": "Kapalı",
+    "temp": "+28°F",
+    "wind": "↓6mph",
     "humidity": "88%"
   }
 }
